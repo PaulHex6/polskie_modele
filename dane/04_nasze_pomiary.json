@@ -1,0 +1,76 @@
+{
+ "opis": "Etap 4: nasze pomiary. Na razie import ze szkolenia JS 2026_12 (tabela 1 strony onepager_v3.html w galerii, 16-17.12.2026). Każdy pomiar ma ustawienie (silnik, kwantyzacja, sprzęt), bo czasy i wyniki z różnych ustawień nie są porównywalne.",
+ "zrodlo": "szkolenie JS 2026_12: zadania_robocze/dzien2/tokeny_onepager/onepager_v3.html i tokeny_v2_kopia/tokeny_jezyk/v2/wyniki/",
+ "pola": {
+  "tokeny_en_100_slow": {
+   "nazwa": "Tokeny EN na 100 słów",
+   "opis": "tokeny angielskiego oryginału na 100 słów, korpus 488 akapitów Belebele/FLORES",
+   "wyzej_lepiej": false
+  },
+  "tokeny_pl_100_slow": {
+   "nazwa": "Tokeny PL na 100 słów EN",
+   "opis": "ta sama treść po polsku (przekład ludzki), w przeliczeniu na 100 słów angielskiego oryginału",
+   "wyzej_lepiej": false
+  },
+  "pl_do_en": {
+   "nazwa": "PL / EN (tokeny)",
+   "opis": "ile razy więcej tokenów zajmuje polski niż angielski przy tej samej treści",
+   "wyzej_lepiej": false
+  },
+  "belebele_en": {
+   "nazwa": "Belebele EN, %",
+   "opis": "trafne odpowiedzi w teście czytania ze zrozumieniem (4 odpowiedzi, zgadywanie 25%)",
+   "wyzej_lepiej": true
+  },
+  "belebele_pl": {
+   "nazwa": "Belebele PL, %",
+   "opis": "jak wyżej, po polsku",
+   "wyzej_lepiej": true
+  },
+  "opus_tresc": {
+   "nazwa": "Zadania PL: treść (Opus, 0-2)",
+   "opis": "30 zadań po polsku (streszczenie, tłumaczenie, gramatyka), ocena wykonania przez Claude Opus na ślepo",
+   "wyzej_lepiej": true
+  },
+  "opus_polszczyzna": {
+   "nazwa": "Zadania PL: polszczyzna (Opus, 0-2)",
+   "opis": "poprawność języka w tych samych odpowiedziach",
+   "wyzej_lepiej": true
+  }
+ },
+ "modele": {
+  "speakleash/Bielik-4.5B-v3.0-Instruct": {
+   "ustawienie": "Ollama SpeakLeash/bielik-4.5b-v3.0-instruct:Q8_0, procesor (maszyna trenera, bez GPU), 16.12.2026; tokeny na 100 akapitach, Belebele n = 150",
+   "tokeny_en_100_slow": 208,
+   "tokeny_pl_100_slow": 144,
+   "pl_do_en": 0.69,
+   "belebele_en": 91,
+   "belebele_pl": 85,
+   "opus_tresc": 1.4,
+   "opus_polszczyzna": 1.83
+  },
+  "speakleash/Bielik-11B-v3.2-Instruct": {
+   "ustawienie": "Ollama hf.co/speakleash/Bielik-11B-v3.2-Instruct-GGUF:Q8_0, Modal, karta L4, 17.12.2026; tokeny na 488 akapitach, Belebele n = 150; koszt w Modal 0,25 USD",
+   "tokeny_en_100_slow": 137,
+   "tokeny_pl_100_slow": 260,
+   "pl_do_en": 1.9,
+   "belebele_en": 95,
+   "belebele_pl": 90,
+   "opus_tresc": 1.73,
+   "opus_polszczyzna": 1.8
+  }
+ },
+ "odniesienie": {
+  "Claude Sonnet 5.5": {
+   "ustawienie": "API Anthropic przez claude -p, 16.12.2026; Belebele n = 100",
+   "tokeny_en_100_slow": 193,
+   "tokeny_pl_100_slow": 309,
+   "pl_do_en": 1.6,
+   "belebele_en": 96,
+   "belebele_pl": 95,
+   "opus_tresc": 2.0,
+   "opus_polszczyzna": 2.0,
+   "uwaga": "Belebele: strona v3 podaje 96/95%; podsumowanie.json z 16.12 ma 98/94% (n = 100, 10 pytań na wywołanie). Która liczba jest końcowa, do sprawdzenia przy powtórce testu."
+  }
+ }
+}
