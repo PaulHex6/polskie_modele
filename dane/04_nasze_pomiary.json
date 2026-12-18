@@ -72,5 +72,56 @@
    "opus_polszczyzna": 2.0,
    "uwaga": "Belebele: strona v3 podaje 96/95%; podsumowanie.json z 16.12 ma 98/94% (n = 100, 10 pytań na wywołanie). Która liczba jest końcowa, do sprawdzenia przy powtórce testu."
   }
+ },
+ "b200": {
+  "opis": "Pomiary na B200 w Modal, vLLM, BF16, temperatura 0, bez trybu myślenia. Cena kontenera 8.38 USD/h. Skrypt testy/modal_pomiar.py.",
+  "modele": {
+   "speakleash/Bielik-11B-v3.2-Instruct": {
+    "cold_start": 210.4,
+    "ladowanie": 205.8,
+    "ttft": 41,
+    "ttft_krotki": 10,
+    "prefill_tok_s": 49073,
+    "tok_s": 186.2,
+    "tpot_ms": 5.37,
+    "odp_300_s": 1.62,
+    "tok_s_32": 5696.3,
+    "usd_1m": 0.41,
+    "usd_1000_stron": 0.3,
+    "usd_test": 0.521,
+    "pl_do_en": 1.9,
+    "bez_do_pl": 0.96,
+    "tokeny_pl_100_slow": 260,
+    "tokeny_en_100_slow": 137,
+    "belebele_en": 94.7,
+    "belebele_pl": 90.0,
+    "vllm": "0.35.0",
+    "max_len": 8192,
+    "czat": true
+   },
+   "speakleash/Bielik-PL-11B-v3.0-Instruct": {
+    "cold_start": 69.0,
+    "ladowanie": 68.9,
+    "ttft": 42,
+    "ttft_krotki": 9,
+    "prefill_tok_s": 48166,
+    "tok_s": 195.4,
+    "tpot_ms": 5.12,
+    "odp_300_s": 1.54,
+    "tok_s_32": 5805.2,
+    "usd_1m": 0.4,
+    "usd_1000_stron": 0.16,
+    "usd_test": 0.186,
+    "pl_do_en": 0.69,
+    "bez_do_pl": 1.23,
+    "tokeny_pl_100_slow": 142,
+    "tokeny_en_100_slow": 205,
+    "belebele_en": 92.7,
+    "belebele_pl": 87.3,
+    "vllm": "0.35.0",
+    "max_len": 8192,
+    "czat": true
+   }
+  }
  }
 }
