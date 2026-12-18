@@ -29,3 +29,9 @@ python3 zbuduj_zadania.py            # dane/otwarte_zadania.json (30 zadań po p
 in 122 Language Variants” (2023, arXiv:2308.16884); akapity pochodzą z FLORES-200, NLLB Team, „No Language Left Behind:
 Scaling Human-Centered Machine Translation” (2022, arXiv:2207.04672). Wyniki benchmarków publicznych w `dane/03_benchmarki.json`
 mają przy każdej wartości adres źródła.
+
+## Licencja
+
+MIT (plik `LICENSE`): skrypty, strona i nasze wyniki pomiarów. Dane zewnętrzne zachowują licencje źródeł: Belebele
+i FLORES-200 CC BY-SA 4.0 (nie są w repo), wyniki benchmarków publicznych w `dane/03_benchmarki.json` z adresem źródła
+przy każdej wartości.
