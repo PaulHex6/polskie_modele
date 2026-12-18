@@ -27,6 +27,13 @@
    "gpu_s": 79.8,
    "usd": 0.186,
    "blad": null
+  },
+  {
+   "repo": "speakleash/Bielik-1.5B-v3.0-Instruct",
+   "data": "2026-12-18 13:51",
+   "gpu_s": 87.6,
+   "usd": 0.204,
+   "blad": null
   }
  ]
 }

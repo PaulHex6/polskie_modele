@@ -41,15 +41,27 @@ WZORCE = ["*.json", "*.safetensors", "tokenizer*", "*.model", "*.jinja", "*.txt"
 @app.function(image=pobieranie, volumes={"/wagi": wagi}, timeout=3600, cpu=4, memory=8 * 1024,
               secrets=[modal.Secret.from_name("hf-token")])
 def pobierz(repo: str) -> dict:
-    from huggingface_hub import snapshot_download
+    from huggingface_hub import HfApi, snapshot_download
     cel = Path("/wagi") / repo
     if (cel / "config.json").exists():
         return {"repo": repo, "juz_bylo": True}
     t = time.time()
-    snapshot_download(repo, local_dir=str(cel), allow_patterns=WZORCE)
+    pliki = HfApi().list_repo_files(repo)
+    wzorce = WZORCE if any(f.endswith(".safetensors") for f in pliki) else WZORCE + ["pytorch_model*.bin"]  # Trurl: tylko .bin
+    snapshot_download(repo, local_dir=str(cel), allow_patterns=wzorce)
     wagi.commit()
     gb = sum(f.stat().st_size for f in cel.rglob("*") if f.is_file()) / 1e9
     return {"repo": repo, "sekundy": round(time.time() - t), "gb": round(gb, 1)}
+
+
+@app.function(image=pobieranie, volumes={"/wagi": wagi}, timeout=600)
+def usun(repo: str) -> str:
+    import shutil
+    cel = Path("/wagi") / repo
+    if cel.exists():
+        shutil.rmtree(cel)
+        wagi.commit()
+    return repo
 
 
 BEZ_MYSLENIA = {"reasoning_effort": "none", "enable_thinking": False}  # ten sam tryb dla wszystkich; szablony bez tych opcji je pomijają
@@ -71,6 +83,7 @@ def pomiar(repo: str, max_len: int, czat: bool) -> dict:
     llm.generate(["Witaj"], SamplingParams(max_tokens=1, temperature=0), use_tqdm=False)
     t_pierwszy = time.time()
     tok = llm.get_tokenizer()
+    czat = czat and bool(getattr(tok, "chat_template", None))   # bez szablonu czatu (np. Trurl, Qra): uzupełnianie tekstu
     korpus = json.loads(Path("/dane/korpus.json").read_text())
     W = {"vllm": vllm.__version__, "t_start": t_start, "t_zaladowany": t_zaladowany, "t_pierwszy": t_pierwszy}
 
@@ -150,7 +163,7 @@ def pomiar(repo: str, max_len: int, czat: bool) -> dict:
 
 
 @app.local_entrypoint()
-def main(modele: str, budzet: float = 3.0):
+def main(modele: str, budzet: float = 3.0, powtorz: bool = False):
     WYNIKI.mkdir(exist_ok=True)
     plik_k = WYNIKI / "koszty.json"
     K = json.loads(plik_k.read_text()) if plik_k.exists() else {"przebiegi": []}
@@ -162,7 +175,16 @@ def main(modele: str, budzet: float = 3.0):
         if wydane + najgorszy > budzet:
             print(f"STOP: wydane {wydane:.2f} USD + najgorszy przypadek {najgorszy:.2f} > budżet {budzet:.2f}")
             break
-        print(repo, "pobieranie:", pobierz.remote(repo), flush=True)
+        if not powtorz and (WYNIKI / (repo.replace("/", "__") + ".json")).exists():
+            print(repo, "jest wynik, pomijam", flush=True)
+            continue
+        try:
+            print(repo, "pobieranie:", pobierz.remote(repo), flush=True)
+        except Exception as e:
+            K["przebiegi"].append({"repo": repo, "data": time.strftime("%Y-%m-%d %H:%M"), "gpu_s": 0, "usd": 0.0, "blad": "pobieranie: " + repr(e)[:300]})
+            plik_k.write_text(json.dumps(K, ensure_ascii=False, indent=1), encoding="utf-8")
+            print(repo, "BŁĄD pobierania:", repr(e)[:200], flush=True)
+            continue
         max_len = min(MAX_LEN, meta.get(repo, {}).get("kontekst") or MAX_LEN)
         czat = lista.get(repo, {}).get("wariant") != "base"
         t0 = time.time()
@@ -181,8 +203,11 @@ def main(modele: str, budzet: float = 3.0):
             W["usd"] = round(usd, 3)
             W["karta"], W["max_len"], W["czat"], W["tryb"] = GPU, max_len, czat, BEZ_MYSLENIA
             (WYNIKI / (repo.replace("/", "__") + ".json")).write_text(json.dumps(W, ensure_ascii=False, indent=1), encoding="utf-8")
+        usun.remote(repo)
         K["przebiegi"].append({"repo": repo, "data": time.strftime("%Y-%m-%d %H:%M"), "gpu_s": round(gpu_s, 1), "usd": round(usd, 3), "blad": blad})
         plik_k.write_text(json.dumps(K, ensure_ascii=False, indent=1), encoding="utf-8")
         print(repo, "koszt", round(usd, 2), "USD", "błąd: " + blad if blad else
               f"cold start {W['cold_start_s']} s, {W['tok_s']} tok/s, x32 {W['tok_s_32']} tok/s, Belebele PL {W['q2']['pl']['trafne']}/150", flush=True)
+    for repo in [p["repo"] for p in K["przebiegi"]]:  # wagi wcześniej zmierzonych modeli też nie zostają w Volume
+        usun.remote(repo)
     print("razem wydane:", round(sum(p["usd"] for p in K["przebiegi"]), 2), "USD z budżetu", budzet)

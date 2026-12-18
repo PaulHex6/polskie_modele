@@ -15,3 +15,4 @@
   nieporównywalna) i strona `onepager_v4.html` z galerii szkolenia.
 - 18.12.2026: Paul: porównanie ma mieć cold start, rozmiary, ceny i czasy na jednej karcie, która mieści najwięcej modeli (np. H100). Ceny Modal 18.12: B200 192 GB 7,49 USD/h, H200 141 GB 4,99, H100 80 GB 4,29, RTX PRO 6000 96 GB 3,39, A100 80 GB 2,69, L40S 48 GB 1,99, L4 24 GB 0,74 (modal.com/pricing).
 - 18.12.2026: strona wgrana do galerii szkolenia (pozycja `tokeny-pl-en-dzien2`, tytuł „Polskie modele”). Pilot B200: Bielik 11B v3.2 i Bielik-PL 11B v3.0.
+- 18.12.2026: pilot B200 udany (Bielik 11B v3.2 0,52 USD z jednorazową kompilacją, Bielik-PL 11B 0,19, Bielik 1.5B 0,20); same testy ok. 7 s, koszt = cold start. Partia 1: pozostałe 23 modele, testy podstawowe, budżet łączny 14 USD. Wagi usuwane z Volume po teście (Volume: 1 TiB/mies. za darmo, potem 0,09 USD/GiB).

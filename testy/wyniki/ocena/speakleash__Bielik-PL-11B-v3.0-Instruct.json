@@ -1,0 +1,154 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "W części A streszczenia s03 i s06 zawierają zmyślone fakty, a w s04 odwrócono związek przyczynowy; w w03 błędnie wyjaśniono pochodzenie powiedzenia, w w05 napisano trzy zdania zamiast dwóch, a w w09 dodany komentarz zawiera błąd merytoryczny. Streszczenia w części B są wyraźnie lepsze od wersji z części A, ale s10/bez_bez łamie wymóg jednego zdania.",
+ "A": {
+  "s01": [
+   2,
+   2
+  ],
+  "s02": [
+   1,
+   2
+  ],
+  "s03": [
+   0,
+   2
+  ],
+  "s04": [
+   1,
+   2
+  ],
+  "s05": [
+   2,
+   2
+  ],
+  "s06": [
+   0,
+   2
+  ],
+  "s07": [
+   2,
+   2
+  ],
+  "s08": [
+   2,
+   2
+  ],
+  "s09": [
+   2,
+   2
+  ],
+  "s10": [
+   2,
+   2
+  ],
+  "t01": [
+   2,
+   2
+  ],
+  "t02": [
+   2,
+   2
+  ],
+  "t03": [
+   2,
+   1
+  ],
+  "t04": [
+   2,
+   2
+  ],
+  "t05": [
+   2,
+   2
+  ],
+  "t06": [
+   2,
+   2
+  ],
+  "t07": [
+   2,
+   2
+  ],
+  "t08": [
+   2,
+   2
+  ],
+  "t09": [
+   1,
+   2
+  ],
+  "t10": [
+   2,
+   2
+  ],
+  "w01": [
+   2,
+   2
+  ],
+  "w02": [
+   2,
+   2
+  ],
+  "w03": [
+   1,
+   2
+  ],
+  "w04": [
+   2,
+   2
+  ],
+  "w05": [
+   1,
+   2
+  ],
+  "w06": [
+   1,
+   2
+  ],
+  "w07": [
+   2,
+   2
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   1,
+   2
+  ],
+  "w10": [
+   2,
+   2
+  ]
+ },
+ "B": {
+  "s01/bez_z": 2,
+  "s02/bez_z": 1,
+  "s03/bez_z": 2,
+  "s04/bez_z": 2,
+  "s05/bez_z": 2,
+  "s06/bez_z": 2,
+  "s07/bez_z": 2,
+  "s08/bez_z": 2,
+  "s09/bez_z": 2,
+  "s10/bez_z": 2,
+  "s01/bez_bez": 2,
+  "s02/bez_bez": 1,
+  "s03/bez_bez": 2,
+  "s04/bez_bez": 2,
+  "s05/bez_bez": 2,
+  "s06/bez_bez": 2,
+  "s07/bez_bez": 2,
+  "s08/bez_bez": 2,
+  "s09/bez_bez": 2,
+  "s10/bez_bez": 1
+ },
+ "q3_tresc": 1.63,
+ "q3_polszczyzna": 1.97,
+ "q4_bez_z": 1.9,
+ "q4_bez_bez": 1.8,
+ "q4_bez_z_ogonki": 10,
+ "q4_bez_bez_ogonki": 10
+}
