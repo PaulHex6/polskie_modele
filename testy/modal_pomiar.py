@@ -27,10 +27,13 @@ MAX_LEN = 8192
 
 app = modal.App("polskie-modele-pomiar")
 wagi = modal.Volume.from_name("polskie-modele-wagi", create_if_missing=True)
-obraz = (modal.Image.debian_slim(python_version="3.12")
-         .pip_install("vllm", "huggingface_hub[hf_transfer]")
-         .env({"HF_HUB_ENABLE_HF_TRANSFER": "1", "VLLM_USE_V1": "1"})
+# flashinfer (jądra vLLM na B200) kompiluje w locie i potrzebuje nvcc: obraz NVIDIA z pełnym CUDA 13 (torch 2.14 = CUDA 13).
+# Pierwsza próba 18.12 na debian_slim padła na "Could not find nvcc". Cache kompilacji w Volume, żeby kompilować raz.
+obraz = (modal.Image.from_registry("nvidia/cuda:13.0.3-devel-ubuntu24.04", add_python="3.12").entrypoint([])
+         .pip_install("vllm==0.35.0", "huggingface_hub[hf_transfer]")
+         .env({"HF_HUB_ENABLE_HF_TRANSFER": "1", "CUDA_HOME": "/usr/local/cuda"})
          .add_local_dir(TU / "dane", "/dane"))
+cache = modal.Volume.from_name("polskie-modele-cache", create_if_missing=True)
 pobieranie = modal.Image.debian_slim(python_version="3.12").pip_install("huggingface_hub[hf_transfer]").env({"HF_HUB_ENABLE_HF_TRANSFER": "1"})
 WZORCE = ["*.json", "*.safetensors", "tokenizer*", "*.model", "*.jinja", "*.txt"]
 
@@ -57,7 +60,7 @@ T_BEL = {"en": ("Read the passage and answer the question by choosing one of the
                 'Odpowiedz w formacie JSON: {"odpowiedz": "X"}, gdzie X to litera A, B, C lub D.', "odpowiedz")}
 
 
-@app.function(image=obraz, gpu=GPU, volumes={"/wagi": wagi}, timeout=LIMIT_S, cpu=RDZENIE, memory=PAMIEC_GIB * 1024, scaledown_window=2)
+@app.function(image=obraz, gpu=GPU, volumes={"/wagi": wagi, "/root/.cache": cache}, timeout=LIMIT_S, cpu=RDZENIE, memory=PAMIEC_GIB * 1024, scaledown_window=2)
 def pomiar(repo: str, max_len: int, czat: bool) -> dict:
     t_start = time.time()
     import vllm
@@ -84,9 +87,13 @@ def pomiar(repo: str, max_len: int, czat: bool) -> dict:
     prompt2k = tok.decode(ids)
     sp1 = SamplingParams(max_tokens=1, temperature=0)
     t = time.time(); llm.generate([prompt2k], sp1, use_tqdm=False); W["ttft_ms"] = round((time.time() - t) * 1000)
+    W["prefill_tok_s"] = round(len(ids) / ((time.time() - t) or 1e-9))
+    t = time.time(); llm.generate(["Napisz jedno zdanie o Warszawie."], sp1, use_tqdm=False); W["ttft_krotki_ms"] = round((time.time() - t) * 1000)
     sp256 = SamplingParams(max_tokens=256, temperature=0, ignore_eos=True)
     t = time.time(); llm.generate(["Opowiedz o Krakowie."], sp256, use_tqdm=False); d1 = time.time() - t
     W["tok_s"] = round(256 / d1, 1)
+    W["tpot_ms"] = round(d1 / 256 * 1000, 2)                       # czas na jeden token wyjścia, 1 strumień
+    W["odp_300_s"] = round(W["ttft_krotki_ms"] / 1000 + 300 * d1 / 256, 2)  # krótka prośba, odpowiedź 300 tokenów
     t = time.time(); llm.generate([f"Opowiedz o mieście numer {i}." for i in range(32)], sp256, use_tqdm=False); d32 = time.time() - t
     W["tok_s_32"] = round(32 * 256 / d32, 1)
 
@@ -138,6 +145,7 @@ def pomiar(repo: str, max_len: int, czat: bool) -> dict:
                   for z in stres]
         W["q4"][wariant] = {z["id"]: {"odpowiedz": t.strip(), "tokeny": n} for z, (t, n, f) in zip(stres, odpowiedzi(teksty, sp, "Jestes pomocnym asystentem."))}
     W["t_koniec"] = time.time()
+    cache.commit()
     return W
 
 

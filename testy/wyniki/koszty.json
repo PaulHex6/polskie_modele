@@ -1,0 +1,18 @@
+{
+ "przebiegi": [
+  {
+   "repo": "speakleash/Bielik-11B-v3.2-Instruct",
+   "data": "2026-12-18 13:34",
+   "gpu_s": 112.2,
+   "usd": 0.261,
+   "blad": "RuntimeError('Engine core initialization failed. See root cause above. Failed core proc(s): {}')"
+  },
+  {
+   "repo": "speakleash/Bielik-PL-11B-v3.0-Instruct",
+   "data": "2026-12-18 13:36",
+   "gpu_s": 89.7,
+   "usd": 0.209,
+   "blad": "RuntimeError('Engine core initialization failed. See root cause above. Failed core proc(s): {}')"
+  }
+ ]
+}
