@@ -13,6 +13,9 @@ CENA_H = 7.49 + 8 * 0.0472 + 64 * 0.0080   # B200 + 8 rdzeni + 64 GiB, modal.com
 korpus = json.loads((ROOT / "testy" / "dane" / "korpus.json").read_text(encoding="utf-8"))
 znaki_pl = sum(len(a["pl"]) for a in korpus)
 
+BEZ_SZABLONU = {"Voicelab/trurl-2-13b", "Voicelab/trurl-2-7b", "OPI-PG/Qra-13b", "OPI-PG/Qra-7b", "Azurro/APT3-1B-Instruct-v1"}  # brak chat_template w repo (sprawdzone 18.12.2026); nowsze pomiary zapisują czat_faktyczny
+UWAGI = {"speakleash/Bielik-11B-v3.2-Instruct": "Cold start z jednorazową kompilacją jąder flashinfer do cache (pierwszy model na B200); kolejne modele 11B: 69–107 s.",
+         "CYFRAGOVPL/PLLuM-8x7B-instruct-2412": "Pierwszy start mieszanki ekspertów na B200: rozgrzewka vLLM 676 s (jądra MoE), ładowanie wag 106 s; jądra są już w cache, kolejny start byłby krótszy. Koszt 1,99 USD głównie przez to."}
 p4 = ROOT / "dane" / "04_nasze_pomiary.json"
 D = json.loads(p4.read_text(encoding="utf-8"))
 D["b200"] = {"opis": f"Pomiary na B200 w Modal, vLLM, BF16, temperatura 0, bez trybu myślenia. Cena kontenera {CENA_H:.2f} USD/h. Skrypt testy/modal_pomiar.py.", "modele": {}}
@@ -28,7 +31,9 @@ for f in sorted(WYN.glob("*__*.json")):
          "pl_do_en": round(q1["pl"] / q1["en"], 2),
          "tokeny_pl_100_slow": round(q1["pl"] / q1["slow_en"] * 100), "tokeny_en_100_slow": round(q1["en"] / q1["slow_en"] * 100),
          "belebele_en": round(q2["en"]["trafne"] / q2["en"]["n"] * 100, 1), "belebele_pl": round(q2["pl"]["trafne"] / q2["pl"]["n"] * 100, 1),
-         "vllm": W.get("vllm"), "max_len": W.get("max_len"), "czat": W.get("czat")}
+         "vllm": W.get("vllm"), "max_len": W.get("max_len"),
+         "tryb": "czat" if W.get("czat_faktyczny", W.get("czat") and repo not in BEZ_SZABLONU) else "uzupełnianie tekstu (brak szablonu czatu)",
+         "uwaga_pomiaru": UWAGI.get(repo)}
     oc = WYN / "ocena" / f.name
     if oc.exists():
         O = json.loads(oc.read_text(encoding="utf-8"))

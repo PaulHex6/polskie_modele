@@ -104,6 +104,97 @@
    "gpu_s": 138.0,
    "usd": 0.321,
    "blad": null
+  },
+  {
+   "repo": "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct",
+   "data": "2026-12-18 14:29",
+   "gpu_s": 113.2,
+   "usd": 0.264,
+   "blad": null
+  },
+  {
+   "repo": "speakleash/Bielik-Minitron-7B-v3.0-Instruct",
+   "data": "2026-12-18 14:29",
+   "gpu_s": 0,
+   "usd": 0.0,
+   "blad": "pobieranie: ExecutionError('Could not deserialize remote exception due to local error:\\nDeserialization failed because the \\'httpx2\\' module is not available in the local environment.\\nThis can happen if your local environment does not have the remote exception definitions.\\nHere is the remote traceback:\\nhttpx"
+  },
+  {
+   "repo": "speakleash/Bielik-4.5B-v3.0-Instruct",
+   "data": "2026-12-18 14:30",
+   "gpu_s": 2.2,
+   "usd": 0.005,
+   "blad": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/wagi/speakleash/Bielik-4.5B-v3.0-Instruct'. Use `repo_type` argument if needed.\")"
+  },
+  {
+   "repo": "CYFRAGOVPL/PLLuM-4B-instruct-2512",
+   "data": "2026-12-18 14:31",
+   "gpu_s": 30.2,
+   "usd": 0.07,
+   "blad": "OSError(\"Can't load image processor for '/wagi/CYFRAGOVPL/PLLuM-4B-instruct-2512'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure '/wagi/CYFRAGOVPL/PLLuM-4B-instruct-2512' is the correct path to a directory containing a preprocessor_config.json file\")"
+  },
+  {
+   "repo": "cpral/Poziomka-Instruct-2026-10-20",
+   "data": "2026-12-18 14:32",
+   "gpu_s": 21.3,
+   "usd": 0.05,
+   "blad": "SerializationError(\"Failed to serialize exception 1 validation error for ModelConfig\\n  Value error, The repository /wagi/cpral/Poziomka-Instruct-2026-10-20 contains custom code which must be executed to correctly load the model. You can inspect the repository content at /wagi/cpral/Poziomka-Instruct-2026-10-20 .\\n You can inspect the repository content at https://hf.co//wagi/cpral/Poziomka-Instruct-2026-10-20.\\nPlease pass the argument `trust_remote_code=True` to allow custom code to be run. [t"
+  },
+  {
+   "repo": "speakleash/Bielik-7B-Instruct-v0.1",
+   "data": "2026-12-18 14:35",
+   "gpu_s": 87.2,
+   "usd": 0.203,
+   "blad": null
+  },
+  {
+   "repo": "CYFRAGOVPL/Llama-PLLuM-8B-instruct-2512",
+   "data": "2026-12-18 14:38",
+   "gpu_s": 104.2,
+   "usd": 0.243,
+   "blad": null
+  },
+  {
+   "repo": "OPI-PG/Qra-7b",
+   "data": "2026-12-18 14:40",
+   "gpu_s": 98.2,
+   "usd": 0.229,
+   "blad": null
+  },
+  {
+   "repo": "Voicelab/trurl-2-7b",
+   "data": "2026-12-18 14:43",
+   "gpu_s": 97.7,
+   "usd": 0.227,
+   "blad": null
+  },
+  {
+   "repo": "eryk-mazus/polka-1.1b-chat",
+   "data": "2026-12-18 14:45",
+   "gpu_s": 66.8,
+   "usd": 0.155,
+   "blad": null
+  },
+  {
+   "repo": "Azurro/APT3-1B-Instruct-v1",
+   "data": "2026-12-18 14:46",
+   "gpu_s": 69.8,
+   "usd": 0.163,
+   "blad": null
+  },
+  {
+   "repo": "CYFRAGOVPL/PLLuM-8x7B-instruct-2412",
+   "data": "2026-12-18 15:05",
+   "gpu_s": 855.1,
+   "usd": 1.991,
+   "blad": null
+  },
+  {
+   "repo": "CYFRAGOVPL/Llama-PLLuM-70B-instruct-2512",
+   "data": "2026-12-18 15:15",
+   "gpu_s": 257.5,
+   "usd": 0.599,
+   "blad": null
   }
  ]
 }

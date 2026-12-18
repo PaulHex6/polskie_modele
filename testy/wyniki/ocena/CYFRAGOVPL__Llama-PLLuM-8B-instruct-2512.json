@@ -1,0 +1,128 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Model nagminnie dodaje wstępy typu „Oto…” mimo polecenia „podaj tylko tłumaczenie” i często łamie wymóg jednego zdania w streszczeniach, a część z nich to po prostu skopiowany tekst. W zadaniach gramatycznych popełnia poważne błędy: liczebniki w w02, składnię w w10, odwrócenie ról w w06 i niepoprawione „w każdym bądź razie” w w04.",
+ "A": {
+  "s01": [
+   1,
+   2
+  ],
+  "s02": [
+   1,
+   2
+  ],
+  "s03": [
+   1,
+   2
+  ],
+  "s04": [
+   2,
+   2
+  ],
+  "s05": [
+   0,
+   2
+  ],
+  "s06": [
+   0,
+   2
+  ],
+  "s07": [
+   2,
+   2
+  ],
+  "s08": [
+   0,
+   2
+  ],
+  "s09": [
+   1,
+   2
+  ],
+  "s10": [
+   1,
+   2
+  ],
+  "t01": [
+   1,
+   2
+  ],
+  "t02": [
+   1,
+   2
+  ],
+  "t03": [
+   1,
+   1
+  ],
+  "t04": [
+   1,
+   1
+  ],
+  "t05": [
+   1,
+   2
+  ],
+  "t06": [
+   1,
+   2
+  ],
+  "t07": [
+   1,
+   2
+  ],
+  "t08": [
+   1,
+   2
+  ],
+  "t09": [
+   1,
+   2
+  ],
+  "t10": [
+   1,
+   2
+  ],
+  "w01": [
+   2,
+   2
+  ],
+  "w02": [
+   0,
+   1
+  ],
+  "w03": [
+   1,
+   2
+  ],
+  "w04": [
+   1,
+   2
+  ],
+  "w05": [
+   2,
+   2
+  ],
+  "w06": [
+   0,
+   2
+  ],
+  "w07": [
+   1,
+   2
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   2,
+   2
+  ],
+  "w10": [
+   1,
+   1
+  ]
+ },
+ "q3_tresc": 1.03,
+ "q3_polszczyzna": 1.87
+}

@@ -1,0 +1,128 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Streszczenia często pomijają kluczowe wątki lub zniekształcają fakty (s05, s08), a s06 to niemal dosłowne przepisanie tekstu zamiast streszczenia. W zadaniach gramatycznych pojawiają się błędy fleksyjne (w10: „dwojgu dzieci” zamiast „dwojgu dzieciom”, w01: brak przyimka „z”), a w przekładach zdarzają się kalki i pominięcia (t05, t06, t09).",
+ "A": {
+  "s01": [
+   1,
+   2
+  ],
+  "s02": [
+   1,
+   2
+  ],
+  "s03": [
+   2,
+   2
+  ],
+  "s04": [
+   2,
+   2
+  ],
+  "s05": [
+   1,
+   2
+  ],
+  "s06": [
+   0,
+   1
+  ],
+  "s07": [
+   2,
+   2
+  ],
+  "s08": [
+   1,
+   2
+  ],
+  "s09": [
+   2,
+   2
+  ],
+  "s10": [
+   2,
+   2
+  ],
+  "t01": [
+   2,
+   2
+  ],
+  "t02": [
+   2,
+   2
+  ],
+  "t03": [
+   1,
+   2
+  ],
+  "t04": [
+   2,
+   2
+  ],
+  "t05": [
+   2,
+   1
+  ],
+  "t06": [
+   2,
+   1
+  ],
+  "t07": [
+   2,
+   2
+  ],
+  "t08": [
+   2,
+   2
+  ],
+  "t09": [
+   1,
+   1
+  ],
+  "t10": [
+   2,
+   2
+  ],
+  "w01": [
+   1,
+   1
+  ],
+  "w02": [
+   2,
+   2
+  ],
+  "w03": [
+   2,
+   2
+  ],
+  "w04": [
+   2,
+   2
+  ],
+  "w05": [
+   2,
+   2
+  ],
+  "w06": [
+   2,
+   2
+  ],
+  "w07": [
+   1,
+   2
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   2,
+   2
+  ],
+  "w10": [
+   1,
+   2
+  ]
+ },
+ "q3_tresc": 1.63,
+ "q3_polszczyzna": 1.83
+}

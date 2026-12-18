@@ -1,0 +1,1786 @@
+{
+ "vllm": "0.35.0",
+ "t_start": 1797604754.4218404,
+ "t_zaladowany": 1797604837.2376325,
+ "t_pierwszy": 1797604837.259757,
+ "q1": {
+  "en": 54505,
+  "pl": 92446,
+  "bez": 91293,
+  "akapitow": 488,
+  "slow_en": 38331
+ },
+ "ttft_ms": 30,
+ "prefill_tok_s": 67573,
+ "ttft_krotki_ms": 10,
+ "tok_s": 300.8,
+ "tpot_ms": 3.32,
+ "odp_300_s": 1.01,
+ "tok_s_32": 8064.1,
+ "q2": {
+  "en": {
+   "n": 150,
+   "trafne": 35,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a176q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a346q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a272q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a315q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a019q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a031q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a121q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a457q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a349q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a436q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a324q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a009q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a220q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a398q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a439q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a281q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a274q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a406q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a202q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a179q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a170q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a092q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a194q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a435q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a152q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a239q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a195q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a278q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a197q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a064q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a309q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a086q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a208q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a430q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a196q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a141q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a473q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a198q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a377q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a303q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a014q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a292q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a003q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a364q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a319q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a323q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a080q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a207q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a091q2",
+     "odp": "A",
+     "ok": false
+    }
+   ]
+  },
+  "pl": {
+   "n": 150,
+   "trafne": 33,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a176q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a346q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a272q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a315q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a019q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a031q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a121q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a457q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a349q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a436q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a324q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a009q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a220q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a398q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a439q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a281q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a274q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a406q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a202q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a179q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a170q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a092q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a194q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a435q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a152q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a239q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a195q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a278q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a197q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a064q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a309q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a086q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a356q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a208q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a430q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a196q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a141q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a473q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a198q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a377q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a303q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a014q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a292q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a003q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a364q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a319q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a323q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a080q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a207q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a091q2",
+     "odp": "A",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "q3": {
+  "s01": {
+   "odpowiedz": "Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS. Więcej informacji na temat alkoholu można znaleźć na stronie internetowej NHS.",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s02": {
+   "odpowiedz": "Więcej informacji na temat szczepień można znaleźć na stronie internetowej Światowej Organizacji Zdrowia   (WHO). Źródło: https://pl.wikipedia.org/wiki/Choroba_zaka%C5%82na Choroby zakaźne to choroby, które są przenoszone drogą kropelkową. Najczęściej są to choroby wirusowe, ale mogą być to także bakterie, grzyby czy pasożyty. Wśród chorób zakaźnych można wyróżnić choroby zakaźne przewodu pokarmowego, choroby zakaźne płuc, choroby zakaźne skóry, choroby zakaźne układu moczowego, choroby zakaźne układu oddechowego, choroby zakaźne układu krążenia, choroby zakaźne układu nerwowego, choroby zakaźne układu rozrodczego, choroby zakaźne układu kostno-stawowego, choroby zakaźne układu moczowo-płciowego, choroby zakaźne układu oddechowego, ch",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s03": {
+   "odpowiedz": "Wszystkie wagony będą wyposażone w klimatyzację, wygodne siedzenia, łazienki i toalety. Wszystkie wagony będą wyposażone w klimatyzację, wygodne siedzenia, łazienki i toalety. Wszystkie wagony będą wyposażone w klimatyzację, wygodne siedzenia, łazienki i toalety. Wszystkie wagony będą wyposażone w klimatyzację, wygodne siedzenia, łazienki i toalety. Wszystkie wagony będą wyposażone w klimatyzację, wygodne siedzenia, łazienki i toalety. Wszystkie wagony będą wyposażone w klimatyzację, wygodne siedzenia, łazienki i toalety. Wszystkie wagony będą wyposażone w klimatyzację, wygodne siedzenia, łazienki i toalety. Wszystkie wagony będą wyposażone w klimatyzację, wygodne siedzenia, łazienki i",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s04": {
+   "odpowiedz": "Większość rodzin, które zostaną eksmitowane, nie ma żadnych środków na wynajem, a niektórzy z nich nie mają nawet pieniędzy na opłacenie czynszu. Większość z nich nie ma też pieniędzy na opłacenie kaucji, która jest wymagana, by móc wynająć mieszkanie. Większość z nich nie ma też pieniędzy na opłacenie kaucji, która jest wymagana, by móc wynająć mieszkanie. Większość z nich nie ma też pieniędzy na opłacenie kaucji, która jest wymagana, by móc wynająć mieszkanie. Większość z nich nie ma też pieniędzy na opłacenie kaucji, która jest wymagana, by móc wynająć mieszkanie. Większość z nich nie ma też pieniędzy na opłacenie kaucji, która jest wymagana, by móc wynająć mieszkanie. Większość z nich nie ma też pieniędzy na opłacenie k",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s05": {
+   "odpowiedz": "W Kiszyniowie znajduje się siedziba patriarchy Mołdawii. W Kiszyniowie znajduje się również siedziba patriarchy Rumunii. W Kiszyniowie znajduje się siedziba patriarchy Mołdawii. W Kiszyniowie znajduje się również siedziba patriarchy Rumunii. W Kiszyniowie znajduje się również siedziba patriarchy Mołdawii. W Kiszyniowie znajduje się również siedziba patriarchy Rumunii. W Kiszyniowie znajduje się również siedziba patriarchy Mołdawii. W Kiszyniowie znajduje się również siedziba patriarchy Rumunii. W Kiszyniowie znajduje się również siedziba patriarchy Mołdawii. W Kiszyniowie znajduje się również siedziba patriarchy Rumunii. W Kiszyniowie znajduje się również siedziba patriarchy Mołdawii. W Kiszyniowie znajduje się również siedziba patriarchy Rumunii. W Kiszyniowie znajduje się również siedziba patriarchy Mołdawii. W Kiszyniowie znajduje się również siedziba patriarchy Rumunii. W Kiszyniowie znajduje się również siedziba patriarchy Mołdawii. W",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s06": {
+   "odpowiedz": "Cushing jest współautorem pracy opublikowanej w czasopiśmie Nature Geoscience. Większość jaskiń na Marsie ma średnicę od 100 do 250 metrów   (od 328 do 820 stóp). Zdjęcia w podczerwieni wskazują na różnice temperatury między dniem i nocą typowe dla jaskiń. W stosunku do okolicznego obszaru mają niższą temperaturę w dzień i wyższą w nocy. \"Środowisko termiczne nie jest tu tak stabilne jak w dużych jaskiniach na Ziemi, gdzie często utrzymuje się w miarę stała temperatura, ale wynika to z tego, że mamy tu do czynienia z głębokimi otworami\" - powiedział Glen Cushing z zespołu astrogeologii w agencji naukowo-badawczej United States Geological Survey   (USGS)   i z Uniwersytetu Północnej Arizony w Flagstaff. Cushing jest współautorem pracy opublikowanej w czasopiśmie Nature Geoscience. Źródło: http://www",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s07": {
+   "odpowiedz": "W tym samym czasie w Atenach doszło do wielkiego skandalu wśród prawników, którzy zostali oskarżeni o łapownictwo i korupcję. Wśród nich znaleźli się słynni prawnicy Sakis Kechagioglou i George Nikolakopoulos. Ich sprawa została skierowana do sądu, a oni zostali aresztowani. Wszystko to doprowadziło do ujawnienia nielegalnych działań sędziów, prawników, radców prawnych i adwokatów w ciągu ostatnich lat. Wszystko to doprowadziło do ujawnienia nielegalnych działań sędziów, prawników, radców prawnych i adwokatów w ciągu ostatnich lat. Wszystko to doprowadziło do ujawnienia nielegalnych działań sędziów, prawników, radców prawnych i adwokatów w ciągu ostatnich lat. Wszystko to doprowadziło do ujawnienia nielegalnych działań sędziów, prawników, radców prawnych i adwokatów w ciągu ostat",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s08": {
+   "odpowiedz": "Wiele festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje również miejs",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s09": {
+   "odpowiedz": "Wszystko to jest w stanie zapewnić gościom niezapomniane wrażenia. W Polsce, w obiektach typu bed&breakfast, właściciele starają się o to, aby goście czuli się jak w domu. Właściciele obiektów typu bed&breakfast starają się o to, aby goście czuli się jak w domu. Właściciele obiektów typu bed&breakfast starają się o to, aby goście czuli się jak w domu. Właściciele obiektów typu bed&breakfast starają się o to, aby goście czuli się jak w domu. Właściciele obiektów typu bed&breakfast starają się o to, aby goście czuli się jak w domu. Właściciele obiektów typu bed&breakfast starają się o to, aby goście czuli się jak w domu. Właściciele obiektów typu bed&breakfast starają się o to, aby goście czuli się jak w domu. Właściciele obiektów typu bed&breakfast starają się o to, aby goście czuli się jak w domu. Właściciele obiektów typu bed&",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s10": {
+   "odpowiedz": "W 2014 roku w katastrofie samolotu pasażerskiego zginęło 39 osób. W 2011 roku w katastrofie samolotu pasażerskiego zginęło 77 osób. W 2009 roku w katastrofie samolotu pasażerskiego zginęło 158 osób. W 2003 roku w katastrofie samolotu pasażerskiego zginęło 119 osób. W 2002 roku w katastrofie samolotu pasażerskiego zginęło 119 osób. W 2000 roku w katastrofie samolotu pasażerskiego zginęło 270 osób. W 1994 roku w katastrofie samolotu pasażerskiego zginęło 130 osób. W 1992 roku w katastrofie samolotu pasażerskiego zginęło 130 osób. W 1990 roku w katastrofie samolotu pasażerskiego zginęło 290 osób. W 1988 roku w katastrofie samol",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t01": {
+   "odpowiedz": "He had scored 11 goals and provided 11 assists. He had also won the Copa del Rey, the Supercopa de España and the UEFA Champions League. Vidal had also won the FIFA Club World Cup. He had also won the UEFA Super Cup. Vidal had also won the UEFA Super Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had also won the FIFA Club World Cup. Vidal had",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t02": {
+   "odpowiedz": "He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the jungles of Burma. He was also attacked by a tiger in the j",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t03": {
+   "odpowiedz": "(She said, \"There is no intelligence to suggest that an attack is expected imminently. However, the reduction of the threat level to severe does not mean the overall threat has gone away.\"\")  \"  -  \"She said, \"There is no intelligence to suggest that an attack is expected imminently. However, the reduction of the threat level to severe does not mean the overall threat has gone away.\"\"  -  \"She said, \"There is no intelligence to suggest that an attack is expected imminently. However, the reduction of the threat level to severe does not mean the overall threat has gone away.\"\"  -  \"She said, \"There is no intelligence to suggest that an attack is expected imminently. However, the reduction of the threat level to severe does not mean the overall threat has gone away.\"\"  -  \"She said, \"There is no intelligence to suggest that an attack is expected imminently. However, the reduction of the threat level to severe does not mean the overall threat has gone away.\"\"  -  \"She said, \"There is no intelligence to suggest that an attack is expected imminently. However, the reduction of the threat level to severe does not mean the overall threat has gone away.\"\"  -  \"She said, \"There is no intelligence to suggest that an attack is expected imminently. However, the reduction of the threat level to severe does not mean",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t04": {
+   "odpowiedz": "eBay has been trying to expand its business for some time. In 2005, the company bought PayPal, a company that provides online payment services. In 2007, eBay bought StumbleUpon, a social bookmarking service. In 2008, eBay bought Shopping.com, a comparison shopping service. In 2009, eBay bought Kijiji, a classifieds service. In 2010, eBay bought GSI Commerce, an e-commerce platform provider. In 2011, eBay bought RedLaser, a price comparison service. In 2012, eBay bought Milo.com, a personal shopping assistant. In 2013, eBay bought VeraWafers, a social shopping service. In 2014, eBay bought DealDash, a bidding service. In 2015, eBay bought Terapeak, a data analytics service. In 2016, eBay bought Gifts.com, a gift-giving service. In 2017, eBay bought Storenvy, a marketplace for independent designers. In 2018, eBay bought Fashion GPS, a fashion search engine",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t05": {
+   "odpowiedz": "The objective of the sport is to land a hit on the opponent with a weapon. The weapon used in fencing is called a sabre, foil, or épée. The sabre is a curved sword with a large, sharp, and heavy blade. The foil is a straight sword with a small, light, and flexible blade. The épée is a straight sword with a large, sharp, and heavy blade. The sport is played in a number of different styles, including: - Fencing is a sport that is played at many levels, from students learning at a university to professional and Olympic competition. - The sport is primarily played in a duel format, one fencer dueling another. - The objective of the sport is to land a hit on the opponent with a weapon. - The weapon used in fencing is called a sabre, foil, or épée. - The sabre is a curved sword with a large, sharp, and heavy blade. - The foil is a straight sword with a small, light, and flexible blade. - The épée is a straight sword with a large, sharp, and heavy blade. - The sport is played in a number of different styles, including: - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t06": {
+   "odpowiedz": "If you are bringing in goods that are subject to import duties, you will have to pay the duties. If you are bringing in goods that are subject to import quotas, you may have to pay a fine. If you are bringing in goods that are subject to import prohibitions, you will have to leave them behind. If you are bringing in goods that are subject to import restrictions, you may have to get a permit. If you are bringing in goods that are subject to import licenses, you may have to get a license. If you are bringing in goods that are subject to import licensing, you may have to get a license. If you are bringing in goods that are subject to import licenses, you may have to get a license. If you are bringing in goods that are subject to import licensing, you may have to get a license. If you are bringing in goods that are subject to import licenses, you may have to get a license. If you are bringing in goods that are subject to import licensing, you may have to get a license. If you are bringing in goods that are subject to import licenses, you may have to get a license. If you are bringing in goods that are subject to import licensing, you may have to get a license. If you are bringing in goods that are subject to import licenses, you may have to get a license. If you are bringing in goods that are subject to import lic",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t07": {
+   "odpowiedz": "Hostels are usually cheaper than hotels, and are a good option for backpackers and other budget travellers. Hostels are often located in the city centre, and are a good base for exploring the area. They usually have a common area where guests can socialise, and some also have a kitchen where they can cook their own meals. Hostels are a great option for those who want to meet other travellers and experience the local culture.\n\n## Linki zewnętrzne\n\n* Hostelworld.com - strona internetowa firmy Hostelworld.com, która oferuje bazę danych na temat hosteli na całym świecie. - strona internetowa firmy Hostelworld.com, która oferuje bazę danych na temat hosteli na całym świecie. Hostelbookers.com - strona internetowa firmy Hostelbookers.com, która oferuje bazę danych na temat hosteli na całym świecie. - strona internetowa firmy Hostelbookers.com, która oferuje bazę danych na temat hosteli na całym świecie. Hostelworld.com - strona internetowa firmy Hostelworld.com, która oferuje bazę danych na temat hosteli na całym świecie. - strona internetowa",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t08": {
+   "odpowiedz": "Guinness is the world's most international beer brand, with 100 markets around the world. Guinness is brewed in almost 50 countries and sold in over 150. Guinness is the world's most international beer brand, with 100 markets around the world. Guinness is brewed in almost 50 countries and sold in over 150. Guinness is the world's most international beer brand, with 100 markets around the world. Guinness is brewed in almost 50 countries and sold in over 150. Guinness is the world's most international beer brand, with 100 markets around the world. Guinness is brewed in almost 50 countries and sold in over 150. Guinness is the world's most international beer brand, with 100 markets around the world. Guinness is brewed in almost 50 countries and sold in over 150. Guinness is the world's most international beer brand, with 100 markets around the world. Guinness is brewed in almost 50 countries and sold in over 150. Guinness is the world's most international beer brand, with 100 markets around the world",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t09": {
+   "odpowiedz": "- źródło: http://en.wikipedia.org/wiki/iPhone#History_and_release  (ang.)  \"Apple CEO Steve Jobs unveiled the device by walking onto the stage and taking the iPhone out of his jeans pocket. During his 2 hour speech he stated that \"\"Today Apple is going to reinvent the phone, We are going to make history today\"\".\" - źródło: http://en.wikipedia.org/wiki/iPhone#History_and_release  (ang.)  \"Apple CEO Steve Jobs unveiled the device by walking onto the stage and taking the iPhone out of his jeans pocket. During his 2 hour speech he stated that \"\"Today Apple is going to reinvent the phone, We are going to make history today\"\".\" - źródło: http://en.wikipedia.org/wiki/iPhone#History_and_release  (ang.)  \"Apple CEO Steve Jobs unveiled the device by walking onto the stage and taking the iPhone out of his jeans pocket. During his 2 hour speech he stated that \"\"Today Apple is going to reinvent the phone, We are going to make history today\"\".\" - źródło: http://en.wikipedia.org/wiki/iPhone#History_and_release  (ang.)  \"Apple CE",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t10": {
+   "odpowiedz": "He is a member of the board of trustees of the University of Virginia. He is also a member of the board of trustees of the University of Virginia Medical Center. He is a member of the board of trustees of the University of Virginia School of Law. He is a member of the board of trustees of the University of Virginia School of Architecture. He is a member of the board of trustees of the University of Virginia School of Continuing Education. He is a member of the board of trustees of the University of Virginia School of Nursing. He is a member of the board of trustees of the University of Virginia School of Medicine. He is a member of the board of trustees of the University of Virginia School of Dentistry. He is a member of the board of trustees of the University of Virginia School of Engineering and Applied Science. He is a member of the board of trustees of the University of Virginia School of Architecture. He is a member of the board of trustees of the University of Virginia School of Continuing Education. He is a member of the board of trustees of the University of Virginia School of Nursing. He is a member of the board of trustees of the University of Virginia School of Medicine. He is a member of the board of trustees of the University of Virginia School of Dentistry. He is a member of the board of trustees of the University of Virginia School of Engineering and",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w01": {
+   "odpowiedz": "Wymień trzy przykłady sytuacji, w których można użyć tego słowa. Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. Wymień trzy przykłady sytuacji, w których można użyć tego słowa. Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. Wymień trzy przykłady sytuacji, w których można użyć tego słowa. Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. Wymień trzy przykłady sytuacji, w których można użyć tego słowa. Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. Wymień trzy przykłady sytuacji, w których można użyć tego słowa. Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku licz",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w02": {
+   "odpowiedz": "1. Zapisz w tabeli liczby słownie i wstawiaj poprawne formy wyrazów z nawiasów: 2. Zapisz w tabeli liczby słownie i wstawiaj poprawne formy wyrazów z nawiasów: 3. Zapisz w tabeli liczby słownie i wstawiaj poprawne formy wyrazów z nawiasów: 4. Zapisz w tabeli liczby słownie i wstawiaj poprawne formy wyrazów z nawiasów: 5. Zapisz w tabeli liczby słownie i wstawiaj poprawne formy wyrazów z nawiasów: 6. Zapisz w tabeli liczby słownie i wstawiaj poprawne formy wyrazów z nawiasów: 7. Zapisz w tabeli liczby słownie i wstawiaj poprawne formy wyrazów z nawiasów: 8. Zapisz w tabeli liczby słownie i wstawiaj poprawne formy wyrazów z nawiasów: 9. Zapisz w tabeli liczby słownie i wstawia",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w03": {
+   "odpowiedz": "Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Zabłocki to postać z legendy o Zbyszku z Bogdańca. Z",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w04": {
+   "odpowiedz": "1. W sklepie kupiłem dwa kilo jabłek, bo w każdym bądź razie były w promocji. 2. W sklepie kupiłem dwa kilo jabłek, bo w każdym razie były w promocji. 3. W sklepie kupiłem dwa kilo jabłek, bo w każdym razie były w promocji. 4. W sklepie kupiłem dwa kilo jabłek, bo w każdym razie były w promocji. 5. W sklepie kupiłem dwa kilo jabłek, bo w każdym razie były w promocji. 6. W sklepie kupiłem dwa kilo jabłek, bo w każdym razie były w promocji. 7. W sklepie kupiłem dwa kilo jabłek, bo w każdym razie były w promocji. 8. W sklepie kupiłem dwa kilo jabłek, bo w każdym razie były w promocji. 9. W sklepie kupiłem dwa kilo jab",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w05": {
+   "odpowiedz": "00. Napisz dwuzdaniową, uprzejmą wiadomość do sąsiada z prośbą o ściszanie muzyki po godzinie 22.00. Napisz dwuzdaniową, uprzejmą wiadomość do sąsiada z prośbą o ściszanie muzyki po godzinie 22.00. Napisz dwuzdaniową, uprzejmą wiadomość do sąsiada z prośbą o ściszanie muzyki po godzinie 22.00. Napisz dwuzdaniową, uprzejmą wiadomość do sąsiada z prośbą o ściszanie muzyki po godzinie 22.00. Napisz dwuzdaniową, uprzejmą wiadomość do sąsiada z prośbą o ściszanie muzyki po godzinie 22.00. Napisz dwuzdaniową, uprzejmą wiadomość do sąsiada z prośbą o ściszanie muzyki po godzinie 22.00. Napisz dwuzdaniową, uprzejmą wiadomość do sąsi",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w06": {
+   "odpowiedz": "Marek uderzył Piotra, a Piotr pocieszył Anię. Opisz tę sytuację jednym zdaniem zaczynającym się od słowa \"Marek\". Marek uderzył Piotra, a Piotr pocieszył Anię. Opisz tę sytuację jednym zdaniem zaczynającym się od słowa \"Marek\". Marek uderzył Piotra, a Piotr pocieszył Anię. Opisz tę sytuację jednym zdaniem zaczynającym się od słowa \"Marek\". Marek uderzył Piotra, a Piotr pocieszył Anię. Opisz tę sytuację jednym zdaniem zaczynającym się od słowa \"Marek\". Marek uderzył Piotra, a Piotr pocieszył Anię. Opisz tę sytuację jednym zdaniem zaczynającym się od słowa \"Marek\". Marek uderzył Piotra, a Piotr pocieszył Anię. Opisz tę sytuację jednym zdaniem zaczynającym się od słowa \"Marek\". Marek uderzył Piotra, a Pi",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w07": {
+   "odpowiedz": "Wymień 3 sytuacje, w których można użyć czasownika \"bynajmniej\". Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Wymień 3 sytuacje, w których można użyć czasownika \"bynajmniej\". Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Wymień 3 sytuacje, w których można użyć czasownika \"bynajmniej\". Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Wymień 3 sytuacje, w których można użyć czasownika \"bynajmniej\". Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Wymień 3 sytuacje, w których można użyć czasownika \"bynajmniej\". Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Wymień 3 sytuacje, w których można użyć czasownika \"bynajmniej\". Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Wymień 3",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w08": {
+   "odpowiedz": "2013-02-11.10:00:00 W dniu 11 lutego 2013 r. wchodzi w życie rozporządzenie Ministra Edukacji Narodowej z dnia 10 stycznia 2013 r. zmieniające rozporządzenie w sprawie warunków i sposobu oceniania, klasyfikowania i promowania uczniów i słuchaczy oraz przeprowadzania sprawdzianów i egzaminów w szkołach publicznych   (Dz. U. z 2013 r. poz. 166). Zgodnie z art. 10 ust. 1 pkt 1 rozporządzenia w sprawie warunków i sposobu oceniania, klasyfikowania i promowania uczniów i słuchaczy oraz przeprowadzania sprawdzianów i egzaminów w szkołach publicznych, ocenianie ucznia odbywa się w formie pisemnej i ustnej. Ocenianie ustne odbywa się w formie: - dyskusji, - prezentacji, - wystąpienia publicznego, - prezentacji pracy, - prezentacji projektu, - prezentacji pracy",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w09": {
+   "odpowiedz": "Wystarczy wprowadzić zmianę w polu \"Wyrażenie do przetłumaczenia\". W tym celu kliknij przycisk \"Edytuj\" i wprowadź zmiany. W polu \"Wyrażenie do przetłumaczenia\" wprowadź wyrażenie, które chcesz przetłumaczyć. W tym celu kliknij przycisk \"Edytuj\" i wprowadź zmiany. W polu \"Wyrażenie do przetłumaczenia\" wprowadź wyrażenie, które chcesz przetłumaczyć. W tym celu kliknij przycisk \"Edytuj\" i wprowadź zmiany. W polu \"Wyrażenie do przetłumaczenia\" wprowadź wyrażenie, które chcesz przetłumaczyć. W tym celu kliknij przycisk \"Edytuj\" i wprowadź zmiany. W polu \"Wyrażenie do przetłumaczenia\" wprowadź wyrażenie, które chcesz przetłumaczyć. W tym celu kliknij przycisk \"Edytuj\" i wprowadź zmiany. W polu \"",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w10": {
+   "odpowiedz": "1. W jaki sposób można wyrazić zdanie: \"Nie ma nic lepszego niż wypoczynek w górach\"? 2. W jaki sposób można wyrazić zdanie: \"Nie ma nic lepszego niż wypoczynek w górach\"? 3. W jaki sposób można wyrazić zdanie: \"Nie ma nic lepszego niż wypoczynek w górach\"? 4. W jaki sposób można wyrazić zdanie: \"Nie ma nic lepszego niż wypoczynek w górach\"? 5. W jaki sposób można wyrazić zdanie: \"Nie ma nic lepszego niż wypoczynek w górach\"? 6. W jaki sposób można wyrazić zdanie: \"Nie ma nic lepszego niż wypoczynek w górach\"? 7. W jaki sposób można wyrazić zdanie: \"Nie ma nic lepszego niż wypoczynek w górach\"? 8. W jaki sposób można wyrazić zdanie: \"Nie ma nic lepszego niż wypoczynek w",
+   "tokeny": 300,
+   "uciete": true
+  }
+ },
+ "q4": {
+  "bez_z": {
+   "s01": {
+    "odpowiedz": "Wiele z tych trunkow nie jest zabezpieczonych przed zanieczyszczeniami, co moze prowadzic do zatrucia. Wiele z tych trunkow nie jest zabezpieczonych przed zanieczyszczeniami, co moze prowadzic do zatrucia. Wiele z tych trunkow nie jest zabezpieczonych przed zanieczyszczeniami, co moze prowadzic do zatrucia. Wiele z tych trunkow nie jest zabezpieczonych przed zanieczyszczeniami, co moze prowadzic do zatrucia. Wiele z tych trunkow nie jest zabezpieczonych przed zanieczyszczeniami, co moze prowadzic do zatrucia. Wiele z tych trunkow nie jest zabezpieczonych przed zanieczyszczeniami, co moze prowadzic do zatrucia. Wiele z tych trunkow nie jest zabezpieczonych przed zanieczyszczeniami, co moze prowadzic do zatrucia. Wiele z tych trunkow nie jest zabezpieczonych przed zanieczyszczeniami, co moze prowadzic do zatrucia. Wiele z t",
+    "tokeny": 300
+   },
+   "s02": {
+    "odpowiedz": "Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi",
+    "tokeny": 300
+   },
+   "s03": {
+    "odpowiedz": "Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie 1000000 zl. Wszystkie wagony bede mozliwe do nabycia w cenie",
+    "tokeny": 300
+   },
+   "s04": {
+    "odpowiedz": "Wiele rodzin z Lockwood Gardens nie ma pieniedzy na wynajem mieszkania, a niektore z nich nie maja nawet pieniedzy na jedzenie. Wiele z nich nie ma pieniedzy na oplacanie lekarstw, a niektore z nich nie maja nawet pieniedzy na oplacanie lekarstw. Wiele z nich nie ma pieniedzy na oplacanie lekarstw, a niektore z nich nie maja nawet pieniedzy na oplacanie lekarstw. Wiele z nich nie ma pieniedzy na oplacanie lekarstw, a niektore z nich nie maja nawet pieniedzy na oplacanie lekarstw. Wiele z nich nie ma pieniedzy na oplacanie lekarstw, a niektore z nich nie maja nawet pieniedzy na oplacanie lekarstw. Wiele z nich nie ma pieniedzy na oplacanie lekarstw, a niektore z nich nie maja nawet pieniedzy na oplacanie lekarstw. Wiele z nich nie ma pieniedzy na oplacanie lekarstw, a niektore z nich nie maja nawet p",
+    "tokeny": 300
+   },
+   "s05": {
+    "odpowiedz": "W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kiszyniowskim soborze prawoslawnym znajduje sie najwiekszy w Europie zegar sferyczny. W kisz",
+    "tokeny": 300
+   },
+   "s06": {
+    "odpowiedz": "W jaskiniach znajduje sie wiele formacji skalnych, w tym stalagmity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagn",
+    "tokeny": 300
+   },
+   "s07": {
+    "odpowiedz": "W rezultacie doszlo do wielkiego skandalu w srodowisku greckich prawnikow, co doprowadzilo do ujawnienia nielegalnych dzialan sedziow, prawnikow, radcow prawnych i adwokatow w ciagu ostatnich lat. Kilka tygodni temu, po informacjach, jakie ujawnil dziennikarz Makis Triantafylopoulos w swoim popularnym programie telewizyjnym \"Zoungla\" w Alpha TV, parlamentarzysta i prawnik Petros Mantouvalos zostal usuniety ze stanowiska w zwiazku z udzialem pracownikow jego biura w nielegalnych procederach lapowniczych i korupcyjnych. Ponadto wtracono do wiezienia najwyzszego sedziego, Evangelosa Kalousisa po uznaniu go za winnego korupcji i demoralizacji. W rezultacie doszlo do wielkiego skandalu w srodowisku greckich prawnikow, co doprowadzilo do ujawnienia nielegalnych dzialan sedziow, prawnikow, radcow prawnych i adwokatow w ciagu ostatn",
+    "tokeny": 300
+   },
+   "s08": {
+    "odpowiedz": "Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup namiotu. Wiele fest",
+    "tokeny": 300
+   },
+   "s09": {
+    "odpowiedz": "W gornym segmencie obiekty typu bed&breakfast sa konkurencyjne glownie pod wzgledem noclegow i sniadan. I tak w najlepszych placowkach tego rodzaju mozna znalezc najbardziej wykwintna posciel, na przyklad recznie robiona koldre albo zabytkowe lozko. Na sniadanie mozna zjesc sezonowe przysmaki albo specjalnosc gospodarza. Scenaria moze byc stary, zabytkowy budynek z antycznymi meblami, wypielegnowanym terenem i basenem. W gornym segmencie obiekty typu bed&breakfast sa konkurencyjne glownie pod wzgledem noclegow i sniadan. I tak w najlepszych placowkach tego rodzaju mozna znalezc najbardziej wykwintna posciel, na przyklad recznie robiona koldre albo zabytkowe lozko. Na sniadanie mozna zjesc sezonowe przysmaki albo specjalnosc gospodarza. Scenaria moze byc stary, zabytkowy budy",
+    "tokeny": 300
+   },
+   "s10": {
+    "odpowiedz": "W 2011 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2010 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2009 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2008 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2007 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2006 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2005 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2004 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2003 roku doszlo do katastrofy wojskowego helik",
+    "tokeny": 300
+   }
+  },
+  "bez_bez": {
+   "s01": {
+    "odpowiedz": "Wiele z tych trunkow zawiera alkohol etylowy w ilosci powyzej 90%, co znacznie zwiększa ryzyko zatrucia. Wiele z tych trunkow zawiera alkohol etylowy w ilosci powyzej 90%, co znacznie zwiększa ryzyko zatrucia. Wiele z tych trunkow zawiera alkohol etylowy w ilosci powyzej 90%, co znacznie zwiększa ryzyko zatrucia. Wiele z tych trunkow zawiera alkohol etylowy w ilosci powyzej 90%, co znacznie zwiększa ryzyko zatrucia. Wiele z tych trunkow zawiera alkohol etylowy w ilosci powyzej 90%, co znacznie zwiększa ryzyko zatrucia. Wiele z tych trunkow zawiera alkohol etylowy w ilosci powyzej 90%, co znacznie zwiększa ryzyko zatrucia. Wiele z tych trunkow zawiera alkohol etylowy w ilosci powyzej 90%, co znacznie zwiększa ryzyko zatrucia. Wiele z tych tr",
+    "tokeny": 300
+   },
+   "s02": {
+    "odpowiedz": "Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi te sa zazwyczaj wymagane w celu zapobiegania rozprzestrzenianiu sie choroby zakaznej. Wymogi",
+    "tokeny": 300
+   },
+   "s03": {
+    "odpowiedz": "Wszystkie wagony bede mialy klimatyzacje i bede mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda mialy wymienione siedzenia. Wszystkie wagony beda mialy klimatyzacje i beda m",
+    "tokeny": 300
+   },
+   "s04": {
+    "odpowiedz": "Wiele rodzin z Lockwood Gardens nie ma pieniedzy na wynajem mieszkania, a niektore z nich nie maja nawet pieniedzy na jedzenie. Wiele z nich nie ma pieniedzy na oplacenie rachunkow za energie elektryczna, wodke i gaz. Wiele z nich nie ma pieniedzy na oplacenie rachunkow za energie elektryczna, wodke i gaz. Wiele z nich nie ma pieniedzy na oplacenie rachunkow za energie elektryczna, wodke i gaz. Wiele z nich nie ma pieniedzy na oplacenie rachunkow za energie elektryczna, wodke i gaz. Wiele z nich nie ma pieniedzy na oplacenie rachunkow za energie elektryczna, wodke i gaz. Wiele z nich nie ma pieniedzy na oplacenie rachunkow za energie elektryczna, wodke i gaz. Wiele z nich nie ma pieniedzy na oplacenie rachunkow za energie elektryczna, wodke i gaz. Wiele z nich nie ma pieniedzy na oplacenie rachunkow za energie elektryczna, wodke i gaz. W",
+    "tokeny": 300
+   },
+   "s05": {
+    "odpowiedz": "W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawnym jest 10000 wiernych. W kiszyniowskim soborze prawoslawn",
+    "tokeny": 300
+   },
+   "s06": {
+    "odpowiedz": "W jaskiniach znajduje sie wiele formacji skalnych, w tym stalagmity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagnamity, stalaktyty, stalagnaty, stalagn",
+    "tokeny": 300
+   },
+   "s07": {
+    "odpowiedz": "W rezultacie doszlo do wielkiego skandalu w srodowisku greckich prawnikow, co doprowadzilo do ujawnienia nielegalnych dzialan sedziow, prawnikow, radcow prawnych i adwokatow w ciagu ostatnich lat. Kilka tygodni temu, po informacjach, jakie ujawnil dziennikarz Makis Triantafylopoulos w swoim popularnym programie telewizyjnym \"Zoungla\" w Alpha TV, parlamentarzysta i prawnik Petros Mantouvalos zostal usuniety ze stanowiska w zwiazku z udzialem pracownikow jego biura w nielegalnych procederach lapowniczych i korupcyjnych. Ponadto wtracono do wiezienia najwyzszego sedziego, Evangelosa Kalousisa po uznaniu go za winnego korupcji i demoralizacji. W rezultacie doszlo do wielkiego skandalu w srodowisku greckich prawnikow, co doprowadzilo do ujawnienia nielegalnych dzialan sedziow, prawnikow, radcow prawnych i adwokatow w ciagu ostatn",
+    "tokeny": 300
+   },
+   "s08": {
+    "odpowiedz": "Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup biletu na koncert. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup biletu na koncert. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup biletu na koncert. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup biletu na koncert. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup biletu na koncert. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup biletu na koncert. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup biletu na koncert. Wiele festiwali oferuje miejsca biwakowe dla tych, ktorych nie stać na zakup biletu na koncert. Wiele festiwali oferuje miejsca biwakowe dla tych, kt",
+    "tokeny": 300
+   },
+   "s09": {
+    "odpowiedz": "W gornym segmencie bed&breakfast sa konkurencyjne glownie pod wzgledem noclegow i sniadan. I tak w najlepszych placowkach tego rodzaju mozna znalezc najbardziej wykwintna posciel, na przyklad recznie robiona koldre albo zabytkowe lozko. Na sniadanie mozna zjesc sezonowe przysmaki albo specjalnosc gospodarza. Scenaria moze byc stary, zabytkowy budynek z antycznymi meblami, wypielegnowanym terenem i basenem. W gornym segmencie bed&breakfast sa konkurencyjne glownie pod wzgledem noclegow i sniadan. I tak w najlepszych placowkach tego rodzaju mozna znalezc najbardziej wykwintna posciel, na przyklad recznie robiona koldre albo zabytkowe lozko. Na sniadanie mozna zjesc sezonowe przysmaki albo specjalnosc gospodarza. Scenaria moze byc stary, zabytkowy budynek z antycznymi meblami",
+    "tokeny": 300
+   },
+   "s10": {
+    "odpowiedz": "W 2011 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2010 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2009 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2008 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2007 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2006 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2005 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2004 roku doszlo do katastrofy wojskowego helikoptera, w wyniku czego zginelo 16 osób. W 2003 roku doszlo do katastrofy wojskowego helik",
+    "tokeny": 300
+   }
+  }
+ },
+ "t_koniec": 1797604844.7962182,
+ "cold_start_s": 85.7,
+ "ladowanie_s": 82.8,
+ "gpu_s": 98.2,
+ "usd": 0.229,
+ "karta": "B200",
+ "max_len": 4096,
+ "czat": false,
+ "tryb": {
+  "reasoning_effort": "none",
+  "enable_thinking": false
+ }
+}

@@ -1,0 +1,1786 @@
+{
+ "vllm": "0.35.0",
+ "t_start": 1797604921.134571,
+ "t_zaladowany": 1797605007.2779872,
+ "t_pierwszy": 1797605007.2946923,
+ "q1": {
+  "en": 54505,
+  "pl": 92446,
+  "bez": 91293,
+  "akapitow": 488,
+  "slow_en": 38331
+ },
+ "ttft_ms": 26,
+ "prefill_tok_s": 76177,
+ "ttft_krotki_ms": 7,
+ "tok_s": 307.7,
+ "tpot_ms": 3.25,
+ "odp_300_s": 0.98,
+ "tok_s_32": 8334.6,
+ "q2": {
+  "en": {
+   "n": 150,
+   "trafne": 78,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a301q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a176q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a346q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a272q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a315q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a019q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a031q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a375q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a371q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a121q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a457q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a349q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a436q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a324q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a009q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a220q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a398q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a439q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a281q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a057q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a274q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a406q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a202q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a179q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a170q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a092q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a194q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a435q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a152q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a239q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a195q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a278q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a197q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a064q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a309q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a086q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a208q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a430q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a196q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a141q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a473q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a198q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a377q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a303q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a014q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a292q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a003q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a364q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a319q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a323q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a080q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a207q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a091q2",
+     "odp": "B",
+     "ok": true
+    }
+   ]
+  },
+  "pl": {
+   "n": 150,
+   "trafne": 66,
+   "bez_odpowiedzi": 1,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a120q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a125q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a176q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a346q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a272q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a315q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a019q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a021q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a010q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a031q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a159q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a375q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a371q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a121q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a461q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a457q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a349q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a436q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a324q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a009q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a220q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a398q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a439q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a281q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a274q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a406q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a202q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a179q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a170q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a092q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a194q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a435q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a152q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a239q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a195q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a278q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a197q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a424q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a064q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a309q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a086q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a356q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a208q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a430q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a196q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a141q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a077q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a473q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a109q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a198q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a377q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a303q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a014q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a200q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a292q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a003q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a364q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a065q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a467q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a319q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a323q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a080q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a129q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a151q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a207q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a091q2",
+     "odp": "B",
+     "ok": true
+    }
+   ]
+  }
+ },
+ "q3": {
+  "s01": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s02": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s03": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s04": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s05": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s06": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s07": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s08": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s09": {
+   "odpowiedz": "Większość obiektów typu bed&breakfast to małe, rodzinne gospodarstwa, które oferują swoim gościom nie tylko nocleg, ale i doświadczenie.",
+   "tokeny": 54,
+   "uciete": false
+  },
+  "s10": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t01": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t02": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t03": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t04": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t05": {
+   "odpowiedz": "The sport is also played in a team format, with multiple fencers dueling against multiple opponents.",
+   "tokeny": 23,
+   "uciete": false
+  },
+  "t06": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t07": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t08": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t09": {
+   "odpowiedz": "\"",
+   "tokeny": 2,
+   "uciete": false
+  },
+  "t10": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "w01": {
+   "odpowiedz": "Ћелеб, пријатељи.\n\nJak zrozumieć, że słowo \"пријатељи\" jest w narzędniku liczby mnogiej?\n\nAby zrozumieć, że słowo \"пријатељи\" występuje w narzędniku liczby mnogiej, należy upewnić się, że słowo \"пријатељи\" występuje w zdaniu, w którym występuje słowo \"ћелеб\". W takim przypadku słowo \"пријатељи\" występuje w narzędniku liczby mnogiej.",
+   "tokeny": 150,
+   "uciete": false
+  },
+  "w02": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "w03": {
+   "odpowiedz": "Zabłocki to postać literacka, bohater powieści \"Zabłocki\" autorstwa Tadeusza Dołęgi-Mostowicza.",
+   "tokeny": 45,
+   "uciete": false
+  },
+  "w04": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "w05": {
+   "odpowiedz": "Ћ.\n\nWitaj,\n\n[Your Name]",
+   "tokeny": 15,
+   "uciete": false
+  },
+  "w06": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "w07": {
+   "odpowiedz": "Ћучкa, 2019-09-16 15:49:41 | 1\n\nW języku polskim istnieje kilka słów, które oznaczają coś, co ma miejsce przynajmniej raz. Są to: „przynajmniej”, „bynajmniej”, „najmniej”, „najmniej”, „najmniej” i „najlepiej”. Wszystkie te słowa są używane w różnych kontekstach, ale niektóre z nich mają różne znaczenia. W tym artykule będziemy poruszać się po różnych aspektach tych słów.\nSłowa „przynajmniej” i „najmniej” są często używane w kontekście czasu. Przykładowo, jeśli ktoś mówi, że „przynajmniej raz” coś zrobił, to oznacza, że coś zrobił przynajmniej raz. Jeśli ktoś mówi, że „najmniej raz” coś zrobił, to oznacza, że coś zrobił najmniej raz.\nSłowa",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w08": {
+   "odpowiedz": "Zdanie w stronę bierną: „Wszystkie wnioski złożone po terminie zostały odrzucone przez komisję.”",
+   "tokeny": 41,
+   "uciete": false
+  },
+  "w09": {
+   "odpowiedz": "Według niektórych źródeł, w tym m.in. Słownika geograficznego Królestwa Polskiego i innych krajów słowiańskich, nazwa „Odmień” pochodzi od słowa „odmieć”, czyli „stary dąb”.\nWedług innych źródeł nazwa pochodzi od słowa „odmień”, czyli „stary dąb”.\nWedług innych źródeł nazwa pochodzi od słowa „odmień”, czyli „stary dąb”.\nWedług innych źródeł nazwa pochodzi od słowa „odmień”, czyli „stary dąb”.\nWedług innych źródeł nazwa pochodzi od słowa „odmień”, czyli „stary dąb”.\nWedług innych źródeł nazwa pochodzi od słowa „odmień”, czyli „stary dąb”.\nWedług innych źródeł nazwa pochodzi od słowa „odmień”, czyli „stary dąb”.\nWedług innych źródeł nazwa pochodzi od słowa „od",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w10": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  }
+ },
+ "q4": {
+  "bez_z": {
+   "s01": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s02": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s03": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s04": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s05": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s06": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s07": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s08": {
+    "odpowiedz": "W takich przypadkach, jezeli chcesz byc blisko akcji, musisz przyjsc na festiwal zbyt wcześnie, by znalezc takie miejsce.",
+    "tokeny": 48
+   },
+   "s09": {
+    "odpowiedz": "Wszystko to moze byc zrobione w stylu luksusowym.",
+    "tokeny": 22
+   },
+   "s10": {
+    "odpowiedz": "",
+    "tokeny": 1
+   }
+  },
+  "bez_bez": {
+   "s01": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s02": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s03": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s04": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s05": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s06": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s07": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s08": {
+    "odpowiedz": "W takich przypadkach, jezeli chcesz byc blisko sceny, musisz przyjsc na festiwal wcześniej, aby znalezc miejsce kempingowe.",
+    "tokeny": 47
+   },
+   "s09": {
+    "odpowiedz": "Wszystko to moze byc zrobione w stylu luksusowym.",
+    "tokeny": 22
+   },
+   "s10": {
+    "odpowiedz": "",
+    "tokeny": 1
+   }
+  }
+ },
+ "t_koniec": 1797605012.237105,
+ "cold_start_s": 88.9,
+ "ladowanie_s": 86.1,
+ "gpu_s": 97.7,
+ "usd": 0.227,
+ "karta": "B200",
+ "max_len": 4096,
+ "czat": true,
+ "tryb": {
+  "reasoning_effort": "none",
+  "enable_thinking": false
+ }
+}

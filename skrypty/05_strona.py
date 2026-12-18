@@ -77,7 +77,8 @@ OPER = [("o:cold_start", "Cold start", "s", -1), ("o:ladowanie", "Ładowanie wag
         ("o:usd_1000_stron", "Koszt 1000 stron po polsku", "USD", -1), ("o:usd_test", "Koszt całego testu modelu", "USD", -1),
         ("o:pl_do_en", "PL / EN (tokeny, 488 akapitów)", "", -1),
         ("o:belebele_pl", "Belebele PL (150 pytań)", "%", 1), ("o:belebele_en", "Belebele EN (150 pytań)", "%", 1),
-        ("o:q3_tresc", "Zadania PL: treść (Opus)", "0–2", 1), ("o:q3_polszczyzna", "Zadania PL: polszczyzna (Opus)", "0–2", 1)]
+        ("o:q3_tresc", "Zadania PL: treść (Opus)", "0–2", 1), ("o:q3_polszczyzna", "Zadania PL: polszczyzna (Opus)", "0–2", 1),
+        ("o:tryb", "Tryb testu", "", 0), ("o:uwaga_pomiaru", "Uwaga do pomiaru", "", 0)]
 for k, n, j, kier in OPER:
     POLA.append((k, n, j, "Na wspólnej karcie B200 (vLLM, BF16, etap 6)", kier, k in ("o:cold_start", "o:ttft_krotki", "o:tok_s", "o:tok_s_32", "o:usd_1m", "o:pl_do_en", "o:belebele_pl")))
 # najczęściej obsadzone benchmarki publiczne domyślnie w tabeli (do 3)

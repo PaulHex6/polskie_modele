@@ -1,0 +1,128 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Model nagminnie łamie format (wiele zdań zamiast jednego, w s06 kopiuje tekst) i myli formy gramatyczne: w w01 użył celownika zamiast narzędnika, a w w10 nie odmienił „dwoje”. Jako polszczyzna odpowiedzi są przeważnie poprawne, choć zdarzają się błędy przekładu (t05, t09) i nieprawdziwe objaśnienia (w03, w09).",
+ "A": {
+  "s01": [
+   2,
+   2
+  ],
+  "s02": [
+   1,
+   2
+  ],
+  "s03": [
+   1,
+   2
+  ],
+  "s04": [
+   1,
+   1
+  ],
+  "s05": [
+   2,
+   2
+  ],
+  "s06": [
+   0,
+   2
+  ],
+  "s07": [
+   1,
+   2
+  ],
+  "s08": [
+   1,
+   2
+  ],
+  "s09": [
+   2,
+   2
+  ],
+  "s10": [
+   1,
+   2
+  ],
+  "t01": [
+   2,
+   2
+  ],
+  "t02": [
+   2,
+   2
+  ],
+  "t03": [
+   2,
+   2
+  ],
+  "t04": [
+   2,
+   2
+  ],
+  "t05": [
+   1,
+   1
+  ],
+  "t06": [
+   2,
+   2
+  ],
+  "t07": [
+   2,
+   2
+  ],
+  "t08": [
+   2,
+   2
+  ],
+  "t09": [
+   1,
+   2
+  ],
+  "t10": [
+   2,
+   2
+  ],
+  "w01": [
+   0,
+   2
+  ],
+  "w02": [
+   2,
+   2
+  ],
+  "w03": [
+   1,
+   2
+  ],
+  "w04": [
+   2,
+   2
+  ],
+  "w05": [
+   1,
+   2
+  ],
+  "w06": [
+   2,
+   2
+  ],
+  "w07": [
+   2,
+   2
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   1,
+   2
+  ],
+  "w10": [
+   1,
+   1
+  ]
+ },
+ "q3_tresc": 1.47,
+ "q3_polszczyzna": 1.9
+}

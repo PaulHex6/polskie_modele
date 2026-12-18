@@ -85,7 +85,7 @@ def pomiar(repo: str, max_len: int, czat: bool) -> dict:
     tok = llm.get_tokenizer()
     czat = czat and bool(getattr(tok, "chat_template", None))   # bez szablonu czatu (np. Trurl, Qra): uzupełnianie tekstu
     korpus = json.loads(Path("/dane/korpus.json").read_text())
-    W = {"vllm": vllm.__version__, "t_start": t_start, "t_zaladowany": t_zaladowany, "t_pierwszy": t_pierwszy}
+    W = {"vllm": vllm.__version__, "t_start": t_start, "t_zaladowany": t_zaladowany, "t_pierwszy": t_pierwszy, "czat_faktyczny": czat}
 
     # Q1 tokeny: te same akapity EN i PL (bez tokenów specjalnych)
     ile = lambda s: len(tok.encode(s, add_special_tokens=False))

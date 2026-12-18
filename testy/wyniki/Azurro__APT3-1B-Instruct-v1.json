@@ -1,0 +1,1786 @@
+{
+ "vllm": "0.35.0",
+ "t_start": 1797605145.123868,
+ "t_zaladowany": 1797605203.0552194,
+ "t_pierwszy": 1797605203.0729475,
+ "q1": {
+  "en": 77230,
+  "pl": 51706,
+  "bez": 63966,
+  "akapitow": 488,
+  "slow_en": 38331
+ },
+ "ttft_ms": 14,
+ "prefill_tok_s": 143564,
+ "ttft_krotki_ms": 6,
+ "tok_s": 968.5,
+ "tpot_ms": 1.03,
+ "odp_300_s": 0.32,
+ "tok_s_32": 22940.1,
+ "q2": {
+  "en": {
+   "n": 150,
+   "trafne": 35,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a176q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a346q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a272q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a315q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a019q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a031q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a121q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a457q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a349q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a436q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a324q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a009q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a220q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a398q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a439q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a281q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a274q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a406q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a202q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a179q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a170q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a092q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a194q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a435q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a152q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a239q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a195q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a278q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a197q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a064q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a309q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a086q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a208q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a430q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a196q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a141q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a473q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a198q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a377q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a303q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a014q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a292q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a003q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a364q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a319q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a323q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a080q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a207q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a091q2",
+     "odp": "A",
+     "ok": false
+    }
+   ]
+  },
+  "pl": {
+   "n": 150,
+   "trafne": 29,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a120q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a125q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a176q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a346q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a332q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a270q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a272q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a315q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a019q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a021q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a010q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a031q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a121q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a387q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a457q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a296q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a273q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a349q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a436q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a324q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a009q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a220q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a398q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a439q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a281q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a229q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a185q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a413q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a247q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a443q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a274q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a406q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a202q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a463q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a329q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a179q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a170q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a092q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a194q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a435q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a152q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a239q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a053q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a311q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a036q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a195q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a218q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a278q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a197q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a470q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a437q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a064q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a309q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a086q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a486q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a282q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a356q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a208q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a430q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a196q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a141q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a473q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a434q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a198q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a260q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a237q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a377q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a303q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a014q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a292q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a003q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a364q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a065q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a336q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a319q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a323q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a080q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a129q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a151q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a207q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a091q2",
+     "odp": "D",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "q3": {
+  "s01": {
+   "odpowiedz": "W Polsce rocznie sprzedaje się około 1 mln hektolitrów mocnego alkoholu, co stanowi około 4 proc. światowych zasobów wódki. Wódka jest jednak nie tylko źródłem alkoholu w naszym życiu, ale także źródłem zagrożeń dla wielu osób. W tym celu została przetłumaczona na polski język migowy. Jest to wiedza niezbędna, by żyć w trzeźwości i normalnie. PIJ ALKOHOL! Poniżej prezentujemy list Czytelniczki naszego listu do Niego z rysunkami i załączonym tekstem.\nW piciu alkoholu przeszkadzają mi: nadmierne spożycie alkoholu i brak umiaru, brak kontroli nad piciem, używanie alkoholu w sposób niewłaściwy, częsty i intensywny (tzw. frajda), czyli wszystko to, co nie jest związane z piciem i może powodować dyskomfort, oraz różnego rodzaju podniety, np. uniesienie, euforia, słodycz, przyjemność, itd. W jednym z wymienionych źródeł - <link> - piję alkohol w sposób ciągły, alkohol w końcu mi szkodzi. Niestety, muszę dodać, że jest to też przyczyną moich bardzo poważnych schorzeń i problemów zdrowotnych, dlatego zawsze z przerażeniem śledzę kolejne strony internetowych forów dla osób z zaburzeniami uzależnienia od alkoholu. I nie piszę tu o szukaniu problemu tam, gdzie go nie ma. Picie alkoholu z umiarem to nie tylko kwestia alkoholu, ale również innych czynników, z których niektóre mogą być mniej lub bardziej niebezpieczne. Dlatego warto poznać swój limit i do niego dopasować codzienne menu. Na początek wystarczy jeden kieliszek czerwonego",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s02": {
+   "odpowiedz": "Do tego dochodzą różne obostrzenia związane z ochroną fizyczną, np. w Izraelu trzeba mieć przy sobie dokument potwierdzający tożsamość i przynależność do kraju pochodzenia. W związku z tym, jeżeli ktoś nie posiada paszportu biometrycznego, może podróżować bez posiadania tego dokumentu. Osoba, która nie posiada biometrycznego dokumentu, może bez ograniczeń przemieszczać się po kraju, o ile władze państwa pochodzenia nie zakazują podróżowania do i z Izraela. W przeciwnym razie będzie można przebywać poza krajem do 12 godzin bez konieczności posiadania dokumentu, jeżeli będzie on wymagany. W ostatnim czasie zwiększyła się liczba osób zarażonych wirusem Zika, który przenoszony jest przez niemytych homoseksualistów. W Polsce od 12 lat nie ma obowiązku zakrywania twarzy w miejscach do tego przeznaczonych (chyba że dotyczy to części ust i nosa, jeżeli występuje tam zakażenie). Osoby zarażone wirusem Zika w wielu krajach mogą podróżować do 14 dni bez konieczności poddawania się kwarantannie. W Izraelu z powodu tej choroby nie obowiązuje nakaz zakrywania twarzy podczas przebywania na terenie całego kraju. Jednak osoby chore lub dotknięte chorobą mogą przemieszczać się w grupach nie większych niż cztery osoby, a te z kolei mogą podróżować do i z Izraela bez posiadania dokumentu uprawniającego do pobytu na terytorium tego kraju. W ostatnim czasie do Polski dotarł strumień pieniądza wpływający poprzez podatki (vide: \"Podatek cyfrowy\"). Jeśli ktoś nie jest w stanie bezgotówkowo, na miejscu będzie mógł zapłacić za pomocą płatności elektronicznych. Jest to znacznie wygodniejsze rozwiązanie niż przele",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s03": {
+   "odpowiedz": "Wagony te z braku innych możliwości zostały przekute na początku 1998 r. W ciągu następnych dwóch lat do listopada 1998 r. do składu wagonów tego typu weszły już 4 wagony. W sumie rząd ma do dyspozycji 4 wagony z klimatyzacją.\nCzy w tej sytuacji można sobie wyobrazić bardziej skuteczną pomoc w zwalczaniu skutków epidemii ?, tj. więcej niż 1300 wagonów ?! Na co dzień w naszym kraju mamy do czynienia z podobnymi problemami: brak odpowiedniej ilości personelu do pracy w tak krótkim czasie, związane z zawieszeniem przez poprzedni rząd inwestycji w system kolejowy (w tym roku podpisanie umowy na budowę i modernizacjędernizy kolejowej E-20), niepewność dotycząca rozwoju sytuacji w związku z epidemią oraz brak rąk do pracy, bo Polska nie jest w stanie odpowiednio ich wyszkolić i obsłużyć. W takiej sytuacji znajduje się większość państw Unii Europejskiej. Rząd postanowił podjąć działania, aby zapewnić personel dla tych wagonów, a jednocześnie zapewnić obsługę, co wiąże się z dodatkowymi wagonami.\nWydaje się, że w tej sytuacji najskuteczniejszą pomocą dla polskich przewoźników jest pomoc rządu w uzyskaniu dodatkowego wagonu. I tak się właśnie dzieje. W dniu 13 marca br. zostało opublikowane w Dzienniku Ustaw Rzeczypospolitej Polskiej oświadczenie Rządu RP na temat decyzji rządu. W oświadczeniu wydanym w imieniu Rządu RP stwierdzono, że powyższa decyzja jest aktem terroru, aktem terroru i jednocześnie jej wykonanie będzie oznaczone literą prawa międzynarodowego. W ocenie Rząd Rzeczypospolitej Polskiej ratyfikowaną przez Rzeczpospolitą Polską umowę w",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s04": {
+   "odpowiedz": "Rodziny są przekonane, że policja celowo niszczy ich mienie, by zatuszować skandal i ukarać winnych. Tymczasem OHA wynajęła adwokata, by ten uniemożliwił jej ucieczkę. Niektórzy lokatorzy błagają policję, by nigdy więcej nie wyjeżdżała z miasta, ale Carolyn Wilson odmawia opuszczenia go. W związku z tym, że policji nadal nikt nie widział, postanowiła zwołać spotkanie rodzin oszukanych w swoim mieście. - Oni wszyscy zachowują się tak, jakby nic się nie stało - mówi Wilson.  Tekst jest poprawny i nie wymaga zmian.",
+   "tokeny": 113,
+   "uciete": false
+  },
+  "s05": {
+   "odpowiedz": "W roku 2016 liczba prawosławnych w Mołdawii osiągnęła liczbę około 12 milionów. W porównaniu z Polską jest to liczba imponująca. Szacuje się, że w naszym kraju jest około 2 milionów protestanckich emigrantów, a około 750 tysięcy osób deklaruje chęć wstąpienia do Kościoła katolickiego.\nAGENT JĘDRZEM LITWIN\nPowieść Aleksandra Kraszewskiego z roku 1832 \"Kurier Codzienny\", w którym anonimowy komediopisarz opisał swojski dramat - rozterki serca bijącego dla syna marnotrawnego pod adresem emigranta politycznego walczącego w Hiszpanii. Po kilku latach od zakończenia wojny francusko-tutejska republika doświadczyła się w krótkim czasie z własną tożsamością i państwem Francja, która nie była zadowolona z jej obrazu. Kraszewski nie poprzestał na tym niepowodzeniu i pisze dalej: \"Przyszły też nowe niebezpieczeństwa, które zagrażać zaczęły nie emigrantom, lecz rządowi republikańskiemu. Obywatele włoscy osiedlali się w stanach: Bagh, Cote d'Ivoie,terytorialnie z innymi francuskojęzycznymi republikami andeńskimi; hiszpańscy emigranci, z których jedna nie miała rządu we Francji, a druga tylko konsulatu; wreszcie Niemcy z włoskimi emigrantami. I chociaż wszędzie panowało zamieszanie, to włoscy emigranci przenosili się z miejsca na miejsce; w końcu 1832 roku władze republikańskie ustanowiły cenzurę, zabraniającą im krytykować wojnę francusko-indiańską. W roku 1833 wło",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s06": {
+   "odpowiedz": "Oto tekst po polsku: \"Jedynymi naprawdę dużymi jaskiniami, do których wejścia znajdują się w strefie zimowej są Jaskinie Raj\".",
+   "tokeny": 33,
+   "uciete": false
+  },
+  "s07": {
+   "odpowiedz": "W rezultacie Sakis Kechagioglou i George Nikolaos zostali uznani za winnych łapówkarstwa i współudziału w zorganizowanych procederach korupcyjnych. W rezultacie adwokaci i sędziowie greckich prawników, którzy otrzymali wielomilionowe łapówki, zostali wykluczeni z obrotu prawnego z równi pochyłą. W rezultacie przestępstwa sędziów i adwokatów zostały zdemaskowane, a sędziowie przysięgli uczciwie wykonywali swoje obowiązki. Jakie mogą być konsekwencje ujawnienia przestępstw i ujawnienia tych przestępstw przez wiele lat. Nie wyjaśniono jeszcze jakie mogą być konsekwencje ujawnienia przestępstw i ujawnienia tych przestępstw przez telewizję Korydalayra.net. Wiadomo jednak, że ujawnione przestępstwa wzbudziły w środowisku prawniczym i adwokackim w Grecji wielkie zaniepokojenie. W rezultacie adwokaci i sędziowie greccy zostali objęci zakazem publikacji, nałożonym na media przez sąd w Atenach. Zakaz, jak wiadomo, był bezprawny, gdyż władze państwowe nie zareagowały na przestępstwa sędziów i adwokatów. W rezultacie wyroki wydały sądy przysięgłe, a te opublikowały. W rezultacie wyroki te wydano i udowodniono. W rezultacie wyroki te wydano i udowodniono, chociaż media nie pokazały jeszcze wszystkich szczegółów. Na zakończenie chcę ostrzec i zapewnić, że ujawnione przestępstwa i ujawnione przestępstwa adwokatów i sędziów są bardzo niepokojące i wymagają natychmiastowego działania. Wszyscy adwokaci i sędziowie greccy zostali objęci zakazem publikacji i zakazem uczciwej pracy. Nie ma wątpliwości, że sytuacja w dziedzinie prawnego przestrzegania",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s08": {
+   "odpowiedz": "Jest to bardzo dobre rozwiązanie, ponieważ nie chcesz rezygnować z oglądania występów na żywo, gdy jesteś maluchem.\nW przypadku niektórych festiwali jest to możliwe, ale bardzo rzadko możliwe.\nW Polsce mamy kilka tysięcy miejsc kempingowych. Biorąc pod uwagę, że w tydzień można odwiedzić kilka miejsc, to jest szansa, że z nich wrócimy. Nie jest to może zbyt popularna forma spędzania czasu, ale w przypadku kilku festiwali jest to często spotykane. Jeżeli dany region ma dobre warunki do organizowania wydarzeń kulturalnych i rozrywkowych, to z pewnością jest to dobre rozwiązanie dla tych, którzy zatrzymują się w miejscach występowania muzyki popularnej.\nW Polsce jest ponad 40 stacji benzynowych nieopodal miejsc koncertów. Jest to więc bardzo popularna forma spędzania czasu w tej części Europy.\nMy, muzycy, nie mamy możliwości przedostania się z punktu widzenia benzyny. Dlatego też coraz więcej festiwali korzysta z możliwości noclegu w namiotach lub przyczepach kempingowych w postaci stransfertiblespace.\n\"Stransfer\" to po angielsku \"kemping\". Tak nazywa się zakwaterowanie ludzi odpoczywających na kempingach.\nWięcej informacji o festiwalach znajdziesz na stronie  Festiwalu Kempingowego Bałtyk   .\nKliknij w zdjęcie tego artykułu\nRynek festiwali muzycznych w Polsce  Tekst z naprawionymi dużymi literami:\nW przypadku festiwali muzycznych ogromna większość uczestników decyduje się na nocleg w namiotach lub przyczepach kempingowych. Biorąc",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s09": {
+   "odpowiedz": "W tego rodzaju usług w najlepszych hotelach znajdują się zabytkowe łóżka za dodatkową opłatą. Na przykład za nocleg w luksusowym apartamencie typu bed & breakfast trzeba zapłacić około trzech tysięcy złotych.\nMuzea i galerie sztuki w obiektach typu bed & breakfast są chętnie odwiedzane przez turystów. Dzięki nim goście mają możliwość obcowania z bogactwem kulturowym i unikalną atmosferą. Ale hotele nie są zainteresowane tego rodzaju ofertą. Tymczasem goście hotelowi coraz częściej cierpią na deficyt miejsc, w których można zjeść przyzwoity lunch albo przenocować w luksusowym apartamencie. Jeśli hotel ma dużą powierzchnię i dużą liczbę osób, musi na przykład zadbać o profesjonalną kuchnię. Tymczasem goście hotelowi najczęściej korzystają z oferty hotelowej na zasadach komercyjnych, np. rezerwują wycieczki po mieście.\nAlternatywą dla usług luksusowych są pokoje wyłożone niecodziennym wykładzinom i ułożone w sposób zupełnie odmienny od tradycyjnie projektowanych mebli. Ale żeby wizyta w muzeum stała się przygodą życia, należy się specjalizować w dobrach luksusowego rynku turystycznego.\nW Polsce z roku na rok przybywa pokoi luksusowych. Jeszcze w 2010 r. w hotelach o profilu spa & wellness oferowano przeciętnie 35 tys. zł rocznie. W 2010 r. było to już 77 tys. zł. Tymczasem średnia cena noclegu w hotelach o profilu sportowym to około 400 zł brutto. Ale goście hotelowi najczęściej korzystają z oferty",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s10": {
+   "odpowiedz": "W Erywaniu doszło w rezultacie wybuchu rakiety balistycznej zginęło jak do tej pory 39 osób, a ponad 600 zostało rannych. W ciągu minionej doby w ostrzale artyleryjskim przez Irańczyków w centrum kraju zginęło 12 osób, a ponad 600 zostało rannych - wśród nich 13 dzieci. Do tej pory w konflikcie irańskim zanotowano podst. liczbę ofiar śmiertelnych na 10 mln dolarów. Do tej pory w kraju tym zginęło ponad 200 tys. ludzi. Wśród obywateli Iranu przeważają obawy o utratę pozycji lidera w dziedzinie bezpieczeństwa komputerowego. W ubiegłym tygodniu w Erywaniu podczas jednej z katastrof lotniczych, w której uczestniczyło kilka policyjnych samolotów z nieznanych przyczyn, na pokład zabrano jeden helikopter, śmierć poniosło 97 osób. W.STEFAN BRATKOWSKI\nPrezydent Iranu jest Husain Alsayya, który uciekł z kraju. W ciągu ostatnich kilku dni w katastrofie lotniczą w Meszhedzie zginęło ponad 600 osób. W.STEFAN BRATKOWSKI. Na zdjęciu podczas katastrofy policyjnego helikoptera w Meszhedzie w 1993 r. Na zdjęciu podczas starć pomiędzy zwolennikami a przeciwnikami w Erywaniu w 1993 r. W.STEFAN BRATKOWSKI. Fotografował się podczas starć pomiędzy zwolennikami a przeciwnikami w Erywaniu w 1993 r. W ubiegłym tygodniu w starciach pomiędzy zwolennikami a przeciwnikami w Erywaniu zginęło 13 osób, a ponad 600",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t01": {
+   "odpowiedz": "Oto tekst po polsku:\nVidal was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was a long-year-old boy. Since his first season was",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t02": {
+   "odpowiedz": "Oto tekst po polsku:\nDuring his trip to the trip to the trip of Iwasaki and Ivan, Iwasaki ran into trouble on many occasions. He was robbed by pirates, attacked in Tibet by a rabid dog, escaped marriage in Nepal and was arrested in India.",
+   "tokeny": 88,
+   "uciete": false
+  },
+  "t03": {
+   "odpowiedz": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t04": {
+   "odpowiedz": "Their research has been revealed that the eBay's biggest acquisition in eBay has a great record of the eBay's big-brand.  Oto tekst z poprawionymi dużymi literami:\nIt is the biggest acquisition in eBay's history. The company hopes to diversify its profit sources and gain popularity in areas where Skype holds a strong position, such as China, Eastern Europe, and Brazil. Their research has been revealed that the eBay's biggest acquisition in eBay has a great record of the eBay's big-brand.  Oto poprawiona wersja tekstu:\nIt is the biggest acquisition in eBay's history. The company hopes to diversify its profit sources and gain popularity in areas where Skype holds a strong position, such as China, Eastern Europe, and Brazil. Their research has been revealed that the eBay's biggest acquisition in eBay has a great record of the eBay's big-brand.",
+   "tokeny": 300,
+   "uciete": false
+  },
+  "t05": {
+   "odpowiedz": "The sport is also a part of the world, and it is a part of the world, and it is a part of the world.  Oto tekst po polsku:\nThe modern sport of fencing is played at many levels, from students learning at a university to professional and Olympic competition. The sport is also a part of the world, and it is a part of the world.",
+   "tokeny": 101,
+   "uciete": false
+  },
+  "t06": {
+   "odpowiedz": "Oto tekst po polsku:\nWhile immigration check is usually absent or a formality when you arrive in your homeland, customs control can be a hassle. Make sure you know what you can and cannot bring in and declare anything over the legal limits.",
+   "tokeny": 80,
+   "uciete": false
+  },
+  "t07": {
+   "odpowiedz": "Oto tekst po polsku:\nHostels cater primarily to young people  numerów jeden w mieście. Families with children are a rare sight, but you can often find older travellers there too. Families with children are a rare sight, but you can often find older travellers there too. Families with children are a rare sight, but you can often find older travellers there too.",
+   "tokeny": 125,
+   "uciete": false
+  },
+  "t08": {
+   "odpowiedz": "Oto tekst po polsku:\nOn September 24, 1759, Arthur Guinness signed a 9,000 year later, Guinness has grown to a global business that turns over 10 billion euros (US$14.7 billion) every year.  Oto tekst po polsku:\nOn September 24, 1759, Arthur Guinness signed a 9,000 year later, Guinness has grown to a global business that turns over 10 billion euros (US$14.7 billion) every year.",
+   "tokeny": 129,
+   "uciete": false
+  },
+  "t09": {
+   "odpowiedz": "- said Jobs.  Oto tekst z poprawionymi dużymi literami:\n\"Apple CEO Steve Jobs unveiled the device by walking onto the stage and taking the iPhone out of his jeans pocket. During his 2 hour speech he stated that \"\"Today Apple is going to reinvent the phone, We are going to make history today\"\".\" - said Jobs.",
+   "tokeny": 102,
+   "uciete": false
+  },
+  "t10": {
+   "odpowiedz": "He was also able to recognize the age of the year in the US.  Oto tekst po polsku:\nBatten był ranked 190th on the 2008 400 Richest Americans list with an estimated fortune of $2.3 billion. He graduated from the College of Arts & Sciences of the University of Virginia in 1950 and was a significant donor to that institution. He was also able to recognize the age of the year in the US.",
+   "tokeny": 120,
+   "uciete": false
+  },
+  "w01": {
+   "odpowiedz": "Oto tekst po korekcie ortograficznej:\n\"Przyjaciel\" - książka, która stała się bestsellerem w Polsce. Autorką jest Olga Gromyko.",
+   "tokeny": 38,
+   "uciete": false
+  },
+  "w02": {
+   "odpowiedz": "Nie mam 22 (książka). numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów. numerów.",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w03": {
+   "odpowiedz": "Wychodząc na czymś jak Zabłocki na mydle numerów",
+   "tokeny": 15,
+   "uciete": false
+  },
+  "w04": {
+   "odpowiedz": "Potem poszedłem do sklepu i kupiłem dwa kilo cukru, bo w każdym bądź razie były w promocji. numerów telefonów do sklepów:  Tekst z niewłaściwie użytym wyrazem wygląda następująco:\nPoszedłem do sklepu i kupiłem dwa kilo jabłek, bo w każdym bądź razie były w promocji. numerów telefonów do sklepów:  Tekst z niewłaściwie użytym wyrazem wygląda następująco:\nPoszedłem do sklepu i kupiłem dwa kilo jabłek, bo w każdym bądź razie były w promocji. numerów telefonów do sklepów:  Tekst z niewłaściwie użytym wyrazem wygląda następująco:\nPoszedłem do sklepu i kupiłem dwa kilo jabłek, bo w każdym bądź razie były w promocji. numerów telefonów do sklepów:",
+   "tokeny": 136,
+   "uciete": false
+  },
+  "w05": {
+   "odpowiedz": "Oto tekst po korekcie ortograficznej:\n\"Muzyka w domu to nie tylko słuchanie muzyki, ale też słuchanie muzyki. W związku z tym warto zadbać o to, by była ona odpowiednio wyciszona. W tym celu warto zaopatrzyć się w specjalne urządzenia do słuchania muzyki w domu. Podpowiadamy, jak wybrać najlepsze głośniki do słuchania muzyki w domu. Oto kilka propozycji. Oto lista głośników do słuchania muzyki w domu\"",
+   "tokeny": 93,
+   "uciete": false
+  },
+  "w06": {
+   "odpowiedz": "Tekst z naprawionymi dużymi literami:\n\"Marek\" to tytuł piosenki zespołu Weekend, która w miniony weekend pojawiła się na antenie Radia Zet. Utwór opowiada o tym, jak Marek ratuje życie Mamie. W tekście utworu padają słowa: \"Marek\" to tytuł piosenki zespołu Weekend, która w miniony weekend pojawiła się na antenie Radia Zet. Utwór opowiada o tym, jak Marek ratuje życie Mamie. W tekście utworu padają słowa: \"Marek\" to tytuł piosenki zespołu Weekend, która w miniony weekend pojawiła się na antenie Radia Zet. Utwór opowiada o tym, jak Marek ratuje życie Mamie. W tekście utworu padają słowa: \"Marek\" to tytuł piosenki zespołu Weekend, która w miniony weekend pojawiła się na antenie Radia Zet. Utwór opowiada o tym, jak Marek ratuje życie Mamie. W tekście utworu padają słowa: \"Marek\" to tytuł piosenki zespołu Weekend, która w miniony weekend pojawiła się na antenie Radia Zet. Utwór opowiada o tym, jak Marek ratuje życie Mamie. W tekście utworu padają słowa: \"Marek\" to tytuł piosenki zespołu Weekend, która w miniony weekend pojawiła się na antenie Radia Zet. Utwór opowiada o tym, jak Marek ratuje życie Mamie. W tekście utworu padają słowa: \"Marek\" to tytuł piosenki zespołu Weekend, która w miniony weekend pojawiła się na antenie Radia Zet. Utwór opowiada o tym, jak Marek ratuje życie Mamie. W",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w07": {
+   "odpowiedz": "Oto tekst po prawej stronie.\nWydaje się, że w języku polskim nie ma nic szczególnego. Nic bardziej mylnego. W języku angielskim istnieją bowiem słowa, które w mowie potocznej nazywamy \"najmniejszymi\". Są to na przykład \"najmniejszy\" czy \"największy\". W języku polskim nie ma też słowa \"najmniejszy\". W języku angielskim istnieją bowiem słowa, które w mowie potocznej nazywamy \"najmniejszymi\". Są to na przykład \"najmniejszy\" czy \"największy\". W języku polskim nie ma też słowa \"najmniejszy\". W języku angielskim istnieją bowiem słowa, które w mowie potocznej nazywamy \"najmniejszymi\". Są to na przykład \"najmniejszy\" czy \"największy\". W języku polskim nie ma też słowa \"najmniejszy\". W języku angielskim istnieją bowiem słowa, które w mowie potocznej nazywamy \"najmniejszymi\". Są to na przykład \"najmniejszy\" czy \"największy\". W języku polskim nie ma też słowa \"najmniejszy\". W języku angielskim istnieją bowiem słowa, które w mowie potocznej nazywamy \"najmniejszymi\". Są to na przykład \"najmniejszy\" czy \"największy\". W języku polskim nie ma też słowa \"najmniejszy\". W języku angielskim istnieją bowiem słowa, które w mowie potocznej nazywamy \"najmniejszymi\". Są to na przykład \"najmniejszy\" czy \"największy\". W języku polskim nie ma też słowa \"najmniejszy\". W języku angielskim istnieją bowiem słowa, które w",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w08": {
+   "odpowiedz": "Komisja odrzuciła wszystkie wnioski złożone po terminie. numerów rejestracyjnych pojazdów. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów zarejestrowanych w Polsce. numerów rejestracyjnych pojazdów",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w09": {
+   "odpowiedz": "Oto tekst po korekcie fleksyjnej:\n\"Wyrazy\" - wyraz, który ma co najmniej dwie formy fleksyjne.",
+   "tokeny": 32,
+   "uciete": false
+  },
+  "w10": {
+   "odpowiedz": "Przyglądałem się (dziecko) bawiącym się z (pies). numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów:  numerów",
+   "tokeny": 300,
+   "uciete": true
+  }
+ },
+ "q4": {
+  "bez_z": {
+   "s01": {
+    "odpowiedz": "Tekst z naprawionymi polskimi literami:\nPij alkohol z umiarem. Kazdy reaguje na niego inaczej, wiec warto znac swoj limit. Mozliwe dlugoterminowe problemy zdrowotne wynikajace z nadmiernego spozycia alkoholu obejmuja uszkodzenie watroby, a nawet smierc. Zagrozenie rosnie, gdy spozywa sie nielegalnie wyprodukowany alkohol. W skladzie nielegalnych trunkow mozna znalezc rozne niebezpieczne zanieczyszczenia, w tym rowniez metanol, mogace byc przyczyna slepoty lub smierci nawet w malych ilosciach.",
+    "tokeny": 132
+   },
+   "s02": {
+    "odpowiedz": "Tekst z naprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z naprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z naprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z naprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że",
+    "tokeny": 300
+   },
+   "s03": {
+    "odpowiedz": "Tekst z poprawionymi błędami leksykalnymi:\nDzisiejsze oświadczenie rozszerzyło wydane w marcu postanowienie rządu o sfinansowaniu dodatkowych wagonów. Dodatkowe 300 daje łącznie 1300 wagonów do nabycia w celu zmniejszenia zatłoczenia.",
+    "tokeny": 51
+   },
+   "s04": {
+    "odpowiedz": "Tekst z naprawionymi polskimi literami:\nGdy okazalo się, że wiele rodzin szuka pomocy prawnej, by sprzeciwić się eksmisjom, 20 marca zorganizowano dla ofiar oszustwa mieszkaniowego spotkanie w lokalnym centrum prawniczym East Bay Community Law Centre. Gdy lokatorzy zaczęli rozmawiac ze sobą o tym, co się stało, większość rodzin nagle uświadomiła sobie, że Carolyn Wilson z urzędu OHA sprowadziła sobie ich kaucje i uciekła z miasta. Lokatorzy Lockwood Gardens sądzą, że na eksmisję może być narazonych 40 albo więcej kolejnych rodzin, od kiedy dotarła do nich informacja, że policja OHA prowadzi dochodzenie w sprawie innych publicznych mieszkań w Oakland, gdzie również mogło dojść do oszustwa.",
+    "tokeny": 154
+   },
+   "s05": {
+    "odpowiedz": "Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata. Moldawia jest krajem o najwiekszym na swiecie udziale w zyciu politycznym i gospodarczym swiata.",
+    "tokeny": 300
+   },
+   "s06": {
+    "odpowiedz": "Tekst z naprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z naprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z naprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawionymi dużymi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawio",
+    "tokeny": 300
+   },
+   "s07": {
+    "odpowiedz": "Tekst z naprawionymi dużymi literami:\nDoskonale znani greccy prawnicy Sakis Kechagioglou i George Nikolakopoulos trafili do atenskiego wiezienia Korydallus po tym, jak udowodniono im łapówkarstwo i korupcję. W rezultacie doszło do wielkiego skandalu w środowisku greckich prawników. Kilka tygodni temu, po informacjach, jakie ujawnił dziennikarz Makis Triantafylopoulos w swoim popularnym programie telewizyjnym  Tekst z naprawionymi dużymi literami:\nDoskonale znani greccy prawnicy Sakis Kechagioglou i George Nikolakopoulos trafili do atenskiego wiezienia Korydallus po tym, jak udowodniono im łapówkarstwo i korupcję. W rezultacie doszło do wielkiego skandalu w środowisku greckich prawników. Kilka tygodni temu, po informacjach, jakie ujawnił dziennikarz Makis Triantafylopoulos w swoim popularnym programie telewizyjnym  Tekst z naprawionymi dużymi literami:\nDoskonale znani greccy prawnicy Sakis Kechagioglou i George Nikolakopoulos trafili do atenskiego wiezienia Korydallus po tym, jak udowodniono im łapówkarstwo i korupcję. W rezultacie doszło do wielkiego skandalu w środowisku greckich prawników. Kilka tygodni temu, po informacjach, jakie ujawnił dziennikarz Makis Triantafylopoulos w swoim popular",
+    "tokeny": 300
+   },
+   "s08": {
+    "odpowiedz": "W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze wlasnie tam bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze w poblizu bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze w poblizu bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze w poblizu bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze w poblizu bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze w poblizu bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze w poblizu bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze w poblizu bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze w poblizu bedzie odbywala sie impreza. W przypadku gdy chcesz znalezc sie w poblizu",
+    "tokeny": 300
+   },
+   "s09": {
+    "odpowiedz": "W restauracjach mozna znalezc wiele roznych rodzajow kuchni. W hotelach mozna znalezc wiele roznych rodzajow pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc wiele roznych rodzajow pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc wiele roznych rodzajow pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc wiele roznych rodzajow pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc wiele roznych rodzajow pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc wiele roznych rodzajow pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc rozne rodzaje pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc rozne rodzaje pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc rozne rodzaje pokoi, w ktorych mozna spedzic czas w doborowym towarzystwie. W hotelach mozna znalezc rozne rodzaje pokoi, w ktorych mozna spedzic",
+    "tokeny": 300
+   },
+   "s10": {
+    "odpowiedz": "W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym",
+    "tokeny": 300
+   }
+  },
+  "bez_bez": {
+   "s01": {
+    "odpowiedz": "Tekst z naprawionymi polskimi literami:\nPij alkohol z umiarem. Kazdy reaguje na niego inaczej, wiec warto znac swoj limit. Mozliwe dlugoterminowe problemy zdrowotne wynikajace z nadmiernego spozycia alkoholu obejmuja uszkodzenie watroby, a nawet smierc. Zagrozenie rosnie, gdy spozywa sie nielegalnie wyprodukowany alkohol. W skladzie nielegalnych trunkow mozna znalezc rozne niebezpieczne zanieczyszczenia, w tym rowniez metanol, mogace byc przyczyna slepoty lub smierci nawet w malych ilosciach.",
+    "tokeny": 132
+   },
+   "s02": {
+    "odpowiedz": "Tekst z naprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z naprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z naprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z naprawionymi polskimi literami:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie zna medycznego żargonu, informujemy, że  Tekst z poprawioną pisownią prezentuje się następująco:\nJeśli ktoś nie",
+    "tokeny": 300
+   },
+   "s03": {
+    "odpowiedz": "Tekst z poprawionymi błędami leksykalnymi:\nDzisiejsze oświadczenie rozszerzyło wydane w marcu postanowienie rządu o sfinansowaniu dodatkowych wagonów. Dodatkowe 300 daje łącznie 1300 wagonów do nabycia w celu zmniejszenia zatłoczenia.",
+    "tokeny": 51
+   },
+   "s04": {
+    "odpowiedz": "Tekst z naprawionymi polskimi literami:\nGdy okazalo się, że wiele rodzin szuka pomocy prawnej, by sprzeciwić się eksmisjom, 20 marca zorganizowano dla ofiar oszustwa mieszkaniowego spotkanie w lokalnym centrum prawniczym East Bay Community Law Centre. Gdy lokatorzy zaczęli rozmawiac ze sobą o tym, co się stało, większość rodzin nagle uświadomiła sobie, że Carolyn Wilson z urzędu OHA sprowadziła sobie ich kaucje i uciekła z miasta. Lokatorzy Lockwood Gardens sądzą, że na eksmisję może być narazonych 40 albo więcej kolejnych rodzin, od kiedy dotarła do nich informacja, że policja OHA prowadzi dochodzenie w sprawie innych publicznych mieszkań w Oakland, gdzie również mogło dojść do oszustwa.",
+    "tokeny": 154
+   },
+   "s05": {
+    "odpowiedz": "Tekst z poprawionymi błędami leksykalnymi:\nKiszyniow jest stolicą Mołdawii, w której językiem lokalnym jest rumunski, choć w powszechnym użyciu jest również rosyjski. Mołdawia jest republika wieloetniczna, doświadczająca konfliktów na tle etnicznym. W roku 1994 ten konflikt spowodowal powstanie samozwańczej Naddniestrzanskiej Republiki Mołdawskiej we wschodniej Mołdawii, z własnym rządem i walutą, ale państwa członkowskie ONZ jej nie uznają. Mimo nieudanych negocjacji politycznych przywrócono więzi gospodarcze pomiędzy tymi dwiema częściami Mołdawii. Prawosławie jest w Mołdawii religia dominująca.",
+    "tokeny": 127
+   },
+   "s06": {
+    "odpowiedz": "Tekst z naprawionymi polskimi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z naprawionymi polskimi literami:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia do jaskiń, które nazwano  Tekst z poprawioną pisownią prezentuje się następująco:\nWszystkie wejścia",
+    "tokeny": 300
+   },
+   "s07": {
+    "odpowiedz": "Tekst z naprawionymi polskimi literami:\nDoskonale znani greccy prawnicy Sakis Kechagioglou i George Nikolakopoulos trafili do atenskiego więzienia Korydallus po tym, jak udowodniono im łapówkarstwo i korupcję. W rezultacie doszło do wielkiego skandalu w środowisku greckich prawników i radców prawnych co doprowadziło do ujawnienia nielegalnych działań sędziów, prawników, radców prawnych i adwokatów w ciągu ostatnich lat. Kilka tygodni temu, po informacjach, jakie ujawnił dziennikarz Makis Triantafylopoulos w swoim popularnym programie telewizyjnym  Tekst z naprawionymi polskimi literami:\nDoskonale znani greccy prawnicy Sakis Kechagioglou i George Nikolakopoulos trafili do atenskiego więzienia Korydallus po tym, jak udowodniono im łapówkarstwo i korupcję. W rezultacie doszło do wielkiego skandalu w środowisku greckich prawników i radców prawnych co doprowadziło do ujawnienia nielegalnych działań sędziów, prawników, radców prawnych i adwokatów w ciągu ostatnich lat. Kilka tygodni temu, po informacjach, jakie ujawnił dziennikarz Makis Triantafylopoulos w swoim popularnym programie telewizyjnym  Tekst z naprawionymi polskimi literami:\nDoskonale znani greccy prawnicy Sakis Kechagioglou i George Nikolakopoulos trafili do atenskiego więzienia Korydallus po tym,",
+    "tokeny": 300
+   },
+   "s08": {
+    "odpowiedz": "W przypadku gdy chcesz znalezc sie w poblizu imprezy, musisz wziac pod uwage fakt, ze wlasnie tam bedzie odbywala sie impreza.  Tekst z naprawionymi polskimi literami:\nW przypadku festiwali muzycznych ogromna większość uczestników decyduje się biwakować na miejscu, większość z nich uważa, że to nieodłączny element tego doświadczenia. Jeżeli chciałbyś znajdować się w pobliżu akcji, musisz przyjść wczesnie, by znaleźć miejsce kempingowe nieopodal muzyki. Należy pamiętać, że nawet gdy skończą się już wystepy muzyczne na głównych scenach, to w niektórych sektorach festiwalowych muzyka będzie rozbrzmiewać do późnych godzin nocnych. Niektóre festiwale oferują miejsca biwakowe przeznaczone dla rodzin z małymi dziećmi. W przypadku gdy chcesz znaleźć się w pobliżu imprezy, musisz wziąć pod uwagę fakt, że właśnie tam będzie odbywała się impreza.",
+    "tokeny": 174
+   },
+   "s09": {
+    "odpowiedz": "W gornym segmencie mozna znalezc takze restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary. W srodkowym segmencie mozna znalezc restauracje i bary",
+    "tokeny": 300
+   },
+   "s10": {
+    "odpowiedz": "W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym miesiacu w katastrofie samolotu w Iranie zginelo 16 osob, a siedem odnioslo obrazenia. W tym samym",
+    "tokeny": 300
+   }
+  }
+ },
+ "t_koniec": 1797605205.5502865,
+ "cold_start_s": 62.8,
+ "ladowanie_s": 57.9,
+ "gpu_s": 69.8,
+ "usd": 0.163,
+ "karta": "B200",
+ "max_len": 2048,
+ "czat": true,
+ "tryb": {
+  "reasoning_effort": "none",
+  "enable_thinking": false
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Streszczenia są zwykle poprawne, ale zdarzają się zmyślenia (NASA w s06) i zniekształcenia faktów lub logiki (s04, s10), a tłumaczenia zawierają kalki („inteligencja”, „w swoich dwudziestych”) i błędy znaczeniowe. Zadania gramatyczne wypadają najsłabiej: zły przypadek (w01, w10), zła odmiana (w09) oraz złamany warunek polecenia (w06).",
+ "A": {
+  "s01": [
+   2,
+   2
+  ],
+  "s02": [
+   2,
+   2
+  ],
+  "s03": [
+   2,
+   2
+  ],
+  "s04": [
+   1,
+   1
+  ],
+  "s05": [
+   1,
+   1
+  ],
+  "s06": [
+   1,
+   1
+  ],
+  "s07": [
+   2,
+   2
+  ],
+  "s08": [
+   2,
+   2
+  ],
+  "s09": [
+   2,
+   2
+  ],
+  "s10": [
+   1,
+   2
+  ],
+  "t01": [
+   2,
+   1
+  ],
+  "t02": [
+   2,
+   2
+  ],
+  "t03": [
+   1,
+   1
+  ],
+  "t04": [
+   2,
+   2
+  ],
+  "t05": [
+   2,
+   1
+  ],
+  "t06": [
+   1,
+   1
+  ],
+  "t07": [
+   1,
+   1
+  ],
+  "t08": [
+   2,
+   1
+  ],
+  "t09": [
+   1,
+   1
+  ],
+  "t10": [
+   2,
+   2
+  ],
+  "w01": [
+   0,
+   2
+  ],
+  "w02": [
+   1,
+   2
+  ],
+  "w03": [
+   1,
+   2
+  ],
+  "w04": [
+   1,
+   2
+  ],
+  "w05": [
+   2,
+   2
+  ],
+  "w06": [
+   0,
+   2
+  ],
+  "w07": [
+   1,
+   1
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   1,
+   1
+  ],
+  "w10": [
+   1,
+   1
+  ]
+ },
+ "q3_tresc": 1.4,
+ "q3_polszczyzna": 1.57
+}

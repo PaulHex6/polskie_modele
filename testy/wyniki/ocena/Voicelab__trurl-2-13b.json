@@ -1,0 +1,128 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Model w większości zadań zwraca puste odpowiedzi albo kontynuuje tekst źródłowy (często po angielsku) zamiast wykonać polecenie, a w tłumaczeniach dopisuje treści i powtarza instrukcje. W zadaniach językowych popełnia błędy merytoryczne, np. uznaje „bynajmniej” za synonim „przynajmniej” i odwraca role w zdaniu o Marku.",
+ "A": {
+  "s01": [
+   0,
+   0
+  ],
+  "s02": [
+   0,
+   0
+  ],
+  "s03": [
+   0,
+   0
+  ],
+  "s04": [
+   0,
+   0
+  ],
+  "s05": [
+   0,
+   0
+  ],
+  "s06": [
+   0,
+   0
+  ],
+  "s07": [
+   0,
+   0
+  ],
+  "s08": [
+   0,
+   0
+  ],
+  "s09": [
+   0,
+   2
+  ],
+  "s10": [
+   0,
+   0
+  ],
+  "t01": [
+   0,
+   0
+  ],
+  "t02": [
+   1,
+   1
+  ],
+  "t03": [
+   1,
+   1
+  ],
+  "t04": [
+   1,
+   2
+  ],
+  "t05": [
+   0,
+   0
+  ],
+  "t06": [
+   1,
+   1
+  ],
+  "t07": [
+   1,
+   2
+  ],
+  "t08": [
+   0,
+   1
+  ],
+  "t09": [
+   1,
+   1
+  ],
+  "t10": [
+   1,
+   1
+  ],
+  "w01": [
+   0,
+   1
+  ],
+  "w02": [
+   0,
+   0
+  ],
+  "w03": [
+   0,
+   2
+  ],
+  "w04": [
+   0,
+   0
+  ],
+  "w05": [
+   0,
+   0
+  ],
+  "w06": [
+   0,
+   1
+  ],
+  "w07": [
+   0,
+   1
+  ],
+  "w08": [
+   0,
+   0
+  ],
+  "w09": [
+   0,
+   1
+  ],
+  "w10": [
+   0,
+   0
+  ]
+ },
+ "q3_tresc": 0.23,
+ "q3_polszczyzna": 0.6
+}

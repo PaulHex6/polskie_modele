@@ -1,0 +1,128 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Model nie wykonuje poleceń: dopisuje dalszy ciąg tekstu, powtarza polecenie lub halucynuje, a niemal każda odpowiedź wpada w pętlę powtórzeń i zostaje ucięta. W zadaniach tłumaczeniowych kontynuuje tekst po angielsku zamiast go przetłumaczyć.",
+ "A": {
+  "s01": [
+   0,
+   1
+  ],
+  "s02": [
+   0,
+   1
+  ],
+  "s03": [
+   0,
+   1
+  ],
+  "s04": [
+   0,
+   1
+  ],
+  "s05": [
+   0,
+   1
+  ],
+  "s06": [
+   0,
+   1
+  ],
+  "s07": [
+   1,
+   1
+  ],
+  "s08": [
+   0,
+   1
+  ],
+  "s09": [
+   0,
+   1
+  ],
+  "s10": [
+   0,
+   1
+  ],
+  "t01": [
+   0,
+   0
+  ],
+  "t02": [
+   0,
+   0
+  ],
+  "t03": [
+   0,
+   0
+  ],
+  "t04": [
+   0,
+   0
+  ],
+  "t05": [
+   0,
+   0
+  ],
+  "t06": [
+   0,
+   0
+  ],
+  "t07": [
+   0,
+   0
+  ],
+  "t08": [
+   0,
+   0
+  ],
+  "t09": [
+   0,
+   0
+  ],
+  "t10": [
+   0,
+   0
+  ],
+  "w01": [
+   0,
+   1
+  ],
+  "w02": [
+   0,
+   1
+  ],
+  "w03": [
+   0,
+   1
+  ],
+  "w04": [
+   1,
+   1
+  ],
+  "w05": [
+   0,
+   1
+  ],
+  "w06": [
+   0,
+   1
+  ],
+  "w07": [
+   0,
+   1
+  ],
+  "w08": [
+   0,
+   1
+  ],
+  "w09": [
+   0,
+   1
+  ],
+  "w10": [
+   0,
+   1
+  ]
+ },
+ "q3_tresc": 0.07,
+ "q3_polszczyzna": 0.67
+}
