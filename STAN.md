@@ -6,7 +6,7 @@
 | 2. Metadane | zrobione 18.12 | 25 z 27 configów z oficjalnych repo (Paul zaakceptował warunki 18.12). Bielik Minitron 7B v3.0: nadal 403, config z kopii `cpral/...-ungated` (nieoficjalnej); PLLuM 12B nc 2507: dostęp ograniczony, bez configu; Poziomka: 65,9 GB plików przy 4,1 mld parametrów, sprawdzić, który checkpoint |
 | 3. Benchmarki publiczne | zrobione 18.12 | 69 pól (Open PL 0/5-shot, Medyczny, EQ-Bench, MT-Bench, CPTUB, PLCC, INCLUDE, Belebele, FLORES, karty), wyniki dla 21 z 27; brak dla PLLuM 2512 instruct, Trurl 13B, Poziomki; rozbieżności źródeł jako osobne pola (`braki` w pliku) |
 | 4. Nasze pomiary | import 18.12 | ze szkolenia: Bielik 4.5B v3 i 11B v3.2 (+ Claude Sonnet 5.5 jako odniesienie); inne ustawienia sprzętu niż etap 6 |
-| 5. Strona | zrobione 18.12 | `strona/polskie_modele.html`: tabela (filtry, sortowanie, wybór kolumn), karta modelu, porównanie 2–4 modeli; zakładki Plan testów, Wyniki 16–17.12, Bez polskich znaków. Nie wgrana do galerii |
+| 5. Strona | zrobione 18.12 | `strona/polskie_modele.html`: tabela (filtry, sortowanie, wybór kolumn), karta modelu, porównanie 2–4 modeli; zakładki Metoda i Wyniki 16–17.12. Nie wgrana do galerii |
 | 6. Plan i pomiary | partia 1 zrobiona 18.12: 22 modele | B200 (Paul, 18.12), partiami w darmowym kredycie Modal: grudzień do 14 USD, reszta w styczniu; skrypt `testy/modal_pomiar.py` |
 
 ## Dziennik

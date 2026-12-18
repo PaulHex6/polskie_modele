@@ -1,4 +1,4 @@
-"""Etap 6: nasze pomiary na jednej karcie (B200, Modal), vLLM, BF16. Plan: plan/06_plan_benchmarkow.md.
+"""Etap 6: nasze pomiary na jednej karcie (B200, Modal), vLLM, BF16. Metoda: plan/06_metoda_pomiaru.md.
 
   modal run testy/modal_pomiar.py --modele "speakleash/Bielik-11B-v3.2-Instruct,speakleash/Bielik-PL-11B-v3.0-Instruct" --budzet 3
 

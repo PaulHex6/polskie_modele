@@ -19,7 +19,7 @@ pliku etapu, w którym dana wartość powstaje. Po etapie: wpis w `STAN.md` i co
 | 3. Benchmarki publiczne | `dane/03_benchmarki.json` | tabele leaderboardów i karty modeli; każdy wynik ze źródłem i datą odczytu |
 | 4. Nasze pomiary | `dane/04_nasze_pomiary.json` | import pomiarów ze szkolenia (16–18.12.2026), potem wyniki z `testy/` |
 | 5. Strona | `strona/polskie_modele.html` | `skrypty/05_strona.py` z plików 01–04 |
-| 6. Plan własnych benchmarków | `plan/06_plan_benchmarkow.md` | testy, sprzęt i koszt na model, kolejność |
+| 6. Metoda pomiaru | `plan/06_metoda_pomiaru.md` | karta, silnik, pola i koszt; testy dodatkowe w `plan/07_testy_dodatkowe.md` |
 
 ## Zasady danych
 

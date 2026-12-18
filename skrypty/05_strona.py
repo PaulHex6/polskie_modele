@@ -1,7 +1,7 @@
-"""Etap 5: strona/polskie_modele.html z dane/01-04, planu (plan/06) i zakładek ze szkolenia (dane/05_szkolenie_onepager_v4.html).
+"""Etap 5: strona/polskie_modele.html z dane/01-04, metody pomiaru (plan/06) i zakładek ze szkolenia (dane/05_szkolenie_onepager_v4.html).
 
 Użycie: python3 05_strona.py
-Zakładki: Polskie modele (główna: tabela, filtry, sortowanie, karta modelu, porównanie obok siebie), Plan testów,
+Zakładki: Polskie modele (główna: wykresy, tabela, filtry, sortowanie, karta modelu, porównanie obok siebie), Metoda,
 Wyniki 16-17.12 (bez zmian ze szkolenia). Jeden plik HTML, bez bibliotek z sieci.
 """
 import html
@@ -124,7 +124,7 @@ def md(tekst):
     return "\n".join(out)
 
 
-plan_html = md((ROOT / "plan" / "06_plan_benchmarkow.md").read_text(encoding="utf-8"))
+plan_html = md((ROOT / "plan" / "06_metoda_pomiaru.md").read_text(encoding="utf-8"))
 
 # ---- zakładki ze szkolenia ----
 v4 = (D / "05_szkolenie_onepager_v4.html").read_text(encoding="utf-8")
@@ -153,7 +153,7 @@ GLOWNA = f"""
  <div><b>{len(modele)}</b><small>modeli w porównaniu; 5 innych (pomocnicze, klasyfikatory, obrazowe) poza listą</small></div>
  <div><b>{n_pl}</b><small>z polskim tokenizerem APT3 albo APT4 (Poziomka: niepotwierdzone); polski tekst w ok. 2 razy mniej tokenów niż u Mistrala</small></div>
  <div><b>{html.escape(najnowszy['data'])}</b><small>najnowszy: {html.escape(najnowszy['nazwa'])}. 17–18.12 nic nowego nie wyszło</small></div>
- <div><b>{n_zm} z {len(modele)}</b><small>zmierzonych na wspólnej karcie B200: cold start, szybkość, koszt, Belebele i zadania po polsku; reszta partiami (zakładka „Plan testów”)</small></div>
+ <div><b>{n_zm} z {len(modele)}</b><small>zmierzonych na wspólnej karcie B200: cold start, szybkość, koszt, Belebele i zadania po polsku; metoda w zakładce „Metoda”</small></div>
 </div>
 
 <div class="wykresy">
@@ -331,7 +331,7 @@ let wt;addEventListener('resize',()=>{clearTimeout(wt);wt=setTimeout(wykresy,150
 rysuj();wykresy();
 """
 
-zakladki = [("Polskie modele", GLOWNA), ("Plan testów", plan_html), ("Wyniki 16–17.12", tab_wyniki)]  # test bez ogonków pominięty (Paul, 18.12.2026)
+zakladki = [("Polskie modele", GLOWNA), ("Metoda", plan_html), ("Wyniki 16–17.12", tab_wyniki)]  # test bez ogonków pominięty (Paul, 18.12.2026)
 nav = "<nav class='tabs' role='tablist'>" + "".join(f"<button role='tab' aria-selected='{'true' if i == 0 else 'false'}'>{t}</button>" for i, (t, _) in enumerate(zakladki)) + "</nav>"
 body = "".join(f"<div class='tab{' on' if i == 0 else ''}'>{c}</div>" for i, (_, c) in enumerate(zakladki))
 strona = ("<!DOCTYPE html>\n<html lang=\"pl\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\">\n"
