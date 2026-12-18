@@ -27,7 +27,7 @@ for f in sorted(WYN.glob("*__*.json")):
     usd_1m = CENA_H / (W["tok_s_32"] * 3600) * 1e6
     r = {"cold_start": W["cold_start_s"], "ladowanie": W["ladowanie_s"], "ttft": W["ttft_ms"], "ttft_krotki": W.get("ttft_krotki_ms"),
          "prefill_tok_s": W.get("prefill_tok_s"), "tok_s": W["tok_s"], "tpot_ms": W.get("tpot_ms"), "odp_300_s": W.get("odp_300_s"), "tok_s_32": W["tok_s_32"],
-         "usd_1m": round(usd_1m, 2), "usd_1000_stron": round(1800 * tpc * 1000 / 1e6 * usd_1m, 2), "usd_test": W["usd"],
+         "usd_1m": round(usd_1m, 2), "usd_1000_stron": round(1800 * tpc * 1000 / 1e6 * usd_1m, 3), "usd_test": W["usd"],
          "pl_do_en": round(q1["pl"] / q1["en"], 2),
          "tokeny_pl_100_slow": round(q1["pl"] / q1["slow_en"] * 100), "tokeny_en_100_slow": round(q1["en"] / q1["slow_en"] * 100),
          "belebele_en": round(q2["en"]["trafne"] / q2["en"]["n"] * 100, 1), "belebele_pl": round(q2["pl"]["trafne"] / q2["pl"]["n"] * 100, 1),

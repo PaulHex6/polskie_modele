@@ -155,6 +155,14 @@ GLOWNA = f"""
  <div><b>{html.escape(najnowszy['data'])}</b><small>najnowszy: {html.escape(najnowszy['nazwa'])}. 17–18.12 nic nowego nie wyszło</small></div>
  <div><b>{n_zm} z {len(modele)}</b><small>zmierzonych na wspólnej karcie B200: cold start, szybkość, koszt, Belebele i zadania po polsku; reszta partiami (zakładka „Plan testów”)</small></div>
 </div>
+
+<div class="wykresy">
+ <div class="wk" style="grid-area:a"><h3>Jakość po polsku a koszt</h3><p class="n">Oś pozioma: koszt wygenerowania 1000 stron po polsku na B200 (skala logarytmiczna). Oś pionowa: średnia ocena 30 zadań po polsku (Opus, 0–2). Wielkość punktu: liczba parametrów. Pusty punkt: model bez szablonu czatu (test jako uzupełnianie tekstu). Najlepiej: lewy górny róg.</p><div id="w_jakosc"></div></div>
+ <div class="wk" style="grid-area:b"><h3>Koszt 1000 stron po polsku</h3><p class="n">USD za wygenerowanie 1000 stron (1800 znaków) na B200 przy 32 równoległych zapytaniach. Łączy cenę karty, szybkość modelu i liczbę tokenów polskiego tekstu. † bez szablonu czatu.</p><div id="w_strony"></div></div>
+ <div class="wk" style="grid-area:c"><h3>Ile tokenów zajmuje polski tekst</h3><p class="n">Tokeny polskiego tekstu na 1 token tej samej treści po angielsku (488 akapitów FLORES). Mniej = taniej i więcej treści w oknie kontekstu.</p><div id="w_tokeny"></div></div>
+ <div class="wk" style="grid-area:e"><h3>Czas startu a rozmiar wag</h3><p class="n">Od wywołania do pierwszego tokenu, wagi z Modal Volume (obie osie logarytmiczne). Start zależy bardziej od kompilacji vLLM niż od rozmiaru. Pusty punkt: pierwszy start z jednorazową kompilacją jąder.</p><div id="w_start"></div></div>
+ <div class="wk" style="grid-area:d"><h3>Bielik 11B: kolejne wersje</h3><p class="n">Te same testy na B200 dla wersji od v2.3 do v3.2. Niebieski punkt: Bielik-PL 11B z polskim tokenizerem APT4.</p><div id="w_bielik"></div></div>
+</div>
 <div class="filtry">
  <input id="f_szukaj" type="search" placeholder="Szukaj: nazwa, twórca, id">
  <select id="f_rodzina"><option value="">Rodzina: wszystkie</option></select>
@@ -173,6 +181,15 @@ GLOWNA = f"""
 """
 
 CSS = """
+
+.wykresy{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"a a" "b c" "b e" "d d";gap:12px;margin:14px 0 6px}
+@media (max-width:760px){.wykresy{grid-template-columns:1fr;grid-template-areas:"a" "b" "c" "e" "d"}}
+.wk{background:#fff;border:1px solid var(--siatka);border-radius:10px;padding:10px 12px;min-width:0}
+.wk h3{font-size:14px;margin:0 0 2px;color:var(--tx)}.wk p.n{margin:0 0 6px}
+.wk svg{display:block;overflow:visible}.wk svg text{font:11px system-ui,sans-serif;fill:var(--tx)}.wk svg text.os{fill:var(--tx2)}
+.wk svg .siatka{stroke:var(--siatka);stroke-width:1}.wk svg [data-t]{cursor:default}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--tx2);margin:0 0 4px}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.tipw{position:fixed;display:none;pointer-events:none;background:#191919;color:#fff;font-size:12px;line-height:1.4;padding:6px 8px;border-radius:6px;z-index:30;max-width:300px}
 .filtry{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0 8px}
 .filtry input,.filtry select,.filtry button{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid var(--siatka);border-radius:6px;background:#fff;color:var(--tx)}
 .filtry input{min-width:200px}.filtry button{cursor:pointer}.filtry button:disabled{opacity:.5;cursor:default}
@@ -244,7 +261,74 @@ widok_porownanie.addEventListener('click',e=>{if(e.target.id==='b_wroc'){widok_p
 // zakładki
 const B=[...document.querySelectorAll('nav.tabs button')],Z=[...document.querySelectorAll('.tab')];
 B.forEach((b,i)=>b.onclick=()=>{B.forEach((x,j)=>x.setAttribute('aria-selected',j===i));Z.forEach((z,j)=>z.classList.toggle('on',j===i));scrollTo(0,0)});
-rysuj();
+
+// ---- wykresy (te same dane co tabela; rysowane przy starcie i zmianie szerokości) ----
+const KOL={pl:'#257de0',mistral:'#f47230',inne:'#00b894'};
+const NAZ_G={pl:'polski tokenizer (APT)',mistral:'tokenizer Mistrala',inne:'inny (Llama, Tekken, TinyLlama)'};
+const grp=m=>m.polski_tok?'pl':(/^(Mistral|Mixtral)$/.test(m.tokenizer||'')?'mistral':'inne');
+const ZM=M.filter(m=>m.oper&&m.oper.usd_1000_stron!=null);
+const czat=m=>m.oper.tryb==='czat';
+const tipw=document.createElement('div');tipw.className='tipw';document.body.appendChild(tipw);
+function podp(el){el.querySelectorAll('[data-t]').forEach(g=>{g.addEventListener('mousemove',e=>{tipw.innerHTML=g.dataset.t;tipw.style.display='block';
+ tipw.style.left=Math.max(6,Math.min(e.clientX+12,innerWidth-tipw.offsetWidth-8))+'px';tipw.style.top=Math.min(e.clientY+12,innerHeight-tipw.offsetHeight-8)+'px'});
+ g.addEventListener('mouseleave',()=>tipw.style.display='none')})}
+const f=(v,n=2)=>v==null?'–':v.toLocaleString('pl-PL',{maximumFractionDigits:n});
+const at=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const sk=(d0,d1,r0,r1,log)=>log?(v=>r0+(Math.log10(v)-Math.log10(d0))/(Math.log10(d1)-Math.log10(d0))*(r1-r0)):(v=>r0+(v-d0)/(d1-d0)*(r1-r0));
+const svgo=(w,h,a)=>`<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${at(a)}">`;
+const osX=(x,t,y0,y1,fm)=>t.map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="${y0}" y2="${y1}" class="siatka"/><text x="${x(v)}" y="${y1+14}" text-anchor="middle" class="os">${fm(v)}</text>`).join('');
+const osY=(y,t,x0,x1,fm)=>t.map(v=>`<line x1="${x0}" x2="${x1}" y1="${y(v)}" y2="${y(v)}" class="siatka"/><text x="${x0-6}" y="${y(v)+4}" text-anchor="end" class="os">${fm(v)}</text>`).join('');
+const leg=(dod)=>'<div class="leg">'+['pl','mistral','inne'].map(g=>`<span><i style="background:${KOL[g]}"></i>${NAZ_G[g]}</span>`).join('')+(dod||'')+'</div>';
+const opis=m=>`<b>${at(m.nazwa)}</b><br>Treść PL ${f(m.oper.q3_tresc)} · polszczyzna ${f(m.oper.q3_polszczyzna)}<br>Belebele PL ${f(m.oper.belebele_pl,1)}% · PL/EN ${f(m.oper.pl_do_en)}<br>1000 stron ${f(m.oper.usd_1000_stron,3)} USD · ${f(m.oper.tok_s,0)} tok/s · start ${f(m.oper.cold_start,0)} s${czat(m)?'':'<br>bez szablonu czatu'}`;
+function w_jakosc(){const el=document.getElementById('w_jakosc'),W=Math.max(300,el.clientWidth),H=W<500?300:340,L=40,R=14,T=10,B=34;
+ const x=sk(0.03,2,L,W-R,true),y=sk(0,2,H-B,T);let s=svgo(W,H,'Jakość po polsku a koszt 1000 stron');
+ s+=osX(x,[0.05,0.1,0.2,0.5,1,2],T,H-B,v=>f(v))+osY(y,[0,0.5,1,1.5,2],L,W-R,v=>f(v,1));
+ s+=`<text x="${W-R}" y="${H-2}" text-anchor="end" class="os">USD za 1000 stron po polsku →</text>`;
+ const LAB={'speakleash/Bielik-11B-v3.1-Instruct':['Bielik 11B v3.1','g'],'speakleash/Bielik-PL-11B-v3.0-Instruct':['Bielik-PL 11B (APT4)','g'],'CYFRAGOVPL/Llama-PLLuM-70B-instruct-2512':['Llama-PLLuM 70B','l'],
+  'speakleash/Bielik-1.5B-v3.0-Instruct':['Bielik 1.5B','p'],'eryk-mazus/polka-1.1b-chat':['Polka 1.1B','p'],'CYFRAGOVPL/PLLuM-12B-instruct-2512':['PLLuM 12B','d'],'CYFRAGOVPL/PLLuM-8x7B-instruct-2412':['PLLuM 8x7B','l']};
+ if(W<560){LAB['CYFRAGOVPL/Llama-PLLuM-70B-instruct-2512'][1]='g';LAB['CYFRAGOVPL/PLLuM-8x7B-instruct-2412'][1]='g';delete LAB['CYFRAGOVPL/PLLuM-12B-instruct-2512']}  // telefon: mniej podpisów, reszta w podpowiedzi
+ [...ZM].sort((a,b)=>(b.parametry||0)-(a.parametry||0)).forEach(m=>{const cx=x(m.oper.usd_1000_stron),cy=y(m.oper.q3_tresc||0),r=3.5+Math.sqrt(m.parametry||1)*1.15,c=KOL[grp(m)];
+  s+=`<g data-t="${at(opis(m))}"><circle cx="${cx}" cy="${cy}" r="${r+5}" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="${czat(m)?c:'#fff'}" fill-opacity="${czat(m)?0.85:1}" stroke="${czat(m)?'#fff':c}" stroke-width="2"/></g>`;
+  const l=LAB[m.id];if(l){const[t,k]=l;s+=k==='g'?`<text x="${cx}" y="${cy-r-5}" text-anchor="middle">${t}</text>`:k==='d'?`<text x="${cx}" y="${cy+r+13}" text-anchor="middle">${t}</text>`:k==='l'?`<text x="${cx-r-5}" y="${cy+4}" text-anchor="end">${t}</text>`:`<text x="${cx+r+5}" y="${cy+4}">${t}</text>`}});
+ el.innerHTML=leg('<span>○ bez szablonu czatu</span>')+s+'</svg>';podp(el)}
+function w_strony(){const el=document.getElementById('w_strony'),W=Math.max(300,el.clientWidth),lab=W<420?118:170,R=48,rh=19,T=4,dane=[...ZM].sort((a,b)=>a.oper.usd_1000_stron-b.oper.usd_1000_stron),H=T+dane.length*rh+20;
+ const x=sk(0,Math.max(...dane.map(m=>m.oper.usd_1000_stron))*1.05,lab,W-R);let s=svgo(W,H,'Koszt 1000 stron po polsku');
+ s+=osX(x,[0,0.25,0.5,0.75,1,1.25].filter(v=>v<=Math.max(...dane.map(m=>m.oper.usd_1000_stron))*1.05),T,H-20,v=>f(v));
+ dane.forEach((m,i)=>{const yy=T+i*rh,c=KOL[grp(m)],w=Math.max(2,x(m.oper.usd_1000_stron)-lab),nz=(m.nazwa.length>(W<420?18:28)?m.nazwa.slice(0,W<420?17:27)+'…':m.nazwa)+(czat(m)?'':' †');
+  s+=`<g data-t="${at(opis(m))}"><rect x="0" y="${yy}" width="${W}" height="${rh}" fill="transparent"/><text x="${lab-6}" y="${yy+13}" text-anchor="end">${at(nz)}</text><rect x="${lab}" y="${yy+3}" width="${w}" height="${rh-7}" rx="3" fill="${c}" fill-opacity="${czat(m)?0.9:0.35}"/><text x="${lab+w+4}" y="${yy+13}" class="os">${f(m.oper.usd_1000_stron,2)}</text></g>`});
+ el.innerHTML=leg()+s+'</svg>';podp(el)}
+function w_tokeny(){const el=document.getElementById('w_tokeny'),W=Math.max(280,el.clientWidth),lab=W<420?120:150,R=36,rh=22,T=4;
+ const g={};ZM.forEach(m=>{const k=(m.tokenizer||'').replace(', niepotwierdzone','');(g[k]=g[k]||{v:[],gr:grp(m),n:[]}).v.push(m.oper.pl_do_en);g[k].n.push(m.nazwa)});
+ let d=Object.entries(g).map(([k,o])=>({k,v:o.v.reduce((a,b)=>a+b,0)/o.v.length,c:KOL[o.gr],t:`<b>${at(k)}</b><br>PL/EN ${f(o.v.reduce((a,b)=>a+b,0)/o.v.length)}<br>${o.n.map(at).join(', ')}`}));
+ const cl=DANE.odniesienie&&DANE.odniesienie['Claude Sonnet 5.5'];if(cl)d.push({k:'Claude 5.5 (dla porównania)',v:cl.pl_do_en,c:'#9aa3ad',t:'<b>Claude Opus, Sonnet, Haiku 5.5</b><br>PL/EN '+f(cl.pl_do_en)+' (pomiar ze szkolenia, ten sam korpus)'});
+ d.sort((a,b)=>a.v-b.v);const H=T+d.length*rh+20,x=sk(0,2.1,lab,W-R);let s=svgo(W,H,'Tokeny polskiego tekstu wobec angielskiego');
+ s+=osX(x,[0,0.5,1,1.5,2],T,H-20,v=>f(v,1))+`<line x1="${x(1)}" x2="${x(1)}" y1="${T}" y2="${H-20}" stroke="#191919" stroke-dasharray="3 3"/>`;
+ d.forEach((o,i)=>{const yy=T+i*rh;s+=`<g data-t="${at(o.t)}"><rect x="0" y="${yy}" width="${W}" height="${rh}" fill="transparent"/><text x="${lab-6}" y="${yy+14}" text-anchor="end">${at(o.k)}</text><rect x="${lab}" y="${yy+4}" width="${x(o.v)-lab}" height="${rh-9}" rx="3" fill="${o.c}"/><text x="${x(o.v)+4}" y="${yy+14}" class="os">${f(o.v)}</text></g>`});
+ el.innerHTML=s+`</svg><p class="n" style="margin:2px 0 0">Kreska: tyle samo tokenów co po angielsku.</p>`;podp(el)}
+function w_start(){const el=document.getElementById('w_start'),W=Math.max(280,el.clientWidth),H=240,L=40,R=12,T=8,B=34;
+ const x=sk(2,200,L,W-R,true),y=sk(40,1000,H-B,T,true);let s=svgo(W,H,'Czas startu a rozmiar wag');
+ s+=osX(x,[2,5,10,20,50,100,200],T,H-B,v=>f(v))+osY(y,[50,100,200,500,1000],L,W-R,v=>f(v));
+ s+=`<text x="${W-R}" y="${H-2}" text-anchor="end" class="os">wagi BF16, GB →</text><text x="${L}" y="${T-1}" class="os">s</text>`;
+ ZM.forEach(m=>{const cx=x(m.wagi_gb||2),cy=y(Math.min(1000,Math.max(40,m.oper.cold_start))),c=KOL[grp(m)],pierw=!!m.oper.uwaga_pomiaru;
+  s+=`<g data-t="${at('<b>'+m.nazwa+'</b><br>start '+f(m.oper.cold_start,0)+' s · wagi '+f(m.wagi_gb,1)+' GB'+(pierw?'<br>'+m.oper.uwaga_pomiaru:''))}"><circle cx="${cx}" cy="${cy}" r="10" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="5" fill="${pierw?'#fff':c}" stroke="${pierw?c:'#fff'}" stroke-width="2"/></g>`;
+  if(pierw)s+=`<text x="${cx-8}" y="${cy+4}" text-anchor="end">${at(m.nazwa.replace(' (2412)','').replace('-Instruct',''))}</text>`});
+ el.innerHTML=s+'</svg>';podp(el)}
+function w_bielik(){const el=document.getElementById('w_bielik'),W=Math.max(300,el.clientWidth),dwa=W>=620,PW=dwa?(W-16)/2:W,PH=210;
+ const ser=['v2.3','v2.5','v2.6','v3.0','v3.1','v3.2'].map(v=>ZM.find(m=>m.id==='speakleash/Bielik-11B-'+v+'-Instruct')).filter(Boolean),pl=ZM.find(m=>m.id==='speakleash/Bielik-PL-11B-v3.0-Instruct');
+ const t=d=>new Date(d).getTime(),t0=t('2024-07-01'),t1=t('2027-01-01');
+ const panel=(klucz,nazwa,d0,d1,ticks,fm)=>{const L=38,R=10,T=14,B=30,x=sk(t0,t1,L,PW-R),y=sk(d0,d1,PH-B,T);let s=svgo(PW,PH,nazwa)+`<text x="${L}" y="10" style="font-weight:600">${nazwa}</text>`;
+  s+=osX(x,['2025-01-01','2025-07-01','2026-01-01','2026-07-01'].map(t),T,PH-B,v=>{const d=new Date(v);return (d.getMonth()+1)+'.'+d.getFullYear()})+osY(y,ticks,L,PW-R,fm);
+  s+=`<path d="${ser.map((m,i)=>(i?'L':'M')+x(t(m.data))+' '+y(m.oper[klucz])).join('')}" fill="none" stroke="${KOL.mistral}" stroke-width="2"/>`;
+  const blisko=(a,b)=>a&&b&&Math.abs(t(a.data)-t(b.data))<90*864e5;  // wersje blisko w czasie: podpisy w lewo i w prawo
+  ser.forEach((m,i)=>{const cx=x(t(m.data)),cy=y(m.oper[klucz]),nz=m.nazwa.replace('Bielik 11B ','');
+   const pod=blisko(m,ser[i+1])?`<text x="${cx-8}" y="${cy+4}" text-anchor="end" class="os">${nz}</text>`:blisko(ser[i-1],m)?`<text x="${cx+8}" y="${cy+4}" class="os">${nz}</text>`:`<text x="${cx}" y="${cy-8}" text-anchor="middle" class="os">${nz}</text>`;
+   s+=`<g data-t="${at(opis(m)+'<br>wydany '+m.data)}"><circle cx="${cx}" cy="${cy}" r="9" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="4.5" fill="${KOL.mistral}" stroke="#fff" stroke-width="2"/></g>`+pod});
+  if(pl){const cx=x(t(pl.data)),cy=y(pl.oper[klucz]);s+=`<g data-t="${at(opis(pl)+'<br>wydany '+pl.data)}"><circle cx="${cx}" cy="${cy}" r="9" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="5" fill="${KOL.pl}" stroke="#fff" stroke-width="2"/></g><text x="${cx}" y="${cy+16}" text-anchor="middle" class="os">PL (APT4)</text>`}
+  return s+'</svg>'};
+ el.innerHTML=`<div style="display:flex;flex-wrap:wrap;gap:16px">${panel('belebele_pl','Belebele PL, %',80,95,[80,85,90,95],v=>f(v,0))}${panel('q3_tresc','Zadania po polsku: treść (Opus, 0–2)',1,2,[1,1.25,1.5,1.75,2],v=>f(v))}</div>`;podp(el)}
+function wykresy(){if(!ZM.length)return;w_jakosc();w_strony();w_tokeny();w_start();w_bielik()}
+let wt;addEventListener('resize',()=>{clearTimeout(wt);wt=setTimeout(wykresy,150)});
+rysuj();wykresy();
 """
 
 zakladki = [("Polskie modele", GLOWNA), ("Plan testów", plan_html), ("Wyniki 16–17.12", tab_wyniki)]  # test bez ogonków pominięty (Paul, 18.12.2026)

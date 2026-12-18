@@ -5,7 +5,9 @@ benchmarkami publicznymi i własnymi pomiarami na jednej karcie (B200, vLLM, BF1
 tokeny na sekundę, koszt 1 mln tokenów, tokeny polskiego tekstu wobec angielskiego, Belebele PL i EN, 30 zadań po polsku
 z oceną Claude Opus.
 
-- Strona: `strona/polskie_modele.html` (jeden plik, filtry, sortowanie, porównanie modeli obok siebie).
+![Tabela główna: Bieliki z filtrem, polskie tokenizery na niebiesko](docs/zrzut_tabela.png)
+
+- Strona: `strona/polskie_modele.html` (jeden plik: wykresy jakości i kosztu, filtry, sortowanie, karta modelu, porównanie modeli obok siebie).
 - Jak działa projekt, etapy i zasady danych: `AGENTS.md`. Stan prac: `STAN.md`. Do poprawy: `bugs.md`.
 - Dane: `dane/01–04`, plan pomiarów: `plan/`, skrypty pomiaru i oceny: `testy/`.
 
