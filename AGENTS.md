@@ -48,7 +48,7 @@ Paul, a skrypt pilnuje budżetu (`--budzet`, liczony łącznie z `testy/wyniki/k
    jest na VPS i w sekrecie Modal `hf-token`).
 3. Benchmarki publiczne modelu dopisać do `dane/03_benchmarki.json` (agent na Sonnecie, te same klucze i zasady).
 4. Pomiar: `modal run testy/modal_pomiar.py --modele "<id>" --budzet <łączny limit USD>`; skrypt pobiera wagi, mierzy na
-   B200 i usuwa wagi z Volume. Ocena: `python3 testy/ocena_opus.py <id>` (token `claude -p` z /etc/boxai/claude-token).
+   B200 i usuwa wagi z Volume. Ocena: `python3 testy/ocena_opus.py <id>` (token `claude -p` w zmiennej `CLAUDE_CODE_OAUTH_TOKEN`).
 5. `python3 skrypty/04_import_testow.py`, `python3 skrypty/05_strona.py`, zrzut jasny i telefon, wpis w `STAN.md`, commit.
 6. Galeria szkolenia tylko po zgodzie Paula (sekcja „Publikacja”).
 

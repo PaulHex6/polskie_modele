@@ -2,3 +2,5 @@ __pycache__/
 *.tmp
 cache/
 testy/wyniki/*.log
+testy/dane/*.json
+testy/dane_zewn/
