@@ -2,12 +2,12 @@
 
 | Etap | Stan | Uwagi |
 |---|---|---|
-| 1. Lista modeli | zrobione 18.12 | 27 modeli do porównania, 5 wyłączonych z powodem |
+| 1. Lista modeli | zrobione 18.12 | 27 modeli do porównania, 5 wyłączonych z powodem; tokenizer i data ogłoszenia ręcznie; Poziomka = `cpral/Poziomka-Instruct-2026-10-20` |
 | 2. Metadane | zrobione 18.12 | 25 z 27 configów z oficjalnych repo (Paul zaakceptował warunki 18.12). Bielik Minitron 7B v3.0: nadal 403, config z kopii `cpral/...-ungated` (nieoficjalnej); PLLuM 12B nc 2507: dostęp ograniczony, bez configu; Poziomka: 65,9 GB plików przy 4,1 mld parametrów, sprawdzić, który checkpoint |
-| 3. Benchmarki publiczne | w toku | agent zbiera z leaderboardów i kart |
-| 4. Nasze pomiary | do zrobienia | |
-| 5. Strona | do zrobienia | zakładka główna „Polskie modele”, dalej „Wyniki 16–17.12” i „Bez polskich znaków” ze szkolenia |
-| 6. Plan własnych benchmarków | do zrobienia | |
+| 3. Benchmarki publiczne | zrobione 18.12 | 69 pól (Open PL 0/5-shot, Medyczny, EQ-Bench, MT-Bench, CPTUB, PLCC, INCLUDE, Belebele, FLORES, karty), wyniki dla 21 z 27; brak dla PLLuM 2512 instruct, Trurl 13B, Poziomki; rozbieżności źródeł jako osobne pola (`braki` w pliku) |
+| 4. Nasze pomiary | import 18.12 | ze szkolenia: Bielik 4.5B v3 i 11B v3.2 (+ Claude Sonnet 5.5 jako odniesienie); inne ustawienia sprzętu niż etap 6 |
+| 5. Strona | zrobione 18.12 | `strona/polskie_modele.html`: tabela (filtry, sortowanie, wybór kolumn), karta modelu, porównanie 2–4 modeli; zakładki Plan testów, Wyniki 16–17.12, Bez polskich znaków. Nie wgrana do galerii |
+| 6. Plan własnych benchmarków | zrobione 18.12 | karta do decyzji Paula: B200 (27 modeli, ok. 26 USD) albo H100/A100 + B200 dla dwóch dużych (12–16 USD); najpierw pilot na 2 Bielikach (ok. 2 USD) |
 
 ## Dziennik
 

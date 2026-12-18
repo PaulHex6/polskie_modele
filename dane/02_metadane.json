@@ -987,33 +987,37 @@
    "eksperci_aktywni": null,
    "precyzja": "float32"
   },
-  "adamo1139/poziomka-sft-full-2025-10-20-4": {
-   "url": "https://huggingface.co/adamo1139/poziomka-sft-full-2025-10-20-4",
-   "utworzone": "2025-10-20",
-   "zmienione": "2025-10-20",
+  "cpral/Poziomka-Instruct-2026-10-20": {
+   "url": "https://huggingface.co/cpral/Poziomka-Instruct-2026-10-20",
+   "utworzone": "2026-10-20",
+   "zmienione": "2026-11-06",
    "bramka": false,
-   "licencja": null,
+   "licencja": "openmdw-1.1",
    "licencja_nazwa": null,
-   "jezyki": null,
-   "model_bazowy": null,
-   "pobrania_30_dni": 8,
+   "jezyki": [
+    "pl"
+   ],
+   "model_bazowy": [
+    "cpral/Poziomka-Baza-2026-09-05"
+   ],
+   "pobrania_30_dni": 34,
    "polubienia": 0,
    "parametry_mld": 4.12,
-   "wagi_gb": 65.9,
+   "wagi_gb": 8.2,
    "wagi_format": "safetensors",
    "pliki_gguf": false,
    "config_403": false,
-   "config_zrodlo": "https://huggingface.co/adamo1139/poziomka-sft-full-2025-10-20-4/blob/main/config.json",
+   "config_zrodlo": "https://huggingface.co/cpral/Poziomka-Instruct-2026-10-20/blob/main/config.json",
    "architektura": "BailingMoeV2ForCausalLM",
-   "typ": null,
+   "typ": "bailing_moe",
    "warstwy": 16,
    "wymiar": 2048,
-   "kontekst": 8192,
+   "kontekst": 16384,
    "rope_skalowanie": null,
    "slownik": 32000,
    "eksperci": 128,
-   "eksperci_aktywni": 4,
-   "precyzja": "float32"
+   "eksperci_aktywni": 32,
+   "precyzja": "bfloat16"
   }
  }
 }
