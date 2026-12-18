@@ -1,0 +1,531 @@
+{
+ "odczyt": "2026-12-18",
+ "nowe_17_18_12": "17.12.2026 SpeakLeash dodał Bielik-11B-v3.2-Instruct do Ollama (SpeakLeash/bielik-11b-v3.2-instruct, 6 tagów od Q4_K_M do bf16, kontekst 32K; 18.12 o 12:46 UTC tagi miały 19–23 h), ale to nowy kanał dla modelu z 24.11.2026, nie nowy model. Nowego modelu, wersji ani checkpointu 17–18.12 nie znalazłem: speakleash na HF ostatnie repo 6.12, ostatnia zmiana 11.12; CYFRAGOVPL ostatnia zmiana 6.08.2026; bielik.ai ostatni wpis 8.12; arXiv i gov.pl nic (źródło: https://ollama.com/SpeakLeash/bielik-11b-v3.2-instruct/tags, API Hugging Face).",
+ "modele": [
+  {
+   "nazwa": "Bielik-11B-DFlash / DFlash2",
+   "wersja": "v3.2",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2026-12-05",
+   "data_zrodlo": "HF createdAt repozytoriów 5.12.2026 (wersje MLX 6.12.2026); wcześniejsze DFlash: v3.0 i Minitron 14.06.2026, v3.1 11.11.2026 (bielik.ai)",
+   "parametry": "1,17 mld (DFlash) i 1,23 mld (DFlash2)",
+   "architektura": "model szkicowy (draft) do dekodowania spekulatywnego, 5 warstw (typ qwen3); nie działa samodzielnie, tylko w parze z Bielik-11B-v3.2-Instruct (SGLang, vLLM)",
+   "kontekst": "32 768 tokenów (config)",
+   "tokenizer": "ten sam co Bielik 11B v3.2, 32 128 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak",
+   "dostepnosc": "Hugging Face (bez bramki) + GGUF, FP8, MLX",
+   "wynik": "karta nie podaje przyspieszenia; dla v3.1 DFlash bielik.ai nie podaje liczb (niepotwierdzone)",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-11B-v3.2-DFlash2",
+    "https://huggingface.co/speakleash/Bielik-11B-v3.2-DFlash"
+   ]
+  },
+  {
+   "nazwa": "Bielik-11B-Instruct",
+   "wersja": "v3.2",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH (Gaia AI Factory)",
+   "data": "2026-11-24",
+   "data_zrodlo": "bielik.ai (wpis z 8.12.2026: 'Release date 24 November 2026'); repo GGUF: pierwszy commit 23.11.2026; pokaz na Bielik Summit 26.11.2026; raport arXiv 2612.10041 z 6.12.2026",
+   "parametry": "11,17 mld (safetensors: 11 168 796 672)",
+   "architektura": "gęsty dekoder (LlamaForCausalLM), 50 warstw; Mistral 7B v0.2 powiększony metodą depth up-scaling; ta sama baza co v3.1 (dotrenowanie wielojęzyczne 500 mld tokenów), SFT 26 mln próbek, RL (zmodyfikowany GRPO) w 14 środowiskach; rozumowanie regulowane reasoning_effort (none–max), wywołania narzędzi, tryb decyzji typowanych",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "tokenizer bazowy z Mistrala (linia Bielik v3), 32 128 tokenów; nie polski APT4",
+   "licencja": "Apache 2.0, użycie komercyjne dozwolone; pobranie z HF po akceptacji (gated: zgoda na kontakt)",
+   "dostepnosc": "Hugging Face (gated) + kwantyzacje GGUF, FP8, AWQ, NVFP4, MLX; Ollama SpeakLeash/bielik-11b-v3.2-instruct (od 17.12.2026); chat.bielik.ai; vLLM z parserami bielik-tools",
+   "wynik": "Open PL LLM Leaderboard 68,39 (v3.1: 64,02); Polish Medical Leaderboard 52,18%; IFEval 74,31%; Belebele (języki europejskie) 86,31%",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct",
+    "https://www.bielik.ai/en/blog/bielik-11b-v32-reliable-tool-use-adjustable-reasoning-and-a-built-in-decision-model",
+    "https://arxiv.org/abs/2612.10041",
+    "https://huggingface.co/blog/djstrong/bielik-11b-v32",
+    "https://ollama.com/SpeakLeash/bielik-11b-v3.2-instruct"
+   ]
+  },
+  {
+   "nazwa": "Bielik-11B-IPIS-Translator / Proofreader",
+   "wersja": "v1 (na bazie Bielik 11B v2.3)",
+   "tworca": "IPI PAN (Instytut Podstaw Informatyki PAN)",
+   "data": "2026-11-24",
+   "data_zrodlo": "HF createdAt 24.11.2026 (brak ogłoszenia, niepotwierdzona data publiczna)",
+   "parametry": "11,17 mld",
+   "architektura": "gęsty (Mistral, depth up-scaling); Bielik-11B-v2.3-Instruct dostrojony LoRA na zbiorze IPIS; specjalizacja: tłumaczenie PL-EN wrażliwe na płeć i korekta tekstu na język inkluzywny",
+   "kontekst": "niepotwierdzone (model bazowy v2.3: 32 768)",
+   "tokenizer": "z modelu bazowego (Mistral, 32 128)",
+   "licencja": "Apache 2.0, komercyjnie tak",
+   "dostepnosc": "Hugging Face",
+   "wynik": "niepotwierdzone (karta opisuje ewaluację, liczb nie odczytano)",
+   "zrodla": [
+    "https://huggingface.co/ipipan/Bielik-11B-IPIS-Translator",
+    "https://huggingface.co/ipipan/Bielik-11B-IPIS-Proofreader"
+   ]
+  },
+  {
+   "nazwa": "Bielik-One (4 modele decyzyjne)",
+   "wersja": "r1: 4B, 7B-v3.0, 11B-v3.0, 11B-v3.1",
+   "tworca": "SpeakLeash",
+   "data": "2026-11-12",
+   "data_zrodlo": "bielik.ai, wpis z 10.11.2026: rodzina Bielik-One wydana 12.11.2026; repozytoria HF utworzone 1–10.11.2026",
+   "parametry": "4,66 mld (4B-r1), 7,48 mld (7B-v3.0-r1), 11,17 mld (11B-v3.0-r1 i 11B-v3.1-r1)",
+   "architektura": "modele do decyzji typowanych (wybór, tak/nie, skala, etykiety z prawdopodobieństwami), nie do generowania tekstu; 4B-r1 na bazie Qwen3.5-4B, 7B na Bielik-Minitron-7B, 11B na Bielik 11B v3.0/v3.1; także jako adaptery do istniejącego wdrożenia",
+   "kontekst": "profil domyślny 32 768 (4B-r1: config 262 144)",
+   "tokenizer": "z modelu bazowego: Qwen3.5 (248 836 tokenów) dla 4B; Bielik v3 z tokenami decyzji (32 651) dla 7B/11B",
+   "licencja": "Apache 2.0, komercyjnie tak",
+   "dostepnosc": "Hugging Face (bez bramki), pakiet bielik-one (vLLM 0.32)",
+   "wynik": "niepotwierdzone (karta podaje kalibrację, bez wyniku z rankingu)",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-One-11B-v3.1-r1",
+    "https://huggingface.co/speakleash/Bielik-One-4B-r1",
+    "https://bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family"
+   ]
+  },
+  {
+   "nazwa": "Bielik-11B-Instruct",
+   "wersja": "v3.1",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH (Gaia AI Factory)",
+   "data": "2026-11-10",
+   "data_zrodlo": "bielik.ai, wpis 'Launching Bielik 11B v3.1…' z 10.11.2026; pierwsze dyskusje na HF 10.11.2026",
+   "parametry": "11,17 mld",
+   "architektura": "gęsty (Llama/Mistral 7B v0.2, depth up-scaling, 50 warstw); dotrenowanie na 500 mld tokenów, 56 języków (wcześniej 32); wywołania narzędzi, structured output, tryb rozumowania",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "bazowy z Mistrala, 32 128 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak; HF gated",
+   "dostepnosc": "Hugging Face + GGUF/FP8/AWQ/NVFP4/MLX + DFlash/DFlash2 (11.11.2026); Ollama SpeakLeash/bielik-11b-v3.1-instruct; chat.bielik.ai",
+   "wynik": "Open PL LLM Leaderboard 64,02 (wg porównania na bielik.ai); wobec v3.0: Belebele +8 pp, INCLUDE +5 pp, τ²-bench +16–45 pp",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-11B-v3.1-Instruct",
+    "https://bielik.ai/en/blog/launching-bielik-11b-v31-dflash-and-the-bielik-one-family"
+   ]
+  },
+  {
+   "nazwa": "Poziomka-Instruct (projekt społecznościowy)",
+   "wersja": "2026-10-20",
+   "tworca": "jeden autor (HF: cpral, GitHub: adamo1139); dalsze checkpointy Poziomka 5: RockTheBoat",
+   "data": "2026-10-20",
+   "data_zrodlo": "HF createdAt 20.10.2026; GGUF 1.11.2026",
+   "parametry": "4,12 mld łącznie, ok. 1,3 mld aktywnych (model bazowy opisany jako '4B A1.3B')",
+   "architektura": "MoE trenowany od zera (BailingMoeV2 / Ling-V2): 16 warstw, 128 ekspertów + 1 wspólny, 32 aktywne na token; ok. 90 mld tokenów, w tym 8 mld instrukcji; tylko polski, tylko szybka odpowiedź bez rozumowania",
+   "kontekst": "16 384 tokenów (większość pretreningu na 8 192)",
+   "tokenizer": "własny polski, 32 000 tokenów (APT4 wg karty Poziomki 5; dla tej wersji niepotwierdzone)",
+   "licencja": "OpenMDW-1.1 (otwarta, permisywna; użycie komercyjne niepotwierdzone w karcie)",
+   "dostepnosc": "Hugging Face + GGUF (llama.cpp od b12020, LM Studio); SGLang",
+   "wynik": "niepotwierdzone (karta ma tylko wykres porównawczy)",
+   "zrodla": [
+    "https://huggingface.co/cpral/Poziomka-Instruct-2026-10-20",
+    "https://huggingface.co/cpral/Poziomka-Instruct-2026-10-20-GGUF",
+    "https://huggingface.co/RockTheBoat/poziomka5-35200-midtrain2B-rope640k"
+   ]
+  },
+  {
+   "nazwa": "Llama-PLLuM-70B (instruct, chat)",
+   "wersja": "2512",
+   "tworca": "HIVE AI (konsorcjum, lider NASK-PIB) dla Ministerstwa Cyfryzacji",
+   "data": "2026-05-21",
+   "data_zrodlo": "ogłoszenie Ministerstwa Cyfryzacji i NASK 21.05.2026 (11 modeli); repozytoria HF utworzone 29.12.2025–2.02.2026 jako prywatne, karta: 'created in December 2025'",
+   "parametry": "70,55 mld",
+   "architektura": "gęsty; dotrenowanie Llama 3.1 70B na polskich i angielskich tekstach, instrukcje 'organiczne' (ok. 70 tys.), dopasowanie preferencji (ok. 60 tys. par), trening pod RAG",
+   "kontekst": "131 072 wg config.json (dziedziczone z Llamy 3.1; długość treningu niepotwierdzona)",
+   "tokenizer": "z Llamy 3.1 (128 259 tokenów)",
+   "licencja": "Llama 3.1 Community License: komercyjnie tak, z warunkami Mety",
+   "dostepnosc": "Hugging Face CYFRAGOVPL (bez bramki); kwantyzacje społeczności; Featherless",
+   "wynik": "karta nie podaje liczb (tylko opis: najlepsze wyniki w zadaniach administracji publicznej)",
+   "zrodla": [
+    "https://huggingface.co/CYFRAGOVPL/Llama-PLLuM-70B-chat-2512",
+    "https://samorzad.gov.pl/web/gov/wiecej-szybciej-po-polsku-rodzina-modeli-pllum-sie-powieksza",
+    "https://www.nask.pl/aktualnosci/rodzina-pllum-znowu-sie-powieksza-polskie-ai-coraz-silniejsze"
+   ]
+  },
+  {
+   "nazwa": "PLLuM-12B (base, instruct, chat)",
+   "wersja": "2512",
+   "tworca": "HIVE AI (NASK-PIB i partnerzy)",
+   "data": "2026-05-21",
+   "data_zrodlo": "ogłoszenie Ministerstwa Cyfryzacji i NASK 21.05.2026 (11 modeli); repozytoria HF utworzone 29.12.2025–2.02.2026 jako prywatne, karta: 'created in December 2025'",
+   "parametry": "12,2 mld",
+   "architektura": "gęsty; dotrenowany Mistral-Nemo-Base-2407",
+   "kontekst": "131 072 wg config.json (długość treningu niepotwierdzona)",
+   "tokenizer": "z Mistral Nemo (Tekken, 131 072 tokenów)",
+   "licencja": "Apache 2.0, komercyjnie tak",
+   "dostepnosc": "Hugging Face CYFRAGOVPL; GGUF społeczności (mradermacher i in.); Ollama tylko konta prywatne",
+   "wynik": "karta nie podaje liczb (tylko opis: najlepsze wyniki w zadaniach administracji publicznej)",
+   "zrodla": [
+    "https://huggingface.co/CYFRAGOVPL/PLLuM-12B-chat-2512",
+    "https://samorzad.gov.pl/web/gov/wiecej-szybciej-po-polsku-rodzina-modeli-pllum-sie-powieksza",
+    "https://www.nask.pl/aktualnosci/rodzina-pllum-znowu-sie-powieksza-polskie-ai-coraz-silniejsze"
+   ]
+  },
+  {
+   "nazwa": "Llama-PLLuM-8B (base, instruct, chat)",
+   "wersja": "2512",
+   "tworca": "HIVE AI (NASK-PIB i partnerzy)",
+   "data": "2026-05-21",
+   "data_zrodlo": "ogłoszenie Ministerstwa Cyfryzacji i NASK 21.05.2026 (11 modeli); repozytoria HF utworzone 29.12.2025–2.02.2026 jako prywatne, karta: 'created in December 2025'",
+   "parametry": "8 mld",
+   "architektura": "gęsty; dotrenowana Llama 3.1 8B",
+   "kontekst": "131 072 wg config.json (długość treningu niepotwierdzona)",
+   "tokenizer": "z Llamy 3.1 (128 259 tokenów)",
+   "licencja": "Llama 3.1 Community License: komercyjnie tak, z warunkami Mety",
+   "dostepnosc": "Hugging Face CYFRAGOVPL; GGUF społeczności",
+   "wynik": "karta nie podaje liczb (tylko opis: najlepsze wyniki w zadaniach administracji publicznej)",
+   "zrodla": [
+    "https://huggingface.co/CYFRAGOVPL/Llama-PLLuM-8B-chat-2512",
+    "https://samorzad.gov.pl/web/gov/wiecej-szybciej-po-polsku-rodzina-modeli-pllum-sie-powieksza",
+    "https://www.nask.pl/aktualnosci/rodzina-pllum-znowu-sie-powieksza-polskie-ai-coraz-silniejsze"
+   ]
+  },
+  {
+   "nazwa": "PLLuM-4B (base, instruct, chat)",
+   "wersja": "2512",
+   "tworca": "HIVE AI (NASK-PIB i partnerzy)",
+   "data": "2026-05-21",
+   "data_zrodlo": "ogłoszenie Ministerstwa Cyfryzacji i NASK 21.05.2026 (11 modeli); repozytoria HF utworzone 29.12.2025–2.02.2026 jako prywatne, karta: 'created in December 2025'",
+   "parametry": "4,30 mld",
+   "architektura": "gęsty; dotrenowana Gemma 3 4B (gemma-3-4b-pt), klasa Gemma3ForConditionalGeneration; nowy, najmniejszy rozmiar w rodzinie",
+   "kontekst": "131 072 wg config.json (okno przesuwne 1 024 w części warstw; długość treningu niepotwierdzona)",
+   "tokenizer": "z Gemmy 3 (262 147 tokenów)",
+   "licencja": "karta: Apache 2.0, komercyjnie tak (uwaga: model bazowy Gemma 3 ma własne warunki Google)",
+   "dostepnosc": "Hugging Face CYFRAGOVPL; GGUF społeczności",
+   "wynik": "karta nie podaje liczb (tylko opis: najlepsze wyniki w zadaniach administracji publicznej)",
+   "zrodla": [
+    "https://huggingface.co/CYFRAGOVPL/PLLuM-4B-chat-2512",
+    "https://samorzad.gov.pl/web/gov/wiecej-szybciej-po-polsku-rodzina-modeli-pllum-sie-powieksza",
+    "https://www.nask.pl/aktualnosci/rodzina-pllum-znowu-sie-powieksza-polskie-ai-coraz-silniejsze"
+   ]
+  },
+  {
+   "nazwa": "Bielik-PL-11B-v3.0-Instruct",
+   "wersja": "v3.0 PL (polski tokenizer)",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2026-04",
+   "data_zrodlo": "raport arXiv 2604.10799 z 12.04.2026; repo HF utworzone 13.02.2026, GGUF 20.11.2026; dzień publicznego udostępnienia niepotwierdzony API Hugging Face (sprawdzone 18.12.2026): repo założone 13.02.2026, ostatnia zmiana 14.04.2026, raport arXiv 2604.10799 z 12.04.2026; nieoficjalny GGUF: macszym/Bielik-PL-11B-v3.0-Instruct-GGUF (23.05.2026).",
+   "parametry": "11,17 mld",
+   "architektura": "gęsty, jak Bielik 11B v3.0 (Mistral 7B v0.2, depth up-scaling), z wymienionym tokenizerem (inicjalizacja embeddingów FOCUS), potem SFT, DPO-P, GRPO",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "własny polski APT4, 32 000 tokenów: 1,62 tokena na słowo wobec 3,22 w oryginalnym tokenizerze Bielika v3 (375 vs 747 tokenów na preambule Konstytucji)",
+   "licencja": "Apache 2.0, komercyjnie tak; HF gated",
+   "dostepnosc": "Hugging Face + GGUF (20.11.2026)",
+   "wynik": "Open PL LLM Leaderboard 64,11 (wersja z oryginalnym tokenizerem: 65,93); Belebele PL 81,22%",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-PL-11B-v3.0-Instruct",
+    "https://arxiv.org/abs/2604.10799",
+    "https://huggingface.co/speakleash/Bielik-PL-11B-v3.0-Instruct",
+    "https://arxiv.org/abs/2604.10799"
+   ]
+  },
+  {
+   "nazwa": "Bielik-PL-Minitron-7B-v3.0-Instruct",
+   "wersja": "v3.0 PL (polski tokenizer)",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2026-04",
+   "data_zrodlo": "raport arXiv 2604.10799 z 12.04.2026; repo HF 13.02.2026; dzień udostępnienia niepotwierdzony",
+   "parametry": "7,35 mld (raport) / 7,48 mld (safetensors)",
+   "architektura": "gęsty, przycięty (Minitron) Bielik 11B v3 z tokenizerem APT4",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "własny polski APT4, 32 000 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak; HF gated",
+   "dostepnosc": "Hugging Face + GGUF (20.11.2026)",
+   "wynik": "Open PL LLM Leaderboard 61,66 (wersja z oryginalnym tokenizerem: 62,46)",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct",
+    "https://arxiv.org/abs/2604.10799"
+   ]
+  },
+  {
+   "nazwa": "Bielik-Minitron-7B-v3.0-Instruct",
+   "wersja": "v3.0",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH (z narzędziami NVIDIA)",
+   "data": "2026-03-17",
+   "data_zrodlo": "premiera na NVIDIA GTC w San Jose (bielik.ai, wpis z 17.03.2026); pierwsze dyskusje HF 18.03.2026; repo HF 22.01.2026; raport arXiv 2603.11881 z 12.03.2026",
+   "parametry": "7,35 mld (raport; safetensors 7,48 mld)",
+   "architektura": "gęsty, 40 warstw; Bielik 11B v3 przycięty metodą NVIDIA Minitron (Model Optimizer) i destylowany (NeMo), potem SFT, DPO-P, GRPO; ok. 90% jakości 11B, do 50% szybsze wnioskowanie",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "bazowy z Mistrala, 32 128 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak; HF gated",
+   "dostepnosc": "Hugging Face + GGUF/FP8/AWQ/NVFP4/MLX + DFlash; Ollama SpeakLeash/bielik-minitron-7B-v3.0-instruct",
+   "wynik": "Open PL LLM Leaderboard 62,46",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-Minitron-7B-v3.0-Instruct",
+    "https://arxiv.org/abs/2603.11881",
+    "https://bielik.ai/en/blog/bielik-minitron-7b-premiere-at-nvidia-gtc-conference-in-san-jose"
+   ]
+  },
+  {
+   "nazwa": "LLaVA-PLLuM-12b-nc-instruct",
+   "wersja": "2026-01",
+   "tworca": "NASK-PIB",
+   "data": "2026-01-26",
+   "data_zrodlo": "HF createdAt 26.01.2026 (brak ogłoszenia, niepotwierdzona data publiczna)",
+   "parametry": "12,7 mld",
+   "architektura": "model wizyjno-językowy LLaVA: PLLuM-12B-nc-instruct + koder obrazu SigLIP2 so400m",
+   "kontekst": "niepotwierdzone",
+   "tokenizer": "z PLLuM-12B (Mistral Nemo)",
+   "licencja": "CC BY-NC 4.0, bez użycia komercyjnego",
+   "dostepnosc": "Hugging Face NASK-PIB",
+   "wynik": "niepotwierdzone",
+   "zrodla": [
+    "https://huggingface.co/NASK-PIB/LLaVA-PLLuM-12b-nc-instruct"
+   ]
+  },
+  {
+   "nazwa": "Bielik-11B-v3.0-Instruct",
+   "wersja": "v3.0",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2025-12-30",
+   "data_zrodlo": "raport arXiv 2601.11579 złożony 30.12.2025; repo GGUF: pierwszy commit 30.12.2025; polska Wikipedia podaje 1.01.2026; pierwsze dyskusje HF 3.01.2026",
+   "parametry": "11,17 mld",
+   "architektura": "gęsty (Llama/Mistral 7B v0.2, depth up-scaling, 50 warstw); baza Bielik-11B-v3-Base-20250730, 32 języki europejskie; SFT, DPO-P, GRPO",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "bazowy z Mistrala, 32 128 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak; HF gated",
+   "dostepnosc": "Hugging Face + GGUF/FP8/AWQ/MLX/NVFP4; Ollama SpeakLeash/bielik-11b-v3.0-instruct; katalog Azure AI Foundry, Friendli, Featherless",
+   "wynik": "Open PL LLM Leaderboard 65,93 (wg tabeli w arXiv 2604.10799)",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct",
+    "https://arxiv.org/abs/2601.11579"
+   ]
+  },
+  {
+   "nazwa": "PLLuM 2508 (Llama-PLLuM-70B base/instruct/chat, Llama-PLLuM-8B-base, PLLuM-12B-base)",
+   "wersja": "2508",
+   "tworca": "HIVE AI / konsorcjum PLLuM",
+   "data": "2025-08",
+   "data_zrodlo": "HF createdAt 1.08.2025; dnia ogłoszenia nie znaleziono",
+   "parametry": "70 mld, 8 mld, 12 mld",
+   "architektura": "gęste; Llama 3.1 (8B, 70B) i Mistral Nemo (12B); wersje instruct/chat dodatkowo trenowane pod RAG",
+   "kontekst": "niepotwierdzone (config jak modele bazowe)",
+   "tokenizer": "z modeli bazowych",
+   "licencja": "Llama 3.1 Community License (8B, 70B), Apache 2.0 (12B); komercyjnie tak",
+   "dostepnosc": "Hugging Face CYFRAGOVPL",
+   "wynik": "karta nie podaje liczb",
+   "zrodla": [
+    "https://huggingface.co/CYFRAGOVPL/Llama-PLLuM-70B-chat-2508"
+   ]
+  },
+  {
+   "nazwa": "PLLuM-12B-nc (base, instruct, chat)",
+   "wersja": "2507",
+   "tworca": "HIVE AI / konsorcjum PLLuM",
+   "data": "2025-07",
+   "data_zrodlo": "HF createdAt 23.07.2025; PARP 26.07.2025 o wersji PLLuM-12B-nc-250715 (wg wyniku wyszukiwania, strony nie odczytano)",
+   "parametry": "12,2 mld",
+   "architektura": "gęsty; Mistral Nemo 12B",
+   "kontekst": "niepotwierdzone",
+   "tokenizer": "z Mistral Nemo",
+   "licencja": "na HF 'other', dostęp po akceptacji; wcześniejsze -nc: CC BY-NC 4.0, bez użycia komercyjnego (dla 2507 niepotwierdzone)",
+   "dostepnosc": "Hugging Face CYFRAGOVPL (gated)",
+   "wynik": "niepotwierdzone",
+   "zrodla": [
+    "https://huggingface.co/CYFRAGOVPL/PLLuM-12b-nc-chat-2507"
+   ]
+  },
+  {
+   "nazwa": "Bielik-11B-v2.6-Instruct",
+   "wersja": "v2.6",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2025-06-06",
+   "data_zrodlo": "karta HF: 'weights will be made available on June 6th'; repo 2.06.2025",
+   "parametry": "11,17 mld",
+   "architektura": "gęsty (Mistral 7B v0.2, depth up-scaling); tylko polski; DPO-P, GRPO na 143 tys. zadań",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "bazowy z Mistrala, 32 128 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak; HF gated",
+   "dostepnosc": "Hugging Face + GGUF/FP8/AWQ/MLX; NVIDIA build.nvidia.com; Ollama konta społeczności",
+   "wynik": "niepotwierdzone (karta nie podaje średniej Open PL)",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-11B-v2.6-Instruct"
+   ]
+  },
+  {
+   "nazwa": "Bielik-4.5B-v3.0-Instruct",
+   "wersja": "v3.0",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2025-05-06",
+   "data_zrodlo": "pokaz na GOSIM AI Paris (xyz.pl, 6.05.2025); raport arXiv 2505.02550 z 5.05.2025; repo HF 18.04.2025",
+   "parametry": "4,76 mld (karta: 4,6 mld)",
+   "architektura": "gęsty; Qwen2.5-3B powiększony depth up-scaling, 60 warstw, wymieniony tokenizer, 292 mld tokenów treningu",
+   "kontekst": "32 768 tokenów (Ollama pokazuje 8K)",
+   "tokenizer": "własny polski APT4, 32 000 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak; HF gated",
+   "dostepnosc": "Hugging Face + GGUF/FP8/AWQ/MLX/NVFP4; Ollama SpeakLeash/bielik-4.5b-v3.0-instruct",
+   "wynik": "Open PL LLM Leaderboard 56,13",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-4.5B-v3.0-Instruct",
+    "https://arxiv.org/abs/2505.02550"
+   ]
+  },
+  {
+   "nazwa": "Bielik-1.5B-v3.0-Instruct",
+   "wersja": "v3.0",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2025-05-06",
+   "data_zrodlo": "jak Bielik 4.5B v3.0 (GOSIM Paris, arXiv 2505.02550)",
+   "parametry": "1,60 mld",
+   "architektura": "gęsty; Qwen2.5-1.5B, wymieniony tokenizer, 32 warstwy",
+   "kontekst": "8 192 tokenów",
+   "tokenizer": "własny polski APT4, 32 000 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak; HF gated",
+   "dostepnosc": "Hugging Face + GGUF/FP8/AWQ/MLX/NVFP4; LiteRT-LM na telefon (test, 6.12.2026); Ollama SpeakLeash/bielik-1.5b-v3.0-instruct",
+   "wynik": "Open PL LLM Leaderboard 41,36",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-1.5B-v3.0-Instruct",
+    "https://arxiv.org/abs/2505.02550"
+   ]
+  },
+  {
+   "nazwa": "Bielik-11B-v2.5-Instruct",
+   "wersja": "v2.5",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2025-05-06",
+   "data_zrodlo": "pokazany razem z v3 na GOSIM Paris (xyz.pl 6.05.2025, polska Wikipedia); repo HF 1.05.2025",
+   "parametry": "11,17 mld",
+   "architektura": "gęsty (Mistral 7B v0.2, depth up-scaling); eksperymentalne rozumowanie",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "bazowy z Mistrala, 32 128 tokenów",
+   "licencja": "Apache 2.0, komercyjnie tak",
+   "dostepnosc": "Hugging Face + GGUF/FP8/AWQ",
+   "wynik": "niepotwierdzone",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-11B-v2.5-Instruct"
+   ]
+  },
+  {
+   "nazwa": "PLLuM-8x7B (base, instruct, chat, wersje -nc)",
+   "wersja": "2412",
+   "tworca": "konsorcjum PLLuM (Politechnika Wrocławska, NASK, OPI, IPI PAN i in.) dla Ministerstwa Cyfryzacji",
+   "data": "2025-02-24",
+   "data_zrodlo": "premiera Ministerstwa Cyfryzacji 24.02.2025 (Polskie Radio, gov.pl); repo HF 6–7.02.2025",
+   "parametry": "46,7 mld łącznie (8 ekspertów po ok. 7 mld)",
+   "architektura": "MoE; dotrenowany Mixtral-8x7B-v0.1",
+   "kontekst": "niepotwierdzone",
+   "tokenizer": "z Mixtrala (32 000)",
+   "licencja": "Apache 2.0 (komercyjnie tak; trening na ok. 30 mld tokenów) albo CC BY-NC 4.0 dla -nc (bez komercji; ok. 150 mld tokenów)",
+   "dostepnosc": "Hugging Face CYFRAGOVPL",
+   "wynik": "karta nie podaje liczb",
+   "zrodla": [
+    "https://huggingface.co/CYFRAGOVPL/PLLuM-8x7B-chat-2412",
+    "https://arxiv.org/abs/2511.03823"
+   ]
+  },
+  {
+   "nazwa": "PLLuM 2412: Llama-PLLuM-8B, PLLuM-12B (+ -nc), Llama-PLLuM-70B",
+   "wersja": "2412",
+   "tworca": "konsorcjum PLLuM",
+   "data": "2025-02-24",
+   "data_zrodlo": "premiera Ministerstwa Cyfryzacji 24.02.2025; 18 modeli łącznie z 8x7B",
+   "parametry": "8 mld, 12 mld, 70 mld",
+   "architektura": "gęste; Llama 3.1 8B i 70B, Mistral-Nemo-Base-2407 (12B); warianty base, instruct, chat",
+   "kontekst": "niepotwierdzone (config jak modele bazowe)",
+   "tokenizer": "z modeli bazowych (Llama 3.1: ok. 128 tys.; Mistral Nemo: 131 072)",
+   "licencja": "Llama 3.1 (8B, 70B); Apache 2.0 (12B); CC BY-NC 4.0 (12B-nc)",
+   "dostepnosc": "Hugging Face CYFRAGOVPL",
+   "wynik": "karta nie podaje liczb",
+   "zrodla": [
+    "https://huggingface.co/CYFRAGOVPL/PLLuM-12B-chat-2412",
+    "https://arxiv.org/abs/2511.03823"
+   ]
+  },
+  {
+   "nazwa": "Bielik-11B-v2.x-Instruct",
+   "wersja": "v2.0–v2.3",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2024-08-30",
+   "data_zrodlo": "v2.3: HF createdAt 30.08.2024; v2.0–v2.2: 28.08.2024 (polska Wikipedia; repo 26.08.2024)",
+   "parametry": "11,17 mld",
+   "architektura": "gęsty; Mistral 7B v0.2 powiększony depth up-scaling do 50 warstw",
+   "kontekst": "32 768 tokenów",
+   "tokenizer": "bazowy z Mistrala, 32 128 tokenów",
+   "licencja": "Apache 2.0 (od v2.0), komercyjnie tak",
+   "dostepnosc": "Hugging Face + wiele kwantyzacji; Ollama SpeakLeash/bielik-11b-v2.3-instruct",
+   "wynik": "Open PL LLM Leaderboard 65,71 (v2.3)",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-11B-v2.3-Instruct",
+    "https://arxiv.org/abs/2505.02410"
+   ]
+  },
+  {
+   "nazwa": "Bielik-7B-Instruct",
+   "wersja": "v0.1",
+   "tworca": "SpeakLeash + ACK Cyfronet AGH",
+   "data": "2024-04",
+   "data_zrodlo": "repo HF 30.03.2024; polska Wikipedia: infobox 24.03.2024, tekst kwiecień 2024; dzień niepotwierdzony",
+   "parametry": "7,24 mld",
+   "architektura": "gęsty; dotrenowany Mistral 7B v0.1",
+   "kontekst": "4 096 tokenów (config)",
+   "tokenizer": "z Mistrala, 32 000 tokenów",
+   "licencja": "baza Apache 2.0; Instruct CC BY-NC 4.0 (bez komercji)",
+   "dostepnosc": "Hugging Face; Ollama SpeakLeash/bielik-7b-instruct-v0.1-gguf",
+   "wynik": "niepotwierdzone",
+   "zrodla": [
+    "https://huggingface.co/speakleash/Bielik-7B-Instruct-v0.1"
+   ]
+  },
+  {
+   "nazwa": "Qra (1B, 7B, 13B)",
+   "wersja": "v1",
+   "tworca": "OPI PIB + Politechnika Gdańska",
+   "data": "2024-03",
+   "data_zrodlo": "repo HF 26–27.02.2024, ostatnia zmiana 16.03.2024; dzień ogłoszenia niepotwierdzony",
+   "parametry": "1,1 mld, 6,7 mld, 13 mld",
+   "architektura": "gęste; dotrenowane TinyLlama (1B) i Llama 2 (7B, 13B); tylko modele bazowe, bez czatu",
+   "kontekst": "2 048 (1B), 4 096 (7B, 13B)",
+   "tokenizer": "z Llamy (32 000)",
+   "licencja": "Apache 2.0 (1B), Llama 2 Community License (7B, 13B)",
+   "dostepnosc": "Hugging Face OPI-PG",
+   "wynik": "karta podaje perplexity na polskich tekstach, bez Open PL",
+   "zrodla": [
+    "https://huggingface.co/OPI-PG/Qra-13b"
+   ]
+  },
+  {
+   "nazwa": "Polka-1.1B (base, chat)",
+   "wersja": "v1",
+   "tworca": "Eryk Mazus (projekt prywatny)",
+   "data": "2024-02-07",
+   "data_zrodlo": "HF createdAt: baza 6.01.2024, chat 7.02.2024",
+   "parametry": "1,15 mld",
+   "architektura": "gęsty; TinyLlama-1.1B dotrenowana na 5,7 mld tokenów",
+   "kontekst": "4 096 tokenów",
+   "tokenizer": "rozszerzony tokenizer TinyLlamy o polskie tokeny, 43 904",
+   "licencja": "MIT, komercyjnie tak",
+   "dostepnosc": "Hugging Face + GGUF",
+   "wynik": "niepotwierdzone",
+   "zrodla": [
+    "https://huggingface.co/eryk-mazus/polka-1.1b-chat"
+   ]
+  },
+  {
+   "nazwa": "APT3-1B (Base, Instruct-v1)",
+   "wersja": "v1",
+   "tworca": "Azurro (we współpracy ze SpeakLeash)",
+   "data": "2024-01",
+   "data_zrodlo": "HF createdAt: Base 4.01.2024, Instruct 25.01.2024",
+   "parametry": "1,04 mld",
+   "architektura": "gęsty, trenowany od zera (architektura Llama, framework ALLaMo)",
+   "kontekst": "2 048 tokenów",
+   "tokenizer": "własny polski (APT3), 31 980 tokenów",
+   "licencja": "CC BY-NC 4.0, bez użycia komercyjnego",
+   "dostepnosc": "Hugging Face",
+   "wynik": "niepotwierdzone",
+   "zrodla": [
+    "https://huggingface.co/Azurro/APT3-1B-Instruct-v1"
+   ]
+  },
+  {
+   "nazwa": "Trurl 2 (7B, 13B, 13B-academic)",
+   "wersja": "2",
+   "tworca": "Voicelab",
+   "data": "2023-08-16",
+   "data_zrodlo": "HF createdAt 16.08.2023",
+   "parametry": "7 mld, 13 mld",
+   "architektura": "gęste; dostrojona Llama 2 (1,7 mld tokenów, 970 tys. rozmów PL/EN)",
+   "kontekst": "4 096 tokenów",
+   "tokenizer": "z Llamy 2 (32 000)",
+   "licencja": "Llama 2 Community License; karta: do użytku komercyjnego i badawczego",
+   "dostepnosc": "Hugging Face; brak aktualizacji od 2023",
+   "wynik": "niepotwierdzone",
+   "zrodla": [
+    "https://huggingface.co/Voicelab/trurl-2-13b"
+   ]
+  }
+ ],
+ "uwagi": "1) Tokenizer: Bielik 11B v3.0–v3.2 i Minitron 7B używają tokenizera z Mistrala (32 128) i na polskim tekście dają 3,22 tokena na słowo; polski APT4 (32 000) daje 1,62 (375 vs 747 tokenów na preambule Konstytucji, arXiv 2604.10799). APT4 mają tylko Bielik 1.5B/4.5B v3 i Bielik-PL. Artykuł xyz.pl o v3.1 przytacza opinię o 'polskim tokenizerze o 40% oszczędniejszym od Llamy', co do v3.1 nie pasuje. 2) Bielik-PL z polskim tokenizerem wypada nieco gorzej w Open PL (64,11 vs 65,93; 61,66 vs 62,46) i na Belebele europejskim; zysk to krótsze sekwencje, nie jakość. 3) Data v3.2 różni się w źródłach: 24.11.2026 (bielik.ai, Wikipedia), 26.11 (Bielik Summit, źródła wtórne), 6.12 (data raportu arXiv, PulseAugur). 4) Open PL LLM: v3.1 = 64,02 (bielik.ai) jest niżej niż v3.0 = 65,93 (arXiv 2604.10799); prawdopodobnie inne wersje rankingu, nie porównywać wprost. 5) v3.2 domyślnie odpowiada w języku pytania (wg PulseAugur, źródło wtórne), a szablon dokleja ok. 1 000 tokenów promptu systemowego; ma to znaczenie przy liczeniu tokenów. 6) Karta DFlash2 podaje 57 języków, karta v3.2 56. 7) PLLuM 2512: karta mówi 'created in December 2025', a publiczne wydanie to 21.05.2026; PLLuM-4B ma w karcie Apache 2.0 mimo bazy Gemma 3 (warunki Google), do sprawdzenia przed użyciem komercyjnym. Karta podaje dane pretreningu jako '~6.7B whitespace' (urwane zdanie), gov.pl mówi o ok. 7 mln tekstów. 8) Ollama pokazuje dla Bielika 4.5B kontekst 8K, config i raport podają 32 768. 9) Brak Bielika v4 i brak MoE od SpeakLeash. Polska Wikipedia wspomina zapowiedź multimodalnego modelu >100 mld parametrów trenowanego od zera (bez daty, niepotwierdzone w źródle pierwotnym). PLLuM: projekt HIVE 2 (I–XII 2026, 6 mln zł) ma w planie trening bazowy i modele multimodalne, bez dat. Jedyny polski MoE z 2026 to społecznościowa Poziomka. 10) Pominięte jako nie-LLM albo pochodne: Bielik-Guard 0.1B/0.5B (klasyfikatory, v1.1 2.02.2026), Bielik-SPLADE 50M/82M (wyszukiwanie, 24.11.2026), Bielik-1.5B LiteRT-LM (format na telefon, 6.12.2026), LLaVA-Bielik-11b-v2.6 (NASK, 5.12.2025), Polish ModernBERT (OPI, enkoder), liczne fine-tuny społeczności (np. Qwen4-35B-A3B-Polish, 13–15.12.2026). 11) Daty z HF createdAt to utworzenie repozytorium, które bywa prywatne tygodniami (PLLuM 2512, Bielik-PL); tam, gdzie było ogłoszenie, data pochodzi z ogłoszenia."
+}

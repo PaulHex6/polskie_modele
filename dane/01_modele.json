@@ -1,0 +1,40 @@
+{
+ "opis": "Etap 1: lista modeli. Jeden wpis na checkpoint, którego się używa (instruct albo chat; base tylko gdy innego nie ma). id = repo na Hugging Face. 'porownanie': false = poza tabelą porównania, z powodem.",
+ "data": "2026-12-18",
+ "modele": [
+  {"id": "speakleash/Bielik-11B-v3.2-Instruct", "nazwa": "Bielik 11B v3.2", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-11B-v3.1-Instruct", "nazwa": "Bielik 11B v3.1", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-11B-v3.0-Instruct", "nazwa": "Bielik 11B v3.0", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-PL-11B-v3.0-Instruct", "nazwa": "Bielik-PL 11B v3.0 (APT4)", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true, "uwaga": "Bielik 11B v3 z polskim tokenizerem APT4 (arXiv 2604.10799)"},
+  {"id": "speakleash/Bielik-Minitron-7B-v3.0-Instruct", "nazwa": "Bielik Minitron 7B v3.0", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct", "nazwa": "Bielik-PL Minitron 7B v3.0 (APT4)", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-4.5B-v3.0-Instruct", "nazwa": "Bielik 4.5B v3.0", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-1.5B-v3.0-Instruct", "nazwa": "Bielik 1.5B v3.0", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-11B-v2.6-Instruct", "nazwa": "Bielik 11B v2.6", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-11B-v2.5-Instruct", "nazwa": "Bielik 11B v2.5", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-11B-v2.3-Instruct", "nazwa": "Bielik 11B v2.3", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "speakleash/Bielik-7B-Instruct-v0.1", "nazwa": "Bielik 7B v0.1", "rodzina": "Bielik", "tworca": "SpeakLeash + ACK Cyfronet AGH", "wariant": "instruct", "porownanie": true},
+  {"id": "ipipan/Bielik-11B-IPIS-Translator", "nazwa": "Bielik 11B IPIS Translator", "rodzina": "Bielik", "tworca": "IPI PAN", "wariant": "instruct", "porownanie": true, "uwaga": "specjalistyczny: tłumaczenie PL-EN"},
+  {"id": "ipipan/Bielik-11B-IPIS-Proofreader", "nazwa": "Bielik 11B IPIS Proofreader", "rodzina": "Bielik", "tworca": "IPI PAN", "wariant": "instruct", "porownanie": true, "uwaga": "specjalistyczny: korekta tekstu"},
+  {"id": "CYFRAGOVPL/Llama-PLLuM-70B-instruct-2512", "nazwa": "Llama-PLLuM 70B (2512)", "rodzina": "PLLuM", "tworca": "HIVE AI (konsorcjum, lider NASK-PIB)", "wariant": "instruct", "porownanie": true, "uwaga": "jest też wersja chat"},
+  {"id": "CYFRAGOVPL/PLLuM-12B-instruct-2512", "nazwa": "PLLuM 12B (2512)", "rodzina": "PLLuM", "tworca": "HIVE AI (konsorcjum, lider NASK-PIB)", "wariant": "instruct", "porownanie": true, "uwaga": "jest też wersja chat"},
+  {"id": "CYFRAGOVPL/Llama-PLLuM-8B-instruct-2512", "nazwa": "Llama-PLLuM 8B (2512)", "rodzina": "PLLuM", "tworca": "HIVE AI (konsorcjum, lider NASK-PIB)", "wariant": "instruct", "porownanie": true, "uwaga": "jest też wersja chat"},
+  {"id": "CYFRAGOVPL/PLLuM-4B-instruct-2512", "nazwa": "PLLuM 4B (2512)", "rodzina": "PLLuM", "tworca": "HIVE AI (konsorcjum, lider NASK-PIB)", "wariant": "instruct", "porownanie": true, "uwaga": "jest też wersja chat"},
+  {"id": "CYFRAGOVPL/PLLuM-8x7B-instruct-2412", "nazwa": "PLLuM 8x7B (2412)", "rodzina": "PLLuM", "tworca": "HIVE AI (konsorcjum, lider NASK-PIB)", "wariant": "instruct", "porownanie": true, "uwaga": "mieszanka ekspertów (MoE); jest też wersja chat"},
+  {"id": "CYFRAGOVPL/PLLuM-12b-nc-instruct-2507", "nazwa": "PLLuM 12B nc (2507)", "rodzina": "PLLuM", "tworca": "HIVE AI (konsorcjum, lider NASK-PIB)", "wariant": "instruct", "porownanie": true, "uwaga": "nc = tylko niekomercyjnie"},
+  {"id": "Voicelab/trurl-2-13b", "nazwa": "Trurl 2 13B", "rodzina": "Trurl", "tworca": "Voicelab", "wariant": "chat", "porownanie": true},
+  {"id": "Voicelab/trurl-2-7b", "nazwa": "Trurl 2 7B", "rodzina": "Trurl", "tworca": "Voicelab", "wariant": "chat", "porownanie": true},
+  {"id": "OPI-PG/Qra-13b", "nazwa": "Qra 13B", "rodzina": "Qra", "tworca": "OPI PIB i Politechnika Gdańska", "wariant": "base", "porownanie": true, "uwaga": "tylko model bazowy, bez wersji instruct"},
+  {"id": "OPI-PG/Qra-7b", "nazwa": "Qra 7B", "rodzina": "Qra", "tworca": "OPI PIB i Politechnika Gdańska", "wariant": "base", "porownanie": true, "uwaga": "tylko model bazowy"},
+  {"id": "eryk-mazus/polka-1.1b-chat", "nazwa": "Polka 1.1B", "rodzina": "Polka", "tworca": "Eryk Mazuś", "wariant": "chat", "porownanie": true},
+  {"id": "Azurro/APT3-1B-Instruct-v1", "nazwa": "APT3 1B", "rodzina": "APT", "tworca": "Azurro", "wariant": "instruct", "porownanie": true},
+  {"id": "adamo1139/poziomka-sft-full-2025-10-20-4", "nazwa": "Poziomka Instruct", "rodzina": "Poziomka", "tworca": "adamo1139 (projekt społecznościowy)", "wariant": "instruct", "porownanie": true, "niepotwierdzone": true, "uwaga": "który checkpoint jest wydaniem instruct, do sprawdzenia w etapie 2 (repo ma wiele checkpointów)"}
+ ],
+ "wylaczone": [
+  {"id": "speakleash/Bielik-11B-v3.2-DFlash", "powod": "model pomocniczy do dekodowania spekulatywnego, nie działa samodzielnie"},
+  {"id": "speakleash/Bielik-One-11B-v3.1-r1", "powod": "rodzina Bielik-One: modele decyzyjne (wybór, tak/nie, etykiety), nie do generowania tekstu"},
+  {"id": "speakleash/Bielik-Guard-0.5B-v1.1", "powod": "klasyfikator bezpieczeństwa treści"},
+  {"id": "speakleash/Bielik-SPLADE-82M-v1.0", "powod": "model do wyszukiwania (wektory rzadkie)"},
+  {"id": "LLaVA-PLLuM-12b-nc-instruct", "powod": "model obrazowo-tekstowy, tylko niekomercyjnie; inny rodzaj testów"}
+ ]
+}
