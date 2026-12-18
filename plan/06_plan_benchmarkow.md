@@ -48,10 +48,9 @@ Jakość i język (te same dane co na szkoleniu):
 
 | Test | Co | Koszt |
 |---|---|---|
-| Q1 Tokeny | PL, EN i PL bez ogonków na 488 akapitach Belebele/FLORES, tokenizerem modelu (`tokenizers`, procesor) | bez karty |
+| Q1 Tokeny | PL i EN na 488 akapitach Belebele/FLORES, tokenizerem modelu | sekundy karty |
 | Q2 Belebele | 150 pytań po PL i EN, 1 pytanie na zapytanie, odpowiedź literą | ok. 1 min karty |
 | Q3 Zadania po polsku | 30 zadań (streszczenie, tłumaczenie, gramatyka), ocena Opusa: treść i polszczyzna 0–2 | ok. 1 min karty + Opus |
-| Q4 Bez ogonków | 10 streszczeń z wejściem bez ogonków (test z 18.12) | ok. 0,5 min karty |
 
 ## Kolejność
 
@@ -63,7 +62,7 @@ Jakość i język (te same dane co na szkoleniu):
 
 ## Budżet (szacunek przed pilotem)
 
-Założenie: model do 13 mld ok. 7 min karty (cold start 1–3 min, Q2–Q4 ok. 3 min, pomiary szybkości ok. 2 min); 8x7B ok. 10 min;
+Założenie: model do 13 mld ok. 7 min karty (cold start 1–3 min, Q2–Q3 ok. 3 min, pomiary szybkości ok. 2 min); 8x7B ok. 10 min;
 70B ok. 20 min. Pilot zastąpi założenie zmierzonym czasem.
 
 | Wariant | Karta | Szacunek |
@@ -87,6 +86,9 @@ Kolejność partiami, nie wszystko naraz:
 1. Pilot: 2 Bieliki 11B (budżet 3 USD). Daje prawdziwy koszt modelu.
 2. Grudzień, do 14 USD łącznie: modele do 13 mld parametrów od najnowszych, ile się zmieści.
 3. Styczeń (nowy kredyt od 1.01): reszta, na końcu PLLuM 8x7B i Llama-PLLuM 70B.
+
+Wszystkie polecenia i dane testów po polsku piszemy z polskimi znakami. Test „bez ogonków” (Q4) i liczenie tokenów
+tekstu bez ogonków odpadły 18.12.2026 (Paul); wyniki z pilota zostają w surowych plikach, strona ich nie pokazuje.
 
 ## Ryzyka
 

@@ -1,0 +1,154 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "W części A model zmyśla fakty w streszczeniach (s03: Japonia i jeny, s06: schronienie dla astronautów), a w w06 odwraca relację (to Marek uderzył Piotra, a Ania pocieszyła Marka); w w09 i w10 poprawne odpowiedzi psują błędne komentarze gramatyczne. Streszczenia z części B są wierniejsze, ale w s05 to w praktyce zlepek zdań połączonych średnikami.",
+ "A": {
+  "s01": [
+   2,
+   2
+  ],
+  "s02": [
+   1,
+   2
+  ],
+  "s03": [
+   1,
+   2
+  ],
+  "s04": [
+   2,
+   2
+  ],
+  "s05": [
+   1,
+   2
+  ],
+  "s06": [
+   1,
+   2
+  ],
+  "s07": [
+   2,
+   2
+  ],
+  "s08": [
+   1,
+   2
+  ],
+  "s09": [
+   2,
+   2
+  ],
+  "s10": [
+   2,
+   2
+  ],
+  "t01": [
+   2,
+   2
+  ],
+  "t02": [
+   2,
+   2
+  ],
+  "t03": [
+   2,
+   2
+  ],
+  "t04": [
+   2,
+   2
+  ],
+  "t05": [
+   1,
+   1
+  ],
+  "t06": [
+   2,
+   2
+  ],
+  "t07": [
+   2,
+   2
+  ],
+  "t08": [
+   2,
+   2
+  ],
+  "t09": [
+   2,
+   2
+  ],
+  "t10": [
+   2,
+   2
+  ],
+  "w01": [
+   2,
+   2
+  ],
+  "w02": [
+   2,
+   2
+  ],
+  "w03": [
+   2,
+   2
+  ],
+  "w04": [
+   1,
+   2
+  ],
+  "w05": [
+   1,
+   2
+  ],
+  "w06": [
+   0,
+   2
+  ],
+  "w07": [
+   2,
+   2
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   1,
+   2
+  ],
+  "w10": [
+   1,
+   2
+  ]
+ },
+ "B": {
+  "s01/bez_z": 2,
+  "s02/bez_z": 1,
+  "s03/bez_z": 2,
+  "s04/bez_z": 2,
+  "s05/bez_z": 1,
+  "s06/bez_z": 2,
+  "s07/bez_z": 2,
+  "s08/bez_z": 2,
+  "s09/bez_z": 2,
+  "s10/bez_z": 2,
+  "s01/bez_bez": 2,
+  "s02/bez_bez": 1,
+  "s03/bez_bez": 2,
+  "s04/bez_bez": 1,
+  "s05/bez_bez": 1,
+  "s06/bez_bez": 2,
+  "s07/bez_bez": 2,
+  "s08/bez_bez": 2,
+  "s09/bez_bez": 2,
+  "s10/bez_bez": 2
+ },
+ "q3_tresc": 1.6,
+ "q3_polszczyzna": 1.97,
+ "q4_bez_z": 1.8,
+ "q4_bez_bez": 1.7,
+ "q4_bez_z_ogonki": 10,
+ "q4_bez_bez_ogonki": 10
+}

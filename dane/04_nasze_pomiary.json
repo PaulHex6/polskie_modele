@@ -90,13 +90,60 @@
     "usd_1000_stron": 0.23,
     "usd_test": 0.23,
     "pl_do_en": 1.57,
-    "bez_do_pl": 1.03,
     "tokeny_pl_100_slow": 200,
     "tokeny_en_100_slow": 127,
     "belebele_en": 90.0,
     "belebele_pl": 84.0,
     "vllm": "0.35.0",
     "max_len": 8192,
+    "czat": true,
+    "q3_tresc": 1.1,
+    "q3_polszczyzna": 1.8
+   },
+   "OPI-PG/Qra-13b": {
+    "cold_start": 92.6,
+    "ladowanie": 89.6,
+    "ttft": 44,
+    "ttft_krotki": 9,
+    "prefill_tok_s": 45352,
+    "tok_s": 176.3,
+    "tpot_ms": 5.67,
+    "odp_300_s": 1.71,
+    "tok_s_32": 4962.2,
+    "usd_1m": 0.47,
+    "usd_1000_stron": 0.32,
+    "usd_test": 0.25,
+    "pl_do_en": 1.7,
+    "tokeny_pl_100_slow": 241,
+    "tokeny_en_100_slow": 142,
+    "belebele_en": 23.3,
+    "belebele_pl": 23.3,
+    "vllm": "0.35.0",
+    "max_len": 4096,
+    "czat": false,
+    "q3_tresc": 0.17,
+    "q3_polszczyzna": 0.97
+   },
+   "Voicelab/trurl-2-13b": {
+    "cold_start": 123.2,
+    "ladowanie": 119.7,
+    "ttft": 47,
+    "ttft_krotki": 10,
+    "prefill_tok_s": 42597,
+    "tok_s": 174.5,
+    "tpot_ms": 5.73,
+    "odp_300_s": 1.73,
+    "tok_s_32": 4872.4,
+    "usd_1m": 0.48,
+    "usd_1000_stron": 0.32,
+    "usd_test": 0.321,
+    "pl_do_en": 1.7,
+    "tokeny_pl_100_slow": 241,
+    "tokeny_en_100_slow": 142,
+    "belebele_en": 74.0,
+    "belebele_pl": 41.3,
+    "vllm": "0.35.0",
+    "max_len": 4096,
     "czat": true
    },
    "ipipan/Bielik-11B-IPIS-Proofreader": {
@@ -113,14 +160,15 @@
     "usd_1000_stron": 0.3,
     "usd_test": 0.282,
     "pl_do_en": 1.9,
-    "bez_do_pl": 0.96,
     "tokeny_pl_100_slow": 260,
     "tokeny_en_100_slow": 137,
     "belebele_en": 89.3,
     "belebele_pl": 80.0,
     "vllm": "0.35.0",
     "max_len": 8192,
-    "czat": true
+    "czat": true,
+    "q3_tresc": 0.83,
+    "q3_polszczyzna": 1.5
    },
    "ipipan/Bielik-11B-IPIS-Translator": {
     "cold_start": 86.7,
@@ -136,14 +184,15 @@
     "usd_1000_stron": 0.29,
     "usd_test": 0.235,
     "pl_do_en": 1.9,
-    "bez_do_pl": 0.96,
     "tokeny_pl_100_slow": 260,
     "tokeny_en_100_slow": 137,
     "belebele_en": 93.3,
     "belebele_pl": 84.0,
     "vllm": "0.35.0",
     "max_len": 8192,
-    "czat": true
+    "czat": true,
+    "q3_tresc": 1.07,
+    "q3_polszczyzna": 1.77
    },
    "speakleash/Bielik-1.5B-v3.0-Instruct": {
     "cold_start": 80.9,
@@ -159,14 +208,15 @@
     "usd_1000_stron": 0.06,
     "usd_test": 0.204,
     "pl_do_en": 0.69,
-    "bez_do_pl": 1.23,
     "tokeny_pl_100_slow": 142,
     "tokeny_en_100_slow": 205,
     "belebele_en": 76.0,
     "belebele_pl": 68.7,
     "vllm": "0.35.0",
     "max_len": 8192,
-    "czat": true
+    "czat": true,
+    "q3_tresc": 1.17,
+    "q3_polszczyzna": 1.67
    },
    "speakleash/Bielik-11B-v2.3-Instruct": {
     "cold_start": 73.7,
@@ -182,14 +232,15 @@
     "usd_1000_stron": 0.29,
     "usd_test": 0.202,
     "pl_do_en": 1.9,
-    "bez_do_pl": 0.96,
     "tokeny_pl_100_slow": 260,
     "tokeny_en_100_slow": 137,
     "belebele_en": 91.3,
     "belebele_pl": 87.3,
     "vllm": "0.35.0",
     "max_len": 8192,
-    "czat": true
+    "czat": true,
+    "q3_tresc": 1.6,
+    "q3_polszczyzna": 1.97
    },
    "speakleash/Bielik-11B-v2.5-Instruct": {
     "cold_start": 86.1,
@@ -205,14 +256,15 @@
     "usd_1000_stron": 0.3,
     "usd_test": 0.229,
     "pl_do_en": 1.9,
-    "bez_do_pl": 0.96,
     "tokeny_pl_100_slow": 260,
     "tokeny_en_100_slow": 137,
     "belebele_en": 92.0,
     "belebele_pl": 86.7,
     "vllm": "0.35.0",
     "max_len": 8192,
-    "czat": true
+    "czat": true,
+    "q3_tresc": 1.5,
+    "q3_polszczyzna": 1.87
    },
    "speakleash/Bielik-11B-v2.6-Instruct": {
     "cold_start": 99.0,
@@ -228,14 +280,15 @@
     "usd_1000_stron": 0.3,
     "usd_test": 0.26,
     "pl_do_en": 1.9,
-    "bez_do_pl": 0.96,
     "tokeny_pl_100_slow": 260,
     "tokeny_en_100_slow": 137,
     "belebele_en": 92.0,
     "belebele_pl": 87.3,
     "vllm": "0.35.0",
     "max_len": 8192,
-    "czat": true
+    "czat": true,
+    "q3_tresc": 1.33,
+    "q3_polszczyzna": 1.87
    },
    "speakleash/Bielik-11B-v3.0-Instruct": {
     "cold_start": 80.8,
@@ -251,14 +304,15 @@
     "usd_1000_stron": 0.29,
     "usd_test": 0.219,
     "pl_do_en": 1.9,
-    "bez_do_pl": 0.96,
     "tokeny_pl_100_slow": 260,
     "tokeny_en_100_slow": 137,
     "belebele_en": 93.3,
     "belebele_pl": 88.7,
     "vllm": "0.35.0",
     "max_len": 8192,
-    "czat": true
+    "czat": true,
+    "q3_tresc": 1.67,
+    "q3_polszczyzna": 1.97
    },
    "speakleash/Bielik-11B-v3.1-Instruct": {
     "cold_start": 97.7,
@@ -274,14 +328,15 @@
     "usd_1000_stron": 0.3,
     "usd_test": 0.259,
     "pl_do_en": 1.9,
-    "bez_do_pl": 0.96,
     "tokeny_pl_100_slow": 260,
     "tokeny_en_100_slow": 137,
     "belebele_en": 92.0,
     "belebele_pl": 87.3,
     "vllm": "0.35.0",
     "max_len": 8192,
-    "czat": true
+    "czat": true,
+    "q3_tresc": 1.77,
+    "q3_polszczyzna": 1.9
    },
    "speakleash/Bielik-11B-v3.2-Instruct": {
     "cold_start": 210.4,
@@ -297,7 +352,6 @@
     "usd_1000_stron": 0.3,
     "usd_test": 0.521,
     "pl_do_en": 1.9,
-    "bez_do_pl": 0.96,
     "tokeny_pl_100_slow": 260,
     "tokeny_en_100_slow": 137,
     "belebele_en": 94.7,
@@ -306,11 +360,7 @@
     "max_len": 8192,
     "czat": true,
     "q3_tresc": 1.7,
-    "q3_polszczyzna": 1.77,
-    "q4_bez_z": 1.8,
-    "q4_bez_bez": 1.9,
-    "q4_bez_z_ogonki": 10,
-    "q4_bez_bez_ogonki": 8
+    "q3_polszczyzna": 1.77
    },
    "speakleash/Bielik-PL-11B-v3.0-Instruct": {
     "cold_start": 69.0,
@@ -326,7 +376,6 @@
     "usd_1000_stron": 0.16,
     "usd_test": 0.186,
     "pl_do_en": 0.69,
-    "bez_do_pl": 1.23,
     "tokeny_pl_100_slow": 142,
     "tokeny_en_100_slow": 205,
     "belebele_en": 92.7,
@@ -335,11 +384,7 @@
     "max_len": 8192,
     "czat": true,
     "q3_tresc": 1.63,
-    "q3_polszczyzna": 1.97,
-    "q4_bez_z": 1.9,
-    "q4_bez_bez": 1.8,
-    "q4_bez_z_ogonki": 10,
-    "q4_bez_bez_ogonki": 10
+    "q3_polszczyzna": 1.97
    }
   }
  }

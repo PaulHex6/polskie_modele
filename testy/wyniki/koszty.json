@@ -97,6 +97,13 @@
    "gpu_s": 107.6,
    "usd": 0.25,
    "blad": null
+  },
+  {
+   "repo": "Voicelab/trurl-2-13b",
+   "data": "2026-12-18 14:27",
+   "gpu_s": 138.0,
+   "usd": 0.321,
+   "blad": null
   }
  ]
 }

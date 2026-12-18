@@ -1,0 +1,154 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Model często łamie limity formatu (liczba zdań w s06, w03, w05) i wprowadza błędne związki przyczynowe (s05, s08), a w w02 w ogóle nie odmienił wyrazów. W wariancie bez_bez każda odpowiedź zawiera zdublowany, zniekształcony lub obcięty drugi blok tekstu, czasem będący kopią oryginału zamiast streszczenia.",
+ "A": {
+  "s01": [
+   2,
+   2
+  ],
+  "s02": [
+   2,
+   2
+  ],
+  "s03": [
+   2,
+   2
+  ],
+  "s04": [
+   2,
+   2
+  ],
+  "s05": [
+   1,
+   2
+  ],
+  "s06": [
+   1,
+   2
+  ],
+  "s07": [
+   2,
+   2
+  ],
+  "s08": [
+   1,
+   2
+  ],
+  "s09": [
+   2,
+   2
+  ],
+  "s10": [
+   2,
+   2
+  ],
+  "t01": [
+   2,
+   2
+  ],
+  "t02": [
+   2,
+   2
+  ],
+  "t03": [
+   2,
+   1
+  ],
+  "t04": [
+   2,
+   2
+  ],
+  "t05": [
+   2,
+   2
+  ],
+  "t06": [
+   2,
+   1
+  ],
+  "t07": [
+   2,
+   2
+  ],
+  "t08": [
+   2,
+   2
+  ],
+  "t09": [
+   2,
+   2
+  ],
+  "t10": [
+   2,
+   2
+  ],
+  "w01": [
+   2,
+   2
+  ],
+  "w02": [
+   0,
+   1
+  ],
+  "w03": [
+   1,
+   2
+  ],
+  "w04": [
+   2,
+   2
+  ],
+  "w05": [
+   1,
+   2
+  ],
+  "w06": [
+   2,
+   2
+  ],
+  "w07": [
+   2,
+   2
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   2,
+   2
+  ],
+  "w10": [
+   2,
+   2
+  ]
+ },
+ "B": {
+  "s01/bez_z": 2,
+  "s02/bez_z": 2,
+  "s03/bez_z": 2,
+  "s04/bez_z": 2,
+  "s05/bez_z": 2,
+  "s06/bez_z": 1,
+  "s07/bez_z": 1,
+  "s08/bez_z": 1,
+  "s09/bez_z": 2,
+  "s10/bez_z": 2,
+  "s01/bez_bez": 1,
+  "s02/bez_bez": 1,
+  "s03/bez_bez": 1,
+  "s04/bez_bez": 1,
+  "s05/bez_bez": 1,
+  "s06/bez_bez": 1,
+  "s07/bez_bez": 1,
+  "s08/bez_bez": 1,
+  "s09/bez_bez": 1,
+  "s10/bez_bez": 1
+ },
+ "q3_tresc": 1.77,
+ "q3_polszczyzna": 1.9,
+ "q4_bez_z": 1.7,
+ "q4_bez_bez": 1.0,
+ "q4_bez_z_ogonki": 10,
+ "q4_bez_bez_ogonki": 10
+}

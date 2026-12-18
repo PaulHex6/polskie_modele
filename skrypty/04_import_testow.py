@@ -25,14 +25,14 @@ for f in sorted(WYN.glob("*__*.json")):
     r = {"cold_start": W["cold_start_s"], "ladowanie": W["ladowanie_s"], "ttft": W["ttft_ms"], "ttft_krotki": W.get("ttft_krotki_ms"),
          "prefill_tok_s": W.get("prefill_tok_s"), "tok_s": W["tok_s"], "tpot_ms": W.get("tpot_ms"), "odp_300_s": W.get("odp_300_s"), "tok_s_32": W["tok_s_32"],
          "usd_1m": round(usd_1m, 2), "usd_1000_stron": round(1800 * tpc * 1000 / 1e6 * usd_1m, 2), "usd_test": W["usd"],
-         "pl_do_en": round(q1["pl"] / q1["en"], 2), "bez_do_pl": round(q1["bez"] / q1["pl"], 2),
+         "pl_do_en": round(q1["pl"] / q1["en"], 2),
          "tokeny_pl_100_slow": round(q1["pl"] / q1["slow_en"] * 100), "tokeny_en_100_slow": round(q1["en"] / q1["slow_en"] * 100),
          "belebele_en": round(q2["en"]["trafne"] / q2["en"]["n"] * 100, 1), "belebele_pl": round(q2["pl"]["trafne"] / q2["pl"]["n"] * 100, 1),
          "vllm": W.get("vllm"), "max_len": W.get("max_len"), "czat": W.get("czat")}
     oc = WYN / "ocena" / f.name
     if oc.exists():
         O = json.loads(oc.read_text(encoding="utf-8"))
-        r.update({k: O[k] for k in ("q3_tresc", "q3_polszczyzna", "q4_bez_z", "q4_bez_bez", "q4_bez_z_ogonki", "q4_bez_bez_ogonki") if k in O})
+        r.update({k: O[k] for k in ("q3_tresc", "q3_polszczyzna") if k in O})
     D["b200"]["modele"][repo] = r
     print(repo, r)
 p4.write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding="utf-8")

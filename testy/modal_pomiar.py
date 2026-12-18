@@ -4,9 +4,10 @@
 
 Dla każdego modelu: (1) wagi do Volume "polskie-modele-wagi" kontenerem bez GPU (raz), (2) jedna funkcja na B200 mierzy
 cold start (od wywołania do pierwszego tokenu, wagi z Volume), pierwszy token przy prompcie ok. 2000 tokenów, generowanie
-1 strumienia i 32 strumieni, oraz testy: Q1 tokeny (488 akapitów EN/PL/bez ogonków), Q2 Belebele 150 x EN/PL (jedno
-pytanie na zapytanie, odpowiedź wymuszona schematem JSON jak na szkoleniu), Q3 30 zadań po polsku, Q4 10 streszczeń bez
-ogonków. Odpowiedzi Q3/Q4 ocenia potem Opus (testy/ocena_opus.py), poza Modal.
+1 strumienia i 32 strumieni, oraz testy: Q1 tokeny (488 akapitów EN i PL), Q2 Belebele 150 x EN/PL (jedno
+pytanie na zapytanie, odpowiedź wymuszona schematem JSON jak na szkoleniu), Q3 30 zadań po polsku. Wszystkie polecenia
+i dane z polskimi znakami; testów bez ogonków nie robimy (Paul, 18.12.2026). Odpowiedzi Q3 ocenia potem Opus
+(testy/ocena_opus.py), poza Modal.
 
 Budżet: koszt = czas funkcji GPU x cena B200 (+ procesor i pamięć); przed każdym modelem sprawdzamy, czy suma z
 testy/wyniki/koszty.json plus najgorszy przypadek (limit czasu funkcji) mieści się w --budzet. Wynik: testy/wyniki/<model>.json.
@@ -65,7 +66,6 @@ def usun(repo: str) -> str:
 
 
 BEZ_MYSLENIA = {"reasoning_effort": "none", "enable_thinking": False}  # ten sam tryb dla wszystkich; szablony bez tych opcji je pomijają
-BOGOGONKI = str.maketrans("ąćęłńóśźżĄĆĘŁŃÓŚŹŻ", "acelnoszzACELNOSZZ")
 T_BEL = {"en": ("Read the passage and answer the question by choosing one of the options.", "Passage", "Question",
                 'Reply in JSON: {"answer": "X"}, where X is the letter A, B, C or D.', "answer"),
          "pl": ("Przeczytaj tekst i odpowiedz na pytanie, wybierając jedną z opcji.", "Tekst", "Pytanie",
@@ -87,10 +87,9 @@ def pomiar(repo: str, max_len: int, czat: bool) -> dict:
     korpus = json.loads(Path("/dane/korpus.json").read_text())
     W = {"vllm": vllm.__version__, "t_start": t_start, "t_zaladowany": t_zaladowany, "t_pierwszy": t_pierwszy}
 
-    # Q1 tokeny: te same akapity EN, PL, PL bez ogonków (bez tokenów specjalnych)
+    # Q1 tokeny: te same akapity EN i PL (bez tokenów specjalnych)
     ile = lambda s: len(tok.encode(s, add_special_tokens=False))
-    W["q1"] = {j: sum(ile(a["en"] if j == "en" else (a["pl"] if j == "pl" else a["pl"].translate(BOGOGONKI))) for a in korpus)
-               for j in ("en", "pl", "bez")}
+    W["q1"] = {j: sum(ile(a[j]) for a in korpus) for j in ("en", "pl")}
     W["q1"]["akapitow"] = len(korpus)
     W["q1"]["slow_en"] = sum(len(a["en"].split()) for a in korpus)
 
@@ -145,18 +144,11 @@ def pomiar(repo: str, max_len: int, czat: bool) -> dict:
             wyn.append({"id": q["id"], "odp": lit, "ok": lit == q["poprawna"]})
         W["q2"][j] = {"n": len(wyn), "trafne": sum(r["ok"] for r in wyn), "bez_odpowiedzi": sum(r["odp"] is None for r in wyn), "pytania": wyn}
 
-    # Q3: 30 zadań po polsku, Q4: 10 streszczeń z wejściem bez ogonków (z ogonkami i bez w odpowiedzi)
+    # Q3: 30 zadań po polsku
     zad = json.loads(Path("/dane/otwarte_zadania.json").read_text())
     sp = SamplingParams(max_tokens=300, temperature=0)
     W["q3"] = {z["id"]: {"odpowiedz": t.strip(), "tokeny": n, "uciete": f == "length"}
                for z, (t, n, f) in zip(zad, odpowiedzi([z["polecenie"] for z in zad], sp))}
-    akapit = {a["id"]: a for a in korpus}
-    stres = [z for z in zad if z["typ"] == "streszczenie"]
-    W["q4"] = {}
-    for wariant, dopisek in (("bez_z", "Odpowiedz z polskimi znakami."), ("bez_bez", "Odpowiedz bez polskich znakow.")):
-        teksty = ["Streść poniższy tekst jednym zdaniem po polsku. ".translate(BOGOGONKI) + dopisek + "\n\n" + akapit[z["akapit"]]["pl"].translate(BOGOGONKI)
-                  for z in stres]
-        W["q4"][wariant] = {z["id"]: {"odpowiedz": t.strip(), "tokeny": n} for z, (t, n, f) in zip(stres, odpowiedzi(teksty, sp, "Jestes pomocnym asystentem."))}
     W["t_koniec"] = time.time()
     cache.commit()
     return W

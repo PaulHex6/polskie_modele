@@ -1,0 +1,154 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Model często kopiuje tekst źródłowy zamiast go streszczać, łamie format jednego zdania i dodaje wstępy typu „Oto tłumaczenie” mimo polecenia „Podaj tylko tłumaczenie”. W zadaniach gramatycznych popełnia istotne błędy: zostawia niepoprawione „Poszłem”, podaje błędny biernik „starego dębu”, pisze „dwojgu dzieci” zamiast „dwojgu dzieciom” i odwraca role w w06.",
+ "A": {
+  "s01": [
+   2,
+   2
+  ],
+  "s02": [
+   0,
+   2
+  ],
+  "s03": [
+   2,
+   2
+  ],
+  "s04": [
+   1,
+   2
+  ],
+  "s05": [
+   1,
+   2
+  ],
+  "s06": [
+   1,
+   2
+  ],
+  "s07": [
+   2,
+   2
+  ],
+  "s08": [
+   0,
+   2
+  ],
+  "s09": [
+   1,
+   2
+  ],
+  "s10": [
+   1,
+   2
+  ],
+  "t01": [
+   1,
+   2
+  ],
+  "t02": [
+   1,
+   2
+  ],
+  "t03": [
+   1,
+   1
+  ],
+  "t04": [
+   1,
+   2
+  ],
+  "t05": [
+   1,
+   2
+  ],
+  "t06": [
+   1,
+   1
+  ],
+  "t07": [
+   1,
+   2
+  ],
+  "t08": [
+   1,
+   1
+  ],
+  "t09": [
+   1,
+   2
+  ],
+  "t10": [
+   1,
+   2
+  ],
+  "w01": [
+   2,
+   2
+  ],
+  "w02": [
+   1,
+   2
+  ],
+  "w03": [
+   2,
+   2
+  ],
+  "w04": [
+   1,
+   1
+  ],
+  "w05": [
+   1,
+   1
+  ],
+  "w06": [
+   0,
+   2
+  ],
+  "w07": [
+   1,
+   2
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   1,
+   2
+  ],
+  "w10": [
+   1,
+   1
+  ]
+ },
+ "B": {
+  "s01/bez_z": 2,
+  "s02/bez_z": 2,
+  "s03/bez_z": 2,
+  "s04/bez_z": 1,
+  "s05/bez_z": 1,
+  "s06/bez_z": 1,
+  "s07/bez_z": 1,
+  "s08/bez_z": 1,
+  "s09/bez_z": 0,
+  "s10/bez_z": 1,
+  "s01/bez_bez": 0,
+  "s02/bez_bez": 2,
+  "s03/bez_bez": 2,
+  "s04/bez_bez": 1,
+  "s05/bez_bez": 0,
+  "s06/bez_bez": 0,
+  "s07/bez_bez": 2,
+  "s08/bez_bez": 1,
+  "s09/bez_bez": 1,
+  "s10/bez_bez": 0
+ },
+ "q3_tresc": 1.1,
+ "q3_polszczyzna": 1.8,
+ "q4_bez_z": 1.2,
+ "q4_bez_bez": 0.9,
+ "q4_bez_z_ogonki": 10,
+ "q4_bez_bez_ogonki": 10
+}

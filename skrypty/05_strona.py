@@ -2,7 +2,7 @@
 
 Użycie: python3 05_strona.py
 Zakładki: Polskie modele (główna: tabela, filtry, sortowanie, karta modelu, porównanie obok siebie), Plan testów,
-Wyniki 16-17.12 i Bez polskich znaków (bez zmian ze szkolenia). Jeden plik HTML, bez bibliotek z sieci.
+Wyniki 16-17.12 (bez zmian ze szkolenia). Jeden plik HTML, bez bibliotek z sieci.
 """
 import html
 import json
@@ -75,10 +75,9 @@ OPER = [("o:cold_start", "Cold start", "s", -1), ("o:ladowanie", "Ładowanie wag
         ("o:tpot_ms", "Czas na token wyjścia (TPOT)", "ms", -1), ("o:odp_300_s", "Odpowiedź 300 tokenów, krótka prośba", "s", -1),
         ("o:tok_s_32", "Przepustowość, 32 strumienie", "tok/s", 1), ("o:usd_1m", "Koszt 1 mln tokenów wyjścia", "USD", -1),
         ("o:usd_1000_stron", "Koszt 1000 stron po polsku", "USD", -1), ("o:usd_test", "Koszt całego testu modelu", "USD", -1),
-        ("o:pl_do_en", "PL / EN (tokeny, 488 akapitów)", "", -1), ("o:bez_do_pl", "PL bez ogonków / PL (tokeny)", "", -1),
+        ("o:pl_do_en", "PL / EN (tokeny, 488 akapitów)", "", -1),
         ("o:belebele_pl", "Belebele PL (150 pytań)", "%", 1), ("o:belebele_en", "Belebele EN (150 pytań)", "%", 1),
-        ("o:q3_tresc", "Zadania PL: treść (Opus)", "0–2", 1), ("o:q3_polszczyzna", "Zadania PL: polszczyzna (Opus)", "0–2", 1),
-        ("o:q4_bez_z", "Wejście bez ogonków: rozumienie (Opus)", "0–2", 1), ("o:q4_bez_bez_ogonki", "Prośba „bez ogonków”: odpowiedzi z ogonkami", "z 10", -1)]
+        ("o:q3_tresc", "Zadania PL: treść (Opus)", "0–2", 1), ("o:q3_polszczyzna", "Zadania PL: polszczyzna (Opus)", "0–2", 1)]
 for k, n, j, kier in OPER:
     POLA.append((k, n, j, "Na wspólnej karcie B200 (vLLM, BF16, etap 6)", kier, k in ("o:cold_start", "o:ttft_krotki", "o:tok_s", "o:tok_s_32", "o:usd_1m", "o:pl_do_en", "o:belebele_pl")))
 # najczęściej obsadzone benchmarki publiczne domyślnie w tabeli (do 3)
@@ -247,7 +246,7 @@ B.forEach((b,i)=>b.onclick=()=>{B.forEach((x,j)=>x.setAttribute('aria-selected',
 rysuj();
 """
 
-zakladki = [("Polskie modele", GLOWNA), ("Plan testów", plan_html), ("Wyniki 16–17.12", tab_wyniki), ("Bez polskich znaków", tab_bez)]
+zakladki = [("Polskie modele", GLOWNA), ("Plan testów", plan_html), ("Wyniki 16–17.12", tab_wyniki)]  # test bez ogonków pominięty (Paul, 18.12.2026)
 nav = "<nav class='tabs' role='tablist'>" + "".join(f"<button role='tab' aria-selected='{'true' if i == 0 else 'false'}'>{t}</button>" for i, (t, _) in enumerate(zakladki)) + "</nav>"
 body = "".join(f"<div class='tab{' on' if i == 0 else ''}'>{c}</div>" for i, (_, c) in enumerate(zakladki))
 strona = ("<!DOCTYPE html>\n<html lang=\"pl\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\">\n"

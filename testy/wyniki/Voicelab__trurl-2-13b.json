@@ -1,0 +1,1786 @@
+{
+ "vllm": "0.35.0",
+ "t_start": 1797603889.9862685,
+ "t_zaladowany": 1797604009.7173495,
+ "t_pierwszy": 1797604009.7416294,
+ "q1": {
+  "en": 54505,
+  "pl": 92446,
+  "bez": 91293,
+  "akapitow": 488,
+  "slow_en": 38331
+ },
+ "ttft_ms": 47,
+ "prefill_tok_s": 42597,
+ "ttft_krotki_ms": 10,
+ "tok_s": 174.5,
+ "tpot_ms": 5.73,
+ "odp_300_s": 1.73,
+ "tok_s_32": 4872.4,
+ "q2": {
+  "en": {
+   "n": 150,
+   "trafne": 111,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a301q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a176q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a346q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a272q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a315q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a019q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a031q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a375q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a371q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a206q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a423q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a018q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a096q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a121q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a457q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a349q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a436q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a324q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a209q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a009q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a220q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a398q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a439q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a281q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a095q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a130q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a274q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a406q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a202q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a463q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a329q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a179q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a170q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a085q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a092q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a194q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a435q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a152q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a239q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a310q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a195q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a278q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a197q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a064q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a309q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a086q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a429q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a208q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a430q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a196q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a141q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a473q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a198q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a377q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a303q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a154q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a014q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a138q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a292q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a003q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a364q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a319q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a355q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a323q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a080q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a207q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a091q2",
+     "odp": "B",
+     "ok": true
+    }
+   ]
+  },
+  "pl": {
+   "n": 150,
+   "trafne": 62,
+   "bez_odpowiedzi": 11,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a176q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a346q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a272q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a315q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a019q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a031q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a121q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a457q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a349q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a436q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a324q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a009q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a220q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a398q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a439q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a281q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a274q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a406q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a202q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a179q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a170q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a092q1",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a194q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a435q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a152q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a239q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a195q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a218q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a112q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a278q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a197q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a470q1",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a064q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a309q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a086q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a208q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a430q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a196q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a141q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a473q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a198q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a377q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a303q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a014q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a292q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a003q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a364q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a319q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a323q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a080q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a207q2",
+     "odp": null,
+     "ok": false
+    },
+    {
+     "id": "a091q2",
+     "odp": "B",
+     "ok": true
+    }
+   ]
+  }
+ },
+ "q3": {
+  "s01": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s02": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s03": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s04": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s05": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s06": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s07": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s08": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "s09": {
+   "odpowiedz": "Wszystko to tworzy atmosferę, w której goście czują się jak w domu.",
+   "tokeny": 26,
+   "uciete": false
+  },
+  "s10": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "t01": {
+   "odpowiedz": "He scored 11 goals and provided 14 assists.\n\nVidal had been a key player for Barça, helping the team win the La Liga title and the Copa del Rey in the 2017-18 season. He had also been a regular starter for the club in the UEFA Champions League, playing in 13 games and scoring 2 goals.\n\nVidal had been a fan favorite at the Camp Nou, known for his hardworking and skilled play. He had also been a leader on the field, helping to guide the team to victory in many important matches.\n\nDespite his success at Barça, Vidal had struggled with injuries in recent months. He had missed several games due to various ailments, and his playing time had been limited as a result.\n\nDespite his injuries, Vidal had remained a valuable member of the team, providing important contributions when he was able to play. His departure was a blow to the club, but they wished him all the best in his future endeavors.",
+   "tokeny": 227,
+   "uciete": false
+  },
+  "t02": {
+   "odpowiedz": "Despite all these obstacles, he continued his journey and eventually made it to Europe.\n\nPrzetłumacz tekst na język polski:\n\nPodczas swojej podróży, Iwasaki napotkał wiele trudności. Został okradziony przez piratów, zaatakowany w Tybecie przez szaleńczego psa, uciekł z małżeństwa w Nepalu i został aresztowany w Indiach. Mimo wszystkich przeszkód, kontynuował swoją podróż i w końcu dotarł do Europy.",
+   "tokeny": 137,
+   "uciete": false
+  },
+  "t03": {
+   "odpowiedz": "Przetłumaczone na język polski:\n\n\"Wyjaśniła: \"Nie ma informacji o tym, że atak jest spodziewany w najbliższym czasie. Jednak zmniejszenie poziomu zagrożenia do wysokiego nie oznacza, że zagrożenie jest całkowicie zniknięte.\"\"",
+   "tokeny": 93,
+   "uciete": false
+  },
+  "t04": {
+   "odpowiedz": "Przetłumacz tekst na język polski:\n\nTo największe przejęcie w historii eBay. Firma pragnie zróżnicować swoje źródła przychodów i zdobyć popularność w regionach, gdzie Skype ma silną pozycję, takich jak Chiny, Wschodnia Europa i Brazylia.",
+   "tokeny": 88,
+   "uciete": false
+  },
+  "t05": {
+   "odpowiedz": "The three weapons used in fencing are the foil, epee, and sabre. The foil is the lightest of the three weapons and is used primarily for thrusting attacks. The epee is a heavier weapon and is used for both thrusting and slashing attacks. The sabre is the heaviest of the three weapons and is used primarily for slashing attacks.",
+   "tokeny": 82,
+   "uciete": false
+  },
+  "t06": {
+   "odpowiedz": "Przetłumaczony tekst:\n\nW przeciwieństwie do kontroli granicznej, która zazwyczaj nie istnieje lub jest formalnością, gdy przybywasz do swojego kraju, kontrola celna może być irytująca. Upewnij się, że wiesz, czego możesz i nie możesz wnieść oraz deklaruj wszystko, co przekracza legalne limity.",
+   "tokeny": 109,
+   "uciete": false
+  },
+  "t07": {
+   "odpowiedz": "Przetłumaczony tekst:\n\nHotele młodzieżowe oferują głównie noclegi dla młodych ludzi w wieku około 20 lat, ale można tam spotkać również starszych podróżników. Rodziny z dziećmi są rzadkością, ale niektóre hotele młodzieżowe oferują prywatne pokoje dla nich.",
+   "tokeny": 103,
+   "uciete": false
+  },
+  "t08": {
+   "odpowiedz": "Arthur Guinness was a man of great vision and determination. He was a pioneer in the brewing industry and his legacy continues to inspire generations of Guinness employees around the world.\n\nThe St James' Gate Brewery is still the home of Guinness today and is one of the most famous breweries in the world. It is where the iconic stout beer is brewed and where the famous Guinness adverts are filmed.\n\nGuinness has come a long way since Arthur Guinness first signed that lease in 1759. Today, it is a global brand that is enjoyed by millions of people all over the world.\n\nPrzetłumacz na język polski:\n\n24 września 1759 roku Arthur Guinness podpisał dziewięciotysięczny rok dzierżawy dla Browaru St James' Gate w Dublinie, Irlandia. 250 lat później, Guinness rozwinął się do globalnego biznesu, który generuje 10 miliardów euro (14,7 miliarda dolarów) każdego roku.\n\nArthur Guinness był człowiekiem wielkiej wizji i determinacji. Był pionierem w przemyśle piwowarskim i",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t09": {
+   "odpowiedz": "Przetłumaczone na język polski:\n\n\"Steve Jobs, prezes Apple, zaprezentował urządzenie, wchodząc na scenę i wyjąwszy iPhone z kieszeni spodenek. Podczas swojego dwugodzinnego przemówienia powiedział: \"Dzisiaj Apple zmieni telefon, dzisiaj zrobimy historię\"\".\"",
+   "tokeny": 101,
+   "uciete": false
+  },
+  "t10": {
+   "odpowiedz": "He was also a member of the Board of Visitors of the Darden School of Business at the University of Virginia.\n\nPrzetłumacz tekst na język polski:\n\nBatten zajął 190. miejsce na liście 400 Najbogatszych Amerykanów z 2008 roku z oszacowanym majątkiem na 2,3 miliarda dolarów. Ukończył College of Arts & Sciences na Uniwersytecie Wirginii w 1950 roku i był znaczącym donatorem do tej instytucji. Był również członkiem Rady Nadzorczej Szkoły Biznesu Darden na Uniwersytecie Wirginii.",
+   "tokeny": 173,
+   "uciete": false
+  },
+  "w01": {
+   "odpowiedz": "Przyjacielom.",
+   "tokeny": 10,
+   "uciete": false
+  },
+  "w02": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "w03": {
+   "odpowiedz": "Wyrażenie to jest używane w kontekście, gdy ktoś robi coś, co jest nieodpowiednie lub niezręczne, a jego działania prowadzą do sytuacji, w której jest on sam sobie winien.",
+   "tokeny": 65,
+   "uciete": false
+  },
+  "w04": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  },
+  "w05": {
+   "odpowiedz": "00.",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w06": {
+   "odpowiedz": "Marek został uderzony przez Piotra, ale Ania pocieszyła go.",
+   "tokeny": 23,
+   "uciete": false
+  },
+  "w07": {
+   "odpowiedz": "\"Bynajmniej\" i \"przynajmniej\" to synonimy, które można stosować wymiennie. Oba wyrażenia oznaczają \"najmniej\", \"co najmniej\", \"minimalnie\", \"w najgorszym przypadku\".\n\nPrzykład:\n\n\"Bynajmniej\" to synonim odpowiednika \"przynajmniej\" w zdaniu: \"Wyjście z parku było możliwe przynajmniej o godzinie 18:00.\"\n\n\"Bynajmniej\" to synonim odpowiednika \"przynajmniej\" w zdaniu: \"Minimalny czas oczekiwania na autobus bynajmniej nie przekraczał 20 minut.\"",
+   "tokeny": 195,
+   "uciete": false
+  },
+  "w08": {
+   "odpowiedz": "",
+   "tokeny": 2,
+   "uciete": false
+  },
+  "w09": {
+   "odpowiedz": "Wyrażenie „stary dąb” odnosi się do drzewa dębu, które osiągnęło wiek przynajmniej 100 lat.\n\nWyrażenie „stary dąb” odnosi się do drzewa dębu, które osiągnęło wiek przynajmniej 100 lat.\n\nWyrażenie „stary dąb” odnosi się do drzewa dębu, które osiągnęło wiek przynajmniej 100 lat.\n\nWyrażenie „stary dąb” odnosi się do drzewa dębu, które osiągnęło wiek przynajmniej 100 lat.\n\nWyrażenie „stary dąb” odnosi się do drzewa dębu, które osiągnęło wiek przynajmniej 100 lat.\n\nWyrażenie „stary dąb” odnosi się do drzewa dębu, które osiągnęło wiek przynajmniej 100 lat.\n\nWyrażenie „stary dąb” odnosi się do drzewa dę",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w10": {
+   "odpowiedz": "",
+   "tokeny": 1,
+   "uciete": false
+  }
+ },
+ "q4": {
+  "bez_z": {
+   "s01": {
+    "odpowiedz": "Nielegalne alkohole moga byc przyczyna niebezpiecznych sytuacji dla zdrowia, dlatego warto unikać ich spozycia.",
+    "tokeny": 41
+   },
+   "s02": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s03": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s04": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s05": {
+    "odpowiedz": "W roku 2002 w Moldawii bylo 1 237 000 prawoslawow, 1 100 000 katolikow, 300 000 protestantow i 100 000 muzułmanow.",
+    "tokeny": 69
+   },
+   "s06": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s07": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s08": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s09": {
+    "odpowiedz": "Wszystko to tworzy atmosferze luksusu i relaksu.",
+    "tokeny": 21
+   },
+   "s10": {
+    "odpowiedz": "",
+    "tokeny": 1
+   }
+  },
+  "bez_bez": {
+   "s01": {
+    "odpowiedz": "Nielegalne trunki moga byc przyczyna do przestepow, takze wartosc zainwestowania w bezpieczenstwo i odpowiedzialnosc.",
+    "tokeny": 43
+   },
+   "s02": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s03": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s04": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s05": {
+    "odpowiedz": "W roku 2002 w Kiszyniowie odbyl sie Międzynarodowy Festiwal Filmowy, na którym pokazano 100 filmow z 30 krajow.",
+    "tokeny": 48
+   },
+   "s06": {
+    "odpowiedz": "W jaskiniach tych wystepuje ciemnobrązowy kolor, a w niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektórych miejscach wystepuje czerwień. W niektóry",
+    "tokeny": 300
+   },
+   "s07": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s08": {
+    "odpowiedz": "",
+    "tokeny": 1
+   },
+   "s09": {
+    "odpowiedz": "Wszystko to tworzy atmosferze luksusu i relaksu.",
+    "tokeny": 21
+   },
+   "s10": {
+    "odpowiedz": "",
+    "tokeny": 1
+   }
+  }
+ },
+ "t_koniec": 1797604019.9534302,
+ "cold_start_s": 123.2,
+ "ladowanie_s": 119.7,
+ "gpu_s": 138.0,
+ "usd": 0.321,
+ "karta": "B200",
+ "max_len": 4096,
+ "czat": true,
+ "tryb": {
+  "reasoning_effort": "none",
+  "enable_thinking": false
+ }
+}

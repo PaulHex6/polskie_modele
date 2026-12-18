@@ -36,8 +36,21 @@ pliku etapu, w którym dana wartość powstaje. Po etapie: wpis w `STAN.md` i co
 ## Nasze pomiary (etap 4 i 6)
 
 Jeden skrypt i te same dane wejściowe dla każdego modelu, żeby liczby były porównywalne. Źródło metody: testy ze szkolenia
-JS 2026_12 (tokeny PL/EN na 488 akapitach Belebele/FLORES, Belebele PL i EN, 30 zadań po polsku oceniane przez Opusa,
-polski bez ogonków). Modele otwarte liczymy w Modal (Ollama albo vLLM); koszt przed uruchomieniem zatwierdza Paul.
+JS 2026_12 (tokeny PL/EN na 488 akapitach Belebele/FLORES, Belebele PL i EN, 30 zadań po polsku oceniane przez Opusa)
+plus szybkość i koszt na B200. Wszystkie polecenia i dane testów po polsku piszemy z polskimi znakami; testów bez ogonków
+nie robimy (Paul, 18.12.2026). Modele otwarte liczymy w Modal na B200 (vLLM, BF16); koszt przed uruchomieniem zatwierdza
+Paul, a skrypt pilnuje budżetu (`--budzet`, liczony łącznie z `testy/wyniki/koszty.json`).
+
+## Dodawanie nowego modelu
+
+1. Wpis w `dane/01_modele.json` (id repo, nazwa, rodzina, twórca, wariant, tokenizer, data ogłoszenia).
+2. `python3 skrypty/02_metadane.py` (repo z bramką: najpierw akceptacja warunków na Hugging Face kontem, którego token
+   jest na VPS i w sekrecie Modal `hf-token`).
+3. Benchmarki publiczne modelu dopisać do `dane/03_benchmarki.json` (agent na Sonnecie, te same klucze i zasady).
+4. Pomiar: `modal run testy/modal_pomiar.py --modele "<id>" --budzet <łączny limit USD>`; skrypt pobiera wagi, mierzy na
+   B200 i usuwa wagi z Volume. Ocena: `python3 testy/ocena_opus.py <id>` (token `claude -p` z /etc/boxai/claude-token).
+5. `python3 skrypty/04_import_testow.py`, `python3 skrypty/05_strona.py`, zrzut jasny i telefon, wpis w `STAN.md`, commit.
+6. Galeria szkolenia tylko po zgodzie Paula (sekcja „Publikacja”).
 
 ## Publikacja
 

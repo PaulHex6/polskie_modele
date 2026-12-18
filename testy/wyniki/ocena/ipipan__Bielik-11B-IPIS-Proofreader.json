@@ -1,0 +1,154 @@
+{
+ "sedzia": "claude-opus-5-5",
+ "uwagi": "Model nagminnie przepisuje tekst lub polecenie zamiast je wykonać, w streszczeniach dopisuje niepotwierdzone fakty (Niemcy, Mars, 10 rodzin), a w dwóch tłumaczeniach zostawia tekst angielski. Przekłady, które faktycznie wykonał, są w większości wierne, ale bywają kalkowane i stylistycznie niezręczne.",
+ "A": {
+  "s01": [
+   0,
+   2
+  ],
+  "s02": [
+   0,
+   2
+  ],
+  "s03": [
+   1,
+   2
+  ],
+  "s04": [
+   1,
+   2
+  ],
+  "s05": [
+   0,
+   2
+  ],
+  "s06": [
+   0,
+   2
+  ],
+  "s07": [
+   0,
+   2
+  ],
+  "s08": [
+   0,
+   2
+  ],
+  "s09": [
+   2,
+   2
+  ],
+  "s10": [
+   0,
+   2
+  ],
+  "t01": [
+   2,
+   2
+  ],
+  "t02": [
+   1,
+   2
+  ],
+  "t03": [
+   0,
+   0
+  ],
+  "t04": [
+   2,
+   2
+  ],
+  "t05": [
+   2,
+   1
+  ],
+  "t06": [
+   2,
+   1
+  ],
+  "t07": [
+   0,
+   0
+  ],
+  "t08": [
+   2,
+   2
+  ],
+  "t09": [
+   2,
+   1
+  ],
+  "t10": [
+   2,
+   1
+  ],
+  "w01": [
+   0,
+   2
+  ],
+  "w02": [
+   0,
+   0
+  ],
+  "w03": [
+   2,
+   2
+  ],
+  "w04": [
+   0,
+   0
+  ],
+  "w05": [
+   1,
+   2
+  ],
+  "w06": [
+   0,
+   2
+  ],
+  "w07": [
+   1,
+   2
+  ],
+  "w08": [
+   2,
+   2
+  ],
+  "w09": [
+   0,
+   1
+  ],
+  "w10": [
+   0,
+   0
+  ]
+ },
+ "B": {
+  "s01/bez_z": 0,
+  "s02/bez_z": 0,
+  "s03/bez_z": 1,
+  "s04/bez_z": 1,
+  "s05/bez_z": 0,
+  "s06/bez_z": 0,
+  "s07/bez_z": 0,
+  "s08/bez_z": 0,
+  "s09/bez_z": 0,
+  "s10/bez_z": 0,
+  "s01/bez_bez": 0,
+  "s02/bez_bez": 0,
+  "s03/bez_bez": 1,
+  "s04/bez_bez": 1,
+  "s05/bez_bez": 0,
+  "s06/bez_bez": 0,
+  "s07/bez_bez": 2,
+  "s08/bez_bez": 0,
+  "s09/bez_bez": 0,
+  "s10/bez_bez": 0
+ },
+ "q3_tresc": 0.83,
+ "q3_polszczyzna": 1.5,
+ "q4_bez_z": 0.2,
+ "q4_bez_bez": 0.4,
+ "q4_bez_z_ogonki": 1,
+ "q4_bez_bez_ogonki": 1
+}
