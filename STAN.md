@@ -3,7 +3,7 @@
 | Etap | Stan | Uwagi |
 |---|---|---|
 | 1. Lista modeli | zrobione 18.12 | 27 modeli do porównania, 5 wyłączonych z powodem |
-| 2. Metadane | zrobione 18.12, do uzupełnienia | 10 repo z bramką: 6 z kopii `cpral/...-ungated` (nieoficjalne), 4 bez configu (Bielik 4.5B v3.0, 11B v2.6, v2.5, PLLuM 12B nc 2507) do czasu akceptacji warunków na HF; Poziomka: 65,9 GB plików przy 4,1 mld parametrów, sprawdzić, który checkpoint |
+| 2. Metadane | zrobione 18.12 | 25 z 27 configów z oficjalnych repo (Paul zaakceptował warunki 18.12). Bielik Minitron 7B v3.0: nadal 403, config z kopii `cpral/...-ungated` (nieoficjalnej); PLLuM 12B nc 2507: dostęp ograniczony, bez configu; Poziomka: 65,9 GB plików przy 4,1 mld parametrów, sprawdzić, który checkpoint |
 | 3. Benchmarki publiczne | w toku | agent zbiera z leaderboardów i kart |
 | 4. Nasze pomiary | do zrobienia | |
 | 5. Strona | do zrobienia | zakładka główna „Polskie modele”, dalej „Wyniki 16–17.12” i „Bez polskich znaków” ze szkolenia |
