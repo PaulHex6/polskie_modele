@@ -7,10 +7,11 @@
 | 3. Benchmarki publiczne | zrobione 18.12 | 69 pól (Open PL 0/5-shot, Medyczny, EQ-Bench, MT-Bench, CPTUB, PLCC, INCLUDE, Belebele, FLORES, karty), wyniki dla 21 z 27; brak dla PLLuM 2512 instruct, Trurl 13B, Poziomki; rozbieżności źródeł jako osobne pola (`braki` w pliku) |
 | 4. Nasze pomiary | import 18.12 | ze szkolenia: Bielik 4.5B v3 i 11B v3.2 (+ Claude Sonnet 5.5 jako odniesienie); inne ustawienia sprzętu niż etap 6 |
 | 5. Strona | zrobione 18.12 | `strona/polskie_modele.html`: tabela (filtry, sortowanie, wybór kolumn), karta modelu, porównanie 2–4 modeli; zakładki Plan testów, Wyniki 16–17.12, Bez polskich znaków. Nie wgrana do galerii |
-| 6. Plan własnych benchmarków | zrobione 18.12 | karta do decyzji Paula: B200 (27 modeli, ok. 26 USD) albo H100/A100 + B200 dla dwóch dużych (12–16 USD); najpierw pilot na 2 Bielikach (ok. 2 USD) |
+| 6. Plan i pomiary | pilot w toku 18.12 | B200 (Paul, 18.12), partiami w darmowym kredycie Modal: grudzień do 14 USD, reszta w styczniu; skrypt `testy/modal_pomiar.py` |
 
 ## Dziennik
 
 - 18.12.2026: projekt założony. Punkt wyjścia: lista 29 modeli z badania 18.12 (`dane/00_badanie_1812.json`, opisowa,
   nieporównywalna) i strona `onepager_v4.html` z galerii szkolenia.
 - 18.12.2026: Paul: porównanie ma mieć cold start, rozmiary, ceny i czasy na jednej karcie, która mieści najwięcej modeli (np. H100). Ceny Modal 18.12: B200 192 GB 7,49 USD/h, H200 141 GB 4,99, H100 80 GB 4,29, RTX PRO 6000 96 GB 3,39, A100 80 GB 2,69, L40S 48 GB 1,99, L4 24 GB 0,74 (modal.com/pricing).
+- 18.12.2026: strona wgrana do galerii szkolenia (pozycja `tokeny-pl-en-dzien2`, tytuł „Polskie modele”). Pilot B200: Bielik 11B v3.2 i Bielik-PL 11B v3.0.

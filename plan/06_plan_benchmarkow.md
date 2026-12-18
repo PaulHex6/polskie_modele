@@ -8,7 +8,7 @@ w osobnych kolumnach, bo mają inne ustawienie; dwa Bieliki z tamtego testu mier
 
 | | Wybór | Dlaczego |
 |---|---|---|
-| Karta | **do decyzji Paula**: B200 (192 GB) albo H100 (80 GB) | tabela niżej |
+| Karta | **B200 (192 GB)**, decyzja Paula 18.12.2026 | jedyna, na której mieszczą się wszystkie 27 modeli w BF16 (tabela niżej) |
 | Silnik | vLLM, wagi BF16 z repo, temperatura 0, szablon czatu z repo | obsługuje wszystkie architektury z listy (Llama, Mistral, Mixtral, Gemma 3, BailingMoeV2), docs.vllm.ai 18.12.2026 |
 | Kontekst | 8192 tokeny albo mniej, jeśli model ma mniej (Qra, Trurl, Polka 4096; APT3 2048) | ten sam limit dla wszystkich |
 | Wagi | pobrane wcześniej do Modal Volume, kontenerem bez GPU | cold start mierzy ładowanie z Volume, nie pobieranie z Hugging Face; Modal: wagi w Volume skracają start z minut do sekund (modal.com/docs/guide/cold-start) |
@@ -74,6 +74,19 @@ Założenie: model do 13 mld ok. 7 min karty (cold start 1–3 min, Q2–Q4 ok. 
 
 Dodatkowo: pobranie wag (ok. 800 GB) kontenerem bez GPU, szacunkowo poniżej 1 USD; przechowywanie Volume według cennika
 Modal (do sprawdzenia przed startem); ocena Opusa w abonamencie. Limit Modal w grudniu: 30 USD, zostało 21,89 USD (18.12).
+
+## Kalibracja do darmowego kredytu Modal (Paul, 18.12.2026)
+
+Testy mieszczą się w darmowym kredycie: 30 USD na miesiąc, 18.12 zostało 21,89 USD. Modal pokazuje zużycie dnia
+dopiero następnego dnia, a 18.12 działały też inne zadania (wideo), więc budżet testów w grudniu to 14 USD.
+Skrypt (`testy/modal_pomiar.py --budzet`) przed każdym modelem sprawdza: wydane + najgorszy przypadek (limit funkcji
+15 min na B200, ok. 2,1 USD z procesorem i pamięcią) mieści się w budżecie, inaczej staje. Koszt liczony z całego czasu
+kontenera, więc raczej zawyżony.
+
+Kolejność partiami, nie wszystko naraz:
+1. Pilot: 2 Bieliki 11B (budżet 3 USD). Daje prawdziwy koszt modelu.
+2. Grudzień, do 14 USD łącznie: modele do 13 mld parametrów od najnowszych, ile się zmieści.
+3. Styczeń (nowy kredyt od 1.01): reszta, na końcu PLLuM 8x7B i Llama-PLLuM 70B.
 
 ## Ryzyka
 
