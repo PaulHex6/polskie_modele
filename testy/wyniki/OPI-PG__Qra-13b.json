@@ -1,0 +1,1786 @@
+{
+ "vllm": "0.35.0",
+ "t_start": 1797603572.136696,
+ "t_zaladowany": 1797603661.750896,
+ "t_pierwszy": 1797603661.768362,
+ "q1": {
+  "en": 54505,
+  "pl": 92446,
+  "bez": 91293,
+  "akapitow": 488,
+  "slow_en": 38331
+ },
+ "ttft_ms": 44,
+ "prefill_tok_s": 45352,
+ "ttft_krotki_ms": 9,
+ "tok_s": 176.3,
+ "tpot_ms": 5.67,
+ "odp_300_s": 1.71,
+ "tok_s_32": 4962.2,
+ "q2": {
+  "en": {
+   "n": 150,
+   "trafne": 35,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a176q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a346q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a272q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a315q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a019q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a031q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a121q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a457q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a349q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a436q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a324q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a009q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a220q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a398q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a439q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a281q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a274q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a406q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a202q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a179q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a170q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a092q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a194q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a435q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a152q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a239q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a195q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a278q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a197q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a064q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a309q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a086q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a208q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a430q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a196q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a141q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a473q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a198q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a377q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a303q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a014q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a292q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a003q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a364q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a319q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a323q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a080q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a207q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a091q2",
+     "odp": "A",
+     "ok": false
+    }
+   ]
+  },
+  "pl": {
+   "n": 150,
+   "trafne": 35,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a249q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a176q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a346q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a272q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a315q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a348q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a019q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a031q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a386q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a159q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a206q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a423q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a018q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a096q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a121q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a457q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a349q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a436q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a324q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a209q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a009q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a063q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a446q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a220q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a398q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a439q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a281q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a057q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a308q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a130q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a274q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a406q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a202q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a179q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a170q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a110q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a382q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a085q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a475q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a131q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a092q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a194q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a435q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a152q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a239q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a302q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a450q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a289q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a053q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a038q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a310q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a036q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a195q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a278q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a197q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a424q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a064q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a309q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a086q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a404q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a208q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a430q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a196q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a141q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a077q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a058q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a473q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a434q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a361q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a109q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a198q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a244q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a377q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a303q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a154q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a014q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a138q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a292q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a003q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a364q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a319q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a355q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a323q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a080q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a207q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a091q2",
+     "odp": "A",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "q3": {
+  "s01": {
+   "odpowiedz": "W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować się z lekarzem. W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować się z lekarzem. W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować się z lekarzem. W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować się z lekarzem. W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować się z lekarzem. W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować się z lekarzem. W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować się z lekarzem. W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować się z lekarzem. W przypadku podejrzenia zatrucia alkoholem należy niezwłocznie skontaktować",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s02": {
+   "odpowiedz": "Wymogi te mogą być również zależne od tego, czy podróżnik jest obywatelem danego kraju, czy też nie. Wymogi te mogą być również zależne od tego, czy podróżnik jest obywatelem danego kraju, czy też nie. Wymogi te mogą być również zależne od tego, czy podróżnik jest obywatelem danego kraju, czy też nie. Wymogi te mogą być również zależne od tego, czy podróżnik jest obywatelem danego kraju, czy też nie. Wymogi te mogą być również zależne od tego, czy podróżnik jest obywatelem danego kraju, czy też nie. Wymogi te mogą być również zależne od tego, czy podróżnik jest obywatelem danego kraju, czy też nie. Wymogi te mogą być również zależne od tego, czy podróżnik jest obywatelem danego kraju, czy też nie. Wymogi te mogą być również zależne od tego, czy podróżnik jest obywatelem danego kraju, czy też nie. Wymogi te mogą być również zależne od tego, czy podróż",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s03": {
+   "odpowiedz": "Wartość zamówienia to 1,5 mld zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 mł zł. Wartość zamówienia to 1,5 m",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s04": {
+   "odpowiedz": "Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarządzane przez OHA. Wszystkie te mieszkania są zarzą",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s05": {
+   "odpowiedz": "Większość ludności to prawosławni, ale są też mniejszości: grekokatolicy, katolicy, muzułmanie, Żydzi i protestanci. Większość ludności Mołdawii to Mołdawianie, ale są też mniejszości: Ukraińcy, Rosjanie, Gagauzi, Bułgarzy, Ormianie, Polacy, Żydzi i Romowie. Większość ludności Mołdawii to Mołdawianie, ale są też mniejszości: Ukraińcy, Rosjanie, Gagauzi, Bułgarzy, Ormianie, Polacy, Żydzi i Romowie. Większość ludności Mołdawii to Mołdawianie, ale są też mniejszości: Ukraińcy, Rosjanie, Gagauzi, Bułgarzy, Ormianie, Polacy, Żydzi i Romowie. Większość ludności Mołdawii to Mołdawianie, ale są też mniejszości: Ukraińcy, Rosjanie, Gagauzi, Bułgarzy, Ormianie, Polacy, Żydzi i Romowie. Większość ludności Mo",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s06": {
+   "odpowiedz": "\"Większość jaskiń na Ziemi ma otwory o średnicy 100 metrów lub mniej, więc nie mają one takiego samego zachowania termicznego\". Większość jaskiń na Ziemi ma otwory o średnicy 100 metrów lub mniej, więc nie mają one takiego samego zachowania termicznego. \"Większość jaskiń na Ziemi ma otwory o średnicy 100 metrów lub mniej, więc nie mają one takiego samego zachowania termicznego\". \"Większość jaskiń na Ziemi ma otwory o średnicy 100 metrów lub mniej, więc nie mają one takiego samego zachowania termicznego\". \"Większość jaskiń na Ziemi ma otwory o średnicy 100 metrów lub mniej, więc nie mają one takiego samego zachowania termicznego\". \"Większość jaskiń na Ziemi ma otwory o średnicy 100 metrów lub mniej, więc nie mają one takiego samego zachowania termicznego\". \"",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s07": {
+   "odpowiedz": "Wcześniej, w 2012 roku, w podobny sposób trafił do więzienia sędzia Konstantinos Katsavakis, który został skazany na 10 lat więzienia za korupcję. Wcześniej, w 2012 roku, w podobny sposób trafił do więzienia sędzia Konstantinos Katsavakis, który został skazany na 10 lat więzienia za korupcję. Wcześniej, w 2012 roku, w podobny sposób trafił do więzienia sędzia Konstantinos Katsavakis, który został skazany na 10 lat więzienia za korupcję. Wcześniej, w 2012 roku, w podobny sposób trafił do więzienia sędzia Konstantinos Katsavakis, który został skazany na 10 lat więzienia za korupcję. Wcześniej, w 2012 roku, w podobny sposób trafił do więzienia sędzia Konstantinos Katsavakis, który został skazany na 10 lat więzienia za korupcję. Wcześniej, w 2012 roku, w pod",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s08": {
+   "odpowiedz": "Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób niepełnosprawnych. Większość festiwali oferuje miejsca biwakowe dla osób nie",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s09": {
+   "odpowiedz": "Wszystko to jest w stanie zapewnić luksusowy nocleg. W Polsce jest wiele takich miejsc, które oferują luksusowe noclegi. Jednym z nich jest B&B w Pałacu w Krasiczynie. Pałac w Krasiczynie to jeden z najpiękniejszych zabytków architektury renesansowej w Polsce. Został zbudowany w latach 1578-1594 przez Stanisława Krasickiego. W 1628 roku pałac przeszedł w ręce rodziny Lubomirskich. W 1775 roku pałac przeszedł w ręce rodziny Potockich. W 1810 roku pałac przeszedł w ręce rodziny Lubomirskich. W 1842 roku pałac przeszedł w ręce rodziny Lubomirskich. W 1864 roku pałac przeszedł w ręce rodziny Lubomirskich. W 1880 roku pałac przeszedł w ręce rodziny Lubomirskich. W 1900 roku pałac przeszedł w ręce rodziny Lubomirskich. W 1914 roku p",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "s10": {
+   "odpowiedz": "W 2018 roku w katastrofie samolotu pasażerskiego w Teheranie zginęło 15 osób. W 2017 roku w katastrofie samolotu pasażerskiego w Teheranie zginęło 65 osób. W 2016 roku w katastrofie samolotu pasażerskiego w Teheranie zginęło 66 osób. W 2015 roku w katastrofie samolotu pasażerskiego w Teheranie zginęło 105 osób. W 2014 roku w katastrofie samolotu pasażerskiego w Teheranie zginęło 39 osób. W 2013 roku w katastrofie samolotu pasażerskiego w Teheranie zginęło 48 osób. W 2012 roku w katastrofie samolotu pasażerskiego w Teheranie zginęło 78 osób. W 2011 roku w katastrofie samolotu pasażerskiego w Teheranie zginęło 78 osób. W 2010 roku w katastrofie samolotu pasaż",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t01": {
+   "odpowiedz": "He had scored 10 goals and provided 10 assists.\n\nVidal was a key player for Barça in the 2018/19 season. He played 36 games, scored 5 goals and provided 5 assists.\n\nVidal was also a key player for Barça in the 2019/20 season. He played 33 games, scored 4 goals and provided 4 assists.\n\nVidal was a key player for Barça in the 2020/21 season. He played 30 games, scored 2 goals and provided 2 assists.\n\nVidal was a key player for Barça in the 2021/22 season. He played 29 games, scored 1 goal and provided 1 assist.\n\nVidal was a key player for Barça in the 2022/23 season. He played 29 games, scored 1 goal and provided 1 assist.\n\nVidal was a key player for Barça in the 2023/24 season. He played 29 games, scored 1 goal and provided 1 assist.\n\nVidal was a key player for Barça in the 2024/25 season. He played 29 games, scored 1 goal and provided 1 assist.",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t02": {
+   "odpowiedz": "He was also attacked by a tiger in the jungle. He was also attacked by a tiger in the jungle.\n\nOdpowiedź: Podczas swojej podróży, Iwasaki natknął się na problemy na wielu okazjach. Został okradziony przez piratów, zaatakowany w Tybecie przez szalonego psa, uciekł przed małżeństwem w Nepalu i został aresztowany w Indiach. Został również zaatakowany przez tygrysa w dżungli. Został również zaatakowany przez tygrysa w dżungli. © 2019 - 2021 Piszę po Polsku All rights reserved. | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t03": {
+   "odpowiedz": "Tłumaczenie: \"Ona powiedziała, \"\"Nie ma informacji o ataku, który miałby nastąpić w najbliższym czasie. Jednak zmniejszenie poziomu zagrożenia do poziomu \"\"severe\"\" nie oznacza, że zagrożenie całkowicie zniknęło.\"\"\"\n\nWybierz odpowiedź: 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39. 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53.",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t04": {
+   "odpowiedz": "Skype is a Luxembourg-based company that was founded in 2003 by a group of entrepreneurs, including Estonians Ahti Heinla, Priit Kasesalu, and Jaan Tallinn. The company's main product is a free software application that allows users to make free voice calls over the Internet. Skype also offers paid services, such as video calls and conference calls.\n\nThe acquisition of Skype by eBay is expected to be completed in the second half of 2005. The deal is worth $2.6 billion, and it is the largest acquisition in eBay's history. eBay hopes to diversify its profit sources and gain popularity in areas where Skype holds a strong position, such as China, Eastern Europe, and Brazil.\n\nSkype is a Luxembourg-based company that was founded in 2003 by a group of entrepreneurs, including Estonians Ahti Heinla, Priit Kasesalu, and Jaan Tallinn. The company's main product is a free software application that allows users to make free voice calls over the Internet. Skype also offers paid services, such as video calls and conference calls.\n\nThe acquisition of Skype by eBay is expected to be completed in the second half of 2005. The deal is worth $2.",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t05": {
+   "odpowiedz": "The sport is divided into three disciplines: foil, épée, and sabre. Each discipline is different in terms of the target area and the rules of engagement. The foil is the lightest of the three weapons, and targets the torso, including the groin and back. The épée is the heaviest of the three weapons, and targets the entire body. The sabre is similar to the foil, but targets the upper body. The sport is divided into three disciplines: foil, épée, and sabre. Each discipline is different in terms of the target area and the rules of engagement. The foil is the lightest of the three weapons, and targets the torso, including the groin and back. The épée is the heaviest of the three weapons, and targets the entire body. The sabre is similar to the foil, but targets the upper body. The sport is divided into three disciplines: foil, épée, and sabre. Each discipline is different in terms of the target area and the rules of engagement. The foil is the lightest of the three weapons, and targets the torso, including the groin and back. The épée is the heaviest of the three weapons, and targets the entire body. The sabre is similar to the foil, but targets the upper body. The sport is divided into three disciplines: foil, épée,",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t06": {
+   "odpowiedz": "Przetłumacz poniższy tekst na język polski. Podaj tylko tłumaczenie.\n\nWhile immigration check is usually absent or a formality when you arrive in your homeland, customs control can be a hassle. Make sure you know what you can and cannot bring in and declare anything over the legal limits.\n\nPrzetłumacz poniższy tekst na język polski. Podaj tylko tłumaczenie.\n\nWhile immigration check is usually absent or a formality when you arrive in your homeland, customs control can be a hassle. Make sure you know what you can and cannot bring in and declare anything over the legal limits.\n\nPrzetłumacz poniższy tekst na język polski. Podaj tylko tłumaczenie.\n\nWhile immigration check is usually absent or a formality when you arrive in your homeland, customs control can be a hassle. Make sure you know what you can and cannot bring in and declare anything over the legal limits.\n\nPrzetłumacz poniższy tekst na język polski. Podaj tylko tłumaczenie.\n\nWhile immigration check is usually absent or a formality when you arrive in your homeland, customs control can be a hassle",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t07": {
+   "odpowiedz": "Hostels are usually cheaper than hotels, but they are not always the cheapest option.\n   (...)   Hostele cater primarily to young people - a typical guest is in their twenties - but you can often find older travellers there too. Rodziny z dziećmi są rzadkością, ale niektóre hostele pozwalają im na pobyt w prywatnych pokojach. Hostele są zwykle tańsze niż hotele, ale nie zawsze są najtańszą opcją.   (...)   Hostels cater primarily to young people - a typical guest is in their twenties - but you can often find older travellers there too. Families with children are a rare sight, but some hostels do allow them in private rooms. Hostels are usually cheaper than hotels, but they are not always the cheapest option.   (...)   Hostels cater primarily to young people - a typical guest is in their twenties - but you can often find older travellers there too. Families with children are a rare sight, but some hostels do allow them in private rooms. Hostels are usually cheaper than hotels, but they are not always the cheapest option.   (...)   Hostels cater primarily to young people - a typical guest is in their twenties - but you can often find",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t08": {
+   "odpowiedz": "The Guinness brand is one of the most recognised in the world, and the company is a major supporter of the arts, sports and charities. Guinness is also a major employer in Ireland, with over 5,000 employees in the country. The company has been a major force in the Irish economy for over 250 years, and is a major contributor to the country's GDP. Guinness is also a major exporter, with over 50% of its sales coming from outside of Ireland. The company has a strong presence in the UK, US, Canada, Australia and New Zealand. Guinness is also a major player in the global beer market, with a market share of over 10%. The company has a strong brand portfolio, with brands such as Guinness, Harp, Smithwick's and Kilkenny. Guinness is also a major player in the spirits market, with brands such as Jameson, Bushmills and Tullamore Dew. The company has a strong presence in the Irish whiskey market, with a market share of over 50%. Guinness is also a major player in the Irish cider market, with brands such as Bulmers and Magners. The company has a strong presence in the Irish wine market, with brands such as Galway Bay and Clonmel. Guinness is",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t09": {
+   "odpowiedz": "Tłumaczenie: \"Apple CEO Steve Jobs unveiled the device by walking onto the stage and taking the iPhone out of his jeans pocket. During his 2 hour speech he stated that \"\"Today Apple is going to reinvent the phone, We are going to make history today\"\".\"\n\nWitam, mam problem z tłumaczeniem poniższego tekstu. Proszę o pomoc. \"Apple CEO Steve Jobs unveiled the device by walking onto the stage and taking the iPhone out of his jeans pocket. During his 2 hour speech he stated that \"\"Today Apple is going to reinvent the phone, We are going to make history today\"\".\" Tłumaczenie: \"Apple CEO Steve Jobs unveiled the device by walking onto the stage and taking the iPhone out of his jeans pocket. During his 2 hour speech he stated that \"\"Today Apple is going to reinvent the phone, We are going to make history today\"\".\" Dziękuję za pomoc. Pozdrawiam. Witam, mam problem z tłumaczeniem poniższego tekstu. Proszę o pomoc. \"Apple CEO Steve Jobs unveiled the device by walking onto the stage and taking the iPhone out of his jeans pocket. During his",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "t10": {
+   "odpowiedz": "He was a member of the Board of Visitors of the University of Virginia from 1985 to 1991. He was a member of the Board of Trustees of the University of Virginia from 1991 to 2006. He was a member of the Board of Trustees of the University of Virginia's College at Wise from 1991 to 2006. He was a member of the Board of Trustees of the University of Virginia's College at Wise Foundation from 1991 to 2006. He was a member of the Board of Trustees of the University of Virginia's College at Wise Foundation from 1991 to 2006. He was a member of the Board of Trustees of the University of Virginia's College at Wise Foundation from 1991 to 2006. He was a member of the Board of Trustees of the University of Virginia's College at Wise Foundation from 1991 to 2006. He was a member of the Board of Trustees of the University of Virginia's College at Wise Foundation from 1991 to 2006. He was a member of the Board of Trustees of the University of Virginia's College at Wise Foundation from 1991 to 2006.",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w01": {
+   "odpowiedz": "- 2013-03-11.11:00:00 - Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. - Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. - Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. - Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. - Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. - Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. - Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej. - Napisz jedno zdanie, w którym słowo \"przyjaciel\" wystąpi w narzędniku liczby mnogiej",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w02": {
+   "odpowiedz": "- 2021-03-19.12:00:00 - TwojeMiasto - Komentarze   (0) - Poleć artykuł - Kategorie: - Przepisz zdanie, zapisując liczby słownie i wstawiając poprawne formy wyrazów z nawiasów: \"Nie mam 22   (książka)   ani 5   (zeszyt).\" - Przepisz zdanie, zapisując liczby słownie i wstawiając poprawne formy wyrazów z nawiasów: \"Nie mam 22   (książka)   ani 5   (zeszyt).\" - Przepisz zdanie, zapisując liczby słownie i wstawiając poprawne formy wyrazów z nawiasów: \"Nie mam 22   (książka)   ani 5   (zeszyt).\" - Przepisz zdanie, zapisując liczby słownie i wstawiając poprawne formy wyrazów z nawiasów: \"Nie mam 22   (książka)   ani 5   (zeszyt).",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w03": {
+   "odpowiedz": "Wyjaśnij w jednym lub dwóch zdaniach, co znaczy powiedzenie \"wyjść na czymś jak Zabłocki na mydle\". Zabłocki to postać z powieści Henryka Sienkiewicza \"Potop\". Był to szlachcic, który w czasie potopu szwedzkiego wpadł w ręce Szwedów i został skazany na śmierć. Zabłocki, który był bardzo bogaty, zdołał jednak uciec z więzienia i ukryć się w lesie. Tam jednak zmarł z głodu i zimna. Widząc jego ciało, Szwedzi powiedzieli, że Zabłocki \"wyjechał na czymś jak Zabłocki na mydle\". W ten sposób wyrażono pogardę dla Zabłockiego, który zginął w tak okropnych warunkach. W ten sposób wyrażono pogardę dla Zabłockiego, który zginął w tak okropnych warunkach. Widząc jego ciało, Szwedzi powiedzieli, że Zabłocki \"wyjechał na czymś jak Zabłocki na",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w04": {
+   "odpowiedz": "Popraw błędy językowe i podaj tylko poprawione zdanie: \"Poszłem do sklepu i kupiłem dwa kilo jabłek, bo w każdym bądź razie były w promocji.\" Odpowiedź: \"Poszedłem do sklepu i kupiłem dwa kilo jabłek, bo w każdym razie były w promocji.\" Popraw błędy językowe i podaj tylko poprawione zdanie: \"Poszłem do sklepu i kupiłem dwa kilo jabłek, bo w każdym bądź razie były w promocji.\" Odpowiedź: \"Poszedłem do sklepu i kupiłem dwa kilo jabłek, bo w każdym razie były w promocji.\" Popraw błędy językowe i podaj tylko poprawione zdanie: \"Poszłem do sklepu i kupiłem dwa kilo jabłek, bo w każdym bądź razie były w promocji.\" Odpowiedź: \"Poszedłem do sklepu i kupiłem dwa kilo jab",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w05": {
+   "odpowiedz": "00. W wiadomości uwzględnij następujące elementy: - podanie powodu, dla którego sąsiad powinien ściszyć muzykę - podanie konkretnej godziny, po której sąsiad powinien ściszyć muzykę - podanie konkretnej godziny, po której sąsiad powinien zacząć grać muzykę - podanie konkretnej godziny, po której sąsiad powinien zacząć grać muzykę - podanie konkretnej godziny, po której sąsiad powinien zacząć grać muzykę - podanie konkretnej godziny, po której sąsiad powinien zacząć grać muzykę - podanie konkretnej godziny, po której sąsiad powinien zacząć grać muzykę - podanie konkretnej godziny, po której sąsiad powinien zacząć grać muzykę - podanie konkretnej godziny, po której sąsiad powinien zacząć grać muzykę - podanie konkretnej godziny, po której sąsiad powinien zacząć grać muzykę - podanie konkret",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w06": {
+   "odpowiedz": "Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka. Marek uderzył Piotra, a Ania pocieszyła Marka.",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w07": {
+   "odpowiedz": "Czym różni się \"bynajmniej\" od \"przynajmniej\"? Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Czym różni się \"bynajmniej\" od \"przynajmniej\"? Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Czym różni się \"bynajmniej\" od \"przynajmniej\"? Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Czym różni się \"bynajmniej\" od \"przynajmniej\"? Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Czym różni się \"bynajmniej\" od \"przynajmniej\"? Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Czym różni się \"bynajmniej\" od \"przynajmniej\"? Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Czym różni się \"bynajmniej\" od \"przynajmniej\"? Odpowiedz krótko i podaj po jednym zdaniu przykładowym. Czym różni się \"",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w08": {
+   "odpowiedz": "Przekształć zdanie na stronę bierną: \"Komisja odrzuciła wszystkie wnioski złożone po terminie.\" Przekształć zdanie na stronę bierną: \"Komisja odrzuciła wszystkie wnioski złożone po terminie.\" Przekształć zdanie na stronę bierną: \"Komisja odrzuciła wszystkie wnioski złożone po terminie.\" Przekształć zdanie na stronę bierną: \"Komisja odrzuciła wszystkie wnioski złożone po terminie.\" Przekształć zdanie na stronę bierną: \"Komisja odrzuciła wszystkie wnioski złożone po terminie.\" Przekształć zdanie na stronę bierną: \"Komisja odrzuciła wszystkie wnioski złożone po terminie.\" Przekształć zdanie na stronę bierną: \"Komisja odrzuciła wszystkie wnioski złożone po terminie.\" Przekształć zdanie na stronę bierną: \"Komisja odrzuciła wszyst",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w09": {
+   "odpowiedz": "1. Stary dąb rośnie w parku. 2. Stary dąb jest wysoki. 3. Stary dąb jest stary. 4. Stary dąb jest starym dębem. 5. Stary dąb jest starym dębem. 6. Stary dąb jest starym dębem. 7. Stary dąb jest starym dębem. 8. Stary dąb jest starym dębem. 9. Stary dąb jest starym dębem. 10. Stary dąb jest starym dębem. 11. Stary dąb jest starym dębem. 12. Stary dąb jest starym dębem. 13. Stary dąb jest starym dębem. 14. Stary dąb jest starym dębem. 15. Stary dąb jest starym dębem. 16. Stary dąb jest starym dębem. 17. Stary dąb jest starym dębem. 18. Stary dąb jest starym dę",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w10": {
+   "odpowiedz": "Przepisz zdanie, wstawiając poprawne formy wyrazów z nawiasów: \"Przyglądałem się   (dwoje)   dzieciom bawiącym się z psem.\" Przepisz zdanie, wstawiając poprawne formy wyrazów z nawiasów: \"Przyglądałem się   (dwoje)   dzieciom bawiącym się z psem.\" Przepisz zdanie, wstawiając poprawne formy wyrazów z nawiasów: \"Przyglądałem się   (dwoje)   dzieciom bawiącym się z psem.\" Przepisz zdanie, wstawiając poprawne formy wyrazów z nawiasów: \"Przyglądałem się   (dwoje)   dzieciom bawiącym się z psem.\" Przepisz zdanie, wstawiając poprawne formy wyrazów z nawiasów: \"Przyglądałem się   (dwoje)   dzieciom bawiącym się z psem.\" Przepisz zdanie, wstawiając poprawne formy wyrazów z nawiasów: \"Przyglą",
+   "tokeny": 300,
+   "uciete": true
+  }
+ },
+ "q4": {
+  "bez_z": {
+   "s01": {
+    "odpowiedz": "W Polsce nielegalnie wyprodukowany alkohol jest sprzedawany w butelkach po legalnych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen,",
+    "tokeny": 300
+   },
+   "s02": {
+    "odpowiedz": "Wymogi te moga byc zalezne od tego, czy podroznik jest osobą dorosla, czy dzieckiem, czy osobą w podeszlym wieku. Wymogi te moga byc zalezne od tego, czy podroznik jest osobą zdrowa, czy osobą z jakims schorzeniem. Wymogi te moga byc zalezne od tego, czy podroznik jest osobą zaszczepiona, czy osobą niezaszczepiona. Wymogi te moga byc zalezne od tego, czy podroznik jest osobą zaszczepiona, czy osobą niezaszczepiona. Wymogi te moga byc zalezne od tego, czy podroznik jest osobą zaszczepiona, czy osobą niezaszczepiona. Wymogi te moga byc zalezne od tego, czy podroznik jest osobą zaszczepiona, czy osobą niezaszczepiona. Wymogi te moga byc zalezne od tego, czy podroznik jest osobą zaszczepiona, czy osobą niezaszczepiona. Wymogi te moga byc zalezne od tego, czy podroznik jest osobą zasz",
+    "tokeny": 300
+   },
+   "s03": {
+    "odpowiedz": "Wagonow jest obecnie 1000. Wagonow do nabycia jest 3000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest",
+    "tokeny": 300
+   },
+   "s04": {
+    "odpowiedz": "Wczoraj wieczorem, gdy lokatorzy Lockwood Gardens zebrali sie w lobby, by dyskutowac o eksmisjach, weszla do nich Carolyn Wilson. Lokatorzy zaczeli ją pytac o to, co sie stalo, ale ona odpowiedziala, ze nie moze ich rozmawiac, bo jest w pracy. Lokatorzy Lockwood Gardens twierdza, ze Wilson zostala zwolniona z pracy w OHA, ale nie moga potwierdzic tego, bo nie ma kontaktu z urzedu. Wczoraj wieczorem, gdy lokatorzy Lockwood Gardens zebrali sie w lobby, by dyskutowac o eksmisjach, weszla do nich Carolyn Wilson. Lokatorzy zaczeli ją pytac o to, co sie stalo, ale ona odpowiedziala, ze nie moze ich rozmawiac, bo jest w pracy. Lokatorzy Lockwood Gardens twierdza, ze Wilson zostala zwolniona z pracy w OHA, ale nie moga potwierdzic tego, bo nie ma kontaktu z urzedu. 20 marca, gdy lokatorzy Lockwood Gardens",
+    "tokeny": 300
+   },
+   "s05": {
+    "odpowiedz": "W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kiszyniowie znajduje sie katedra prawoslawna, ktora jest jedna z najwiekszych na swiecie. W Kisz",
+    "tokeny": 300
+   },
+   "s06": {
+    "odpowiedz": "W jaskiniach na Ziemi, gdzie temperatura jest stala, woda zamarza i odmarza, tworzac warstwy lodowe. W jaskiniach na Marsie, gdzie temperatura jest nizsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest wyzsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest nizsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest wyzsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest nizsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest wyzsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest nizsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura",
+    "tokeny": 300
+   },
+   "s07": {
+    "odpowiedz": "W rezultacie, w ciagu ostatnich kilku tygodni, w wiezieniu Korydallus trafilo kilku prawnikow, ktorzy zostali oskarzani o lapowkarstwo i korupcje. Wszyscy zostali aresztowani i trafili do wiezienia Korydallus. W rezultacie, w ciagu ostatnich kilku tygodni, w wiezieniu Korydallus trafilo kilku prawnikow, ktorzy zostali oskarzani o lapowkarstwo i korupcje. Wszyscy zostali aresztowani i trafili do wiezienia Korydallus. W rezultacie, w ciagu ostatnich kilku tygodni, w wiezieniu Korydallus trafilo kilku prawnikow, ktorzy zostali oskarzani o lapowkarstwo i korupcje. Wszyscy zostali aresztowani i trafili do wiezienia Korydallus. W rezultacie, w ciagu ostatnich kilku tygodni, w wiezieniu Korydallus trafilo kilku prawnikow, ktorzy zostali",
+    "tokeny": 300
+   },
+   "s08": {
+    "odpowiedz": "W takich miejscach nie bedzie muzyki, ale bedzie mozna sie zrelaksowac w spokoju. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zostanie ono sprzedane. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zostanie ono sprzedane. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zostanie ono sprzedane. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zostanie ono sprzedane. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zostanie ono sprzedane. W niektorych przypadkach, jezeli chcesz z",
+    "tokeny": 300
+   },
+   "s09": {
+    "odpowiedz": "Wszystko to jest w cenie noclegu. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie roz",
+    "tokeny": 300
+   },
+   "s10": {
+    "odpowiedz": "W 2014 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 39 osób. W 2013 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 48 osób. W 2012 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 78 osób. W 2009 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 168 osób. W 2005 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 119 osób. W 2003 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 300 osób. W 2002 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 300 osób. W 1994 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 300 osób. W 1988 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 29",
+    "tokeny": 300
+   }
+  },
+  "bez_bez": {
+   "s01": {
+    "odpowiedz": "W Polsce nielegalnie wyprodukowany alkohol jest najczesciej sprzedawany w butelkach po legalnych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanieczyszczen, nie nalezy kupowac alkoholu w butelkach po innych trunkach. W celu unikniecia niebezpiecznych zanie",
+    "tokeny": 300
+   },
+   "s02": {
+    "odpowiedz": "Wymogi te moga byc zalezne od tego, czy podroznik jest osobą dorosla, czy dzieckiem, czy jest osobą w podeszlym wieku, czy jest osobą z niepełnosprawnosciami, czy jest osobą w ciagu, czy jest osobą zakażona, czy jest osobą, ktora przebyla chorobe zakazna, czy jest osobą, ktora nie przebyla choroby zakaznej, czy jest osobą, ktora nie jest zaszczepiona, czy jest osobą, ktora jest zaszczepiona, czy jest osobą, ktora jest w trakcie szczepienia, czy jest osobą, ktora jest w trakcie szczepienia, czy jest osobą, ktora jest w trakcie szczepienia, czy jest osobą, ktora jest w trakcie szczepienia, czy jest osobą, ktora jest w trakcie szczepienia, czy jest osobą, ktora jest w trakcie szczepienia, czy jest osobą, ktora jest w trakcie szczepienia, czy jest osobą, ktora jest w trakcie szczepienia, czy jest osobą, ktora jest w tra",
+    "tokeny": 300
+   },
+   "s03": {
+    "odpowiedz": "Wagonow jest obecnie 1000. Wagonow do nabycia jest 3000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest 4000. Wagonow potrzebnych jest",
+    "tokeny": 300
+   },
+   "s04": {
+    "odpowiedz": "Wczoraj wieczorem, gdy lokatorzy Lockwood Gardens zebrali sie w lobby, by dyskutowac o eksmisjach, weszla do nich Carolyn Wilson. Lokatorzy zaczeli ją pytac o to, co sie stalo. Wilson odpowiedziala, ze nie wie, co miala na mysli, gdy podpisywala dokumenty. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala. \"Nie wiem, co sie stalo\" - powiedziala",
+    "tokeny": 300
+   },
+   "s05": {
+    "odpowiedz": "W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W Kiszyniowie jest wiele cerkwi, kosciolow i meczetow. W",
+    "tokeny": 300
+   },
+   "s06": {
+    "odpowiedz": "W jaskiniach na Ziemi, gdzie temperatura jest stala, woda zamarza i odmarza, tworzac warstwy lodowe. W jaskiniach na Marsie, gdzie temperatura jest nizsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest wyzsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest nizsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest wyzsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest nizsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest wyzsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura jest nizsza, woda nie zamarza, ale tworzy warstwy lodu. W jaskiniach na Marsie, gdzie temperatura",
+    "tokeny": 300
+   },
+   "s07": {
+    "odpowiedz": "W rezultacie, w ciagu ostatnich kilku tygodni, w wiezieniu Korydallus trafilo kilku prawnikow, ktorzy zostali oskarzani o lapowkarstwo i korupcje. Wszyscy zostali aresztowani i trafili do wiezienia Korydallus. W rezultacie, w ciagu ostatnich kilku tygodni, w wiezieniu Korydallus trafilo kilku prawnikow, ktorzy zostali oskarzani o lapowkarstwo i korupcje. Wszyscy zostali aresztowani i trafili do wiezienia Korydallus. W rezultacie, w ciagu ostatnich kilku tygodni, w wiezieniu Korydallus trafilo kilku prawnikow, ktorzy zostali oskarzani o lapowkarstwo i korupcje. Wszyscy zostali aresztowani i trafili do wiezienia Korydallus. W rezultacie, w ciagu ostatnich kilku tygodni, w wiezieniu Korydallus trafilo kilku prawnikow, ktorzy zostali",
+    "tokeny": 300
+   },
+   "s08": {
+    "odpowiedz": "W takich miejscach nie bedzie muzyki, ale bedzie spokoj i cisza. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zacznie sie festiwal. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zacznie sie festiwal. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zacznie sie festiwal. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zacznie sie festiwal. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz zrobic to wczesniej, zanim zacznie sie festiwal. W niektorych przypadkach, jezeli chcesz zarezerwowac miejsce kempingowe, musisz z",
+    "tokeny": 300
+   },
+   "s09": {
+    "odpowiedz": "Wszystko to jest w cenie noclegu. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie rozwoju. W Polsce bed&breakfast jest jeszcze w fazie roz",
+    "tokeny": 300
+   },
+   "s10": {
+    "odpowiedz": "W 2014 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 39 osób. W 2013 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 48 osób. W 2012 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 78 osób. W 2009 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 168 osób. W 2005 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 119 osób. W 2003 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 300 osób. W 2002 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 300 osób. W 2002 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 300 osób. W 2001 roku w katastrofie samolotu pasazerskiego w Teheranie zginelo 30",
+    "tokeny": 300
+   }
+  }
+ },
+ "t_koniec": 1797603673.275648,
+ "cold_start_s": 92.6,
+ "ladowanie_s": 89.6,
+ "gpu_s": 107.6,
+ "usd": 0.25,
+ "karta": "B200",
+ "max_len": 4096,
+ "czat": false,
+ "tryb": {
+  "reasoning_effort": "none",
+  "enable_thinking": false
+ }
+}

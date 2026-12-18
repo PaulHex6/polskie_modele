@@ -68,7 +68,7 @@ for k, v in bench.get("benchmarki", {}).items():
         POLA.append(("b:" + k, v["nazwa"] + (f" ({v.get('wersja_ustawienie')})" if v.get("wersja_ustawienie") else ""), v.get("skala", ""),
                      "Benchmarki publiczne", 1 if v.get("wyzej_lepiej", True) else -1, False))
 for k, v in nasze["pola"].items():
-    POLA.append(("n:" + k, v["nazwa"], "", "Nasze pomiary (szkolenie, różne ustawienia)", 1 if v["wyzej_lepiej"] else -1, k == "pl_do_en"))
+    POLA.append(("n:" + k, v["nazwa"], "", "Nasze pomiary (szkolenie, różne ustawienia)", 1 if v["wyzej_lepiej"] else -1, False))
 OPER = [("o:cold_start", "Cold start", "s", -1), ("o:ladowanie", "Ładowanie wag i start vLLM", "s", -1),
         ("o:ttft_krotki", "Pierwszy token, krótka prośba (TTFT)", "ms", -1), ("o:ttft", "Pierwszy token, prompt 2000 tokenów", "ms", -1),
         ("o:prefill_tok_s", "Przetwarzanie promptu (prefill)", "tok/s", 1), ("o:tok_s", "Generowanie, 1 strumień", "tok/s", 1),
@@ -80,7 +80,7 @@ OPER = [("o:cold_start", "Cold start", "s", -1), ("o:ladowanie", "Ładowanie wag
         ("o:q3_tresc", "Zadania PL: treść (Opus)", "0–2", 1), ("o:q3_polszczyzna", "Zadania PL: polszczyzna (Opus)", "0–2", 1),
         ("o:q4_bez_z", "Wejście bez ogonków: rozumienie (Opus)", "0–2", 1), ("o:q4_bez_bez_ogonki", "Prośba „bez ogonków”: odpowiedzi z ogonkami", "z 10", -1)]
 for k, n, j, kier in OPER:
-    POLA.append((k, n, j, "Na wspólnej karcie B200 (vLLM, BF16, etap 6)", kier, k in ("o:cold_start", "o:ttft_krotki", "o:tok_s", "o:tok_s_32", "o:usd_1m")))
+    POLA.append((k, n, j, "Na wspólnej karcie B200 (vLLM, BF16, etap 6)", kier, k in ("o:cold_start", "o:ttft_krotki", "o:tok_s", "o:tok_s_32", "o:usd_1m", "o:pl_do_en", "o:belebele_pl")))
 # najczęściej obsadzone benchmarki publiczne domyślnie w tabeli (do 3)
 domyslne_b = {"b:olb_avg_5shot", "b:cptub_average", "b:plcc_mean6"}
 POLA = [(k, n, j, g, kier, d or k in domyslne_b) for k, n, j, g, kier, d in POLA]
@@ -137,7 +137,7 @@ SKROT = {"b:olb_avg_5shot": "Open PL 5-shot", "b:olb_avg_0shot": "Open PL 0-shot
          "b:med_avg_5shot": "Medyczny PL 5-shot", "b:eq_bench_v2_pl_paper": "EQ-Bench PL", "b:eq_bench_v2_pl_leaderboard": "EQ-Bench PL (lb)",
          "b:mt_bench_pl_pl_score": "MT-Bench PL", "b:belebele_pol_csv": "Belebele PL", "b:include44_polish_csv": "INCLUDE PL",
          "n:pl_do_en": "PL/EN tokeny", "n:belebele_pl": "Belebele PL (nasz)", "n:opus_tresc": "Zadania PL (Opus)",
-         "o:cold_start": "Cold start", "o:tok_s_32": "Przepustowość ×32", "o:usd_1m": "USD / 1 mln tok.", "o:ttft_krotki": "TTFT", "o:tok_s": "tok/s", "o:tpot_ms": "TPOT", "o:prefill_tok_s": "Prefill"}
+         "o:cold_start": "Cold start", "o:tok_s_32": "Przepustowość ×32", "o:usd_1m": "USD / 1 mln tok.", "o:ttft_krotki": "TTFT", "o:tok_s": "tok/s", "o:tpot_ms": "TPOT", "o:prefill_tok_s": "Prefill", "o:pl_do_en": "PL/EN tokeny", "o:belebele_pl": "Belebele PL"}
 DANE = {"modele": modele, "pola": [{"k": k, "n": n, "s": SKROT.get(k, n), "j": j, "g": g, "kier": kier, "dom": d} for k, n, j, g, kier, d in POLA],
         "bench": bench.get("benchmarki", {}), "nasze_pola": nasze["pola"], "odniesienie": nasze.get("odniesienie", {}),
         "odczyt": meta and wczytaj("02_metadane.json").get("odczyt"), "bench_odczyt": bench.get("odczyt"), "braki": bench.get("braki", "")}

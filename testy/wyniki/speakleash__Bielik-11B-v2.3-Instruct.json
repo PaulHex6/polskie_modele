@@ -1,0 +1,1786 @@
+{
+ "vllm": "0.35.0",
+ "t_start": 1797602825.6919024,
+ "t_zaladowany": 1797602897.475871,
+ "t_pierwszy": 1797602897.4890134,
+ "q1": {
+  "en": 52574,
+  "pl": 99648,
+  "bez": 96046,
+  "akapitow": 488,
+  "slow_en": 38331
+ },
+ "ttft_ms": 42,
+ "prefill_tok_s": 47672,
+ "ttft_krotki_ms": 11,
+ "tok_s": 195.7,
+ "tpot_ms": 5.11,
+ "odp_300_s": 1.54,
+ "tok_s_32": 5847.0,
+ "q2": {
+  "en": {
+   "n": 150,
+   "trafne": 137,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a120q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a301q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a249q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a176q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a346q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a332q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a270q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a183q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a272q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a315q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a348q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a019q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a031q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a386q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a029q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a159q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a206q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a423q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a018q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a096q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a121q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a232q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a457q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a349q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a436q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a324q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a209q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a009q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a063q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a446q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a220q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a398q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a439q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a281q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a057q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a308q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a095q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a130q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a274q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a406q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a202q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a179q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a170q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a110q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a382q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a085q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a475q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a131q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a092q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a194q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a435q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a152q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a239q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a302q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a450q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a289q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a053q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a038q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a310q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a036q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a195q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a218q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a112q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a278q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a197q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a470q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a424q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a064q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a309q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a086q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a451q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a404q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a208q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a430q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a196q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a141q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a077q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a058q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a473q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a434q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a361q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a109q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a198q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a244q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a377q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a303q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a154q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a014q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a138q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a292q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a003q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a364q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a065q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a319q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a355q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a323q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a080q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a207q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a091q2",
+     "odp": "B",
+     "ok": true
+    }
+   ]
+  },
+  "pl": {
+   "n": 150,
+   "trafne": 131,
+   "bez_odpowiedzi": 0,
+   "pytania": [
+    {
+     "id": "a082q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a120q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a301q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a125q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a168q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a249q2",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a380q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a176q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a346q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a332q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a270q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a183q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a161q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a190q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a272q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a315q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a348q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a019q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a021q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a010q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a031q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a386q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a029q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a159q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a375q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a371q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a206q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a423q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a018q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a096q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a121q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a387q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a461q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a232q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a457q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a296q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a273q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a349q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a436q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a324q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a209q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a009q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a063q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a446q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a220q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a398q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a439q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a281q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a229q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a185q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a034q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a413q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a247q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a057q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a400q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a097q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a308q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a095q1",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a228q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a443q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a130q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a274q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a406q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a202q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a359q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a089q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a463q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a329q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a179q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a170q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a110q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a382q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a085q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a475q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a131q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a092q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a194q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a435q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a152q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a239q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a302q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a450q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a289q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a053q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a038q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a310q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a094q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a311q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a036q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a195q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a218q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a112q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a278q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a197q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a470q1",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a322q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a437q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a424q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a064q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a291q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a124q1",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a309q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a086q1",
+     "odp": "D",
+     "ok": false
+    },
+    {
+     "id": "a486q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a455q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a282q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a429q2",
+     "odp": "A",
+     "ok": false
+    },
+    {
+     "id": "a451q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a404q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a051q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a356q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a208q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a430q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a196q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a141q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a077q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a058q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a473q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a434q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a361q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a109q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a198q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a244q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a264q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a260q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a237q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a377q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a303q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a227q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a487q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a154q1",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a014q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a212q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a200q2",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a138q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a292q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a003q1",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a364q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a065q2",
+     "odp": "C",
+     "ok": false
+    },
+    {
+     "id": "a467q2",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a407q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a336q2",
+     "odp": "B",
+     "ok": false
+    },
+    {
+     "id": "a319q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a355q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a323q1",
+     "odp": "C",
+     "ok": true
+    },
+    {
+     "id": "a080q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a129q1",
+     "odp": "A",
+     "ok": true
+    },
+    {
+     "id": "a151q2",
+     "odp": "D",
+     "ok": true
+    },
+    {
+     "id": "a207q2",
+     "odp": "B",
+     "ok": true
+    },
+    {
+     "id": "a091q2",
+     "odp": "B",
+     "ok": true
+    }
+   ]
+  }
+ },
+ "q3": {
+  "s01": {
+   "odpowiedz": "Pij alkohol z umiarem, ponieważ nadmierne spożycie może prowadzić do poważnych problemów zdrowotnych, w tym uszkodzenia wątroby, ślepoty i śmierci, szczególnie w przypadku spożywania nielegalnie wyprodukowanego alkoholu, który może zawierać niebezpieczne zanieczyszczenia, takie jak metanol.",
+   "tokeny": 116,
+   "uciete": false
+  },
+  "s02": {
+   "odpowiedz": "Choroby zakaźne są wywoływane przez patogeny i mogą być łatwo przenoszone, a szczepienia często są wymagane przy podróżach międzynarodowych.",
+   "tokeny": 57,
+   "uciete": false
+  },
+  "s03": {
+   "odpowiedz": "Rząd Japonii zatwierdził dodatkowe 300 miliardów jenów (2,6 miliarda dolarów) na zakup 300 wagonów kolejowych, aby złagodzić zatłoczenie w pociągach.",
+   "tokeny": 74,
+   "uciete": false
+  },
+  "s04": {
+   "odpowiedz": "W Oakland w Kalifornii lokatorzy zostali oszukani przez urzędniczkę, która przywłaszczyła sobie ich kaucje i uciekła z miasta, narażając ich na eksmisję.",
+   "tokeny": 62,
+   "uciete": false
+  },
+  "s05": {
+   "odpowiedz": "Kiszyniów to stolica Mołdawii, kraju wieloetnicznego z konfliktami na tle etnicznym, gdzie językiem lokalnym jest rumuński, a religią dominującą prawosławie.",
+   "tokeny": 67,
+   "uciete": false
+  },
+  "s06": {
+   "odpowiedz": "Naukowcy odkryli na Marsie siedem jaskiń, które mogłyby posłużyć jako schronienie dla przyszłych astronautów.",
+   "tokeny": 43,
+   "uciete": false
+  },
+  "s07": {
+   "odpowiedz": "Dwóch znanych greckich prawników trafiło do więzienia za korupcję, co doprowadziło do ujawnienia nielegalnych działań w środowisku prawniczym i usunięcia z urzędu parlamentarzysty oraz wtrącenia do więzienia najwyższego sędziego.",
+   "tokeny": 93,
+   "uciete": false
+  },
+  "s08": {
+   "odpowiedz": "Biwakowanie na festiwalach muzycznych jest popularne, ale wymaga wczesnego przybycia i rezerwacji miejsca.",
+   "tokeny": 37,
+   "uciete": false
+  },
+  "s09": {
+   "odpowiedz": "W krajach rozwiniętych luksusowe obiekty typu bed & breakfast oferują wyjątkowe doświadczenia, łącząc wysokiej jakości noclegi, śniadania i eleganckie otoczenie.",
+   "tokeny": 66,
+   "uciete": false
+  },
+  "s10": {
+   "odpowiedz": "Iran zmaga się z częstymi katastrofami lotniczymi z powodu starzejącej się i słabo utrzymanej floty, co jest pogłębione przez międzynarodowe sankcje uniemożliwiające zakup nowych samolotów.",
+   "tokeny": 79,
+   "uciete": false
+  },
+  "t01": {
+   "odpowiedz": "28-letni Vidal dołączył do Barçy trzy sezony temu, z Sevilli. Od czasu przeprowadzki do stolicy Katalonii Vidal rozegrał 49 meczów dla klubu.",
+   "tokeny": 62,
+   "uciete": false
+  },
+  "t02": {
+   "odpowiedz": "W trakcie swojej podróży Iwasaki wielokrotnie wpadał w tarapaty. Został obrabowany przez piratów, zaatakowany w Tybecie przez wściekłego psa, uniknął małżeństwa w Nepalu i został aresztowany w Indiach.",
+   "tokeny": 78,
+   "uciete": false
+  },
+  "t03": {
+   "odpowiedz": "Powiedziała, że \"nie ma żadnych wskazówek wywiadowczych sugerujących, że atak jest spodziewany w najbliższym czasie. Jednak obniżenie poziomu zagrożenia do poważnego nie oznacza, że ogólne zagrożenie zniknęło.\"",
+   "tokeny": 95,
+   "uciete": false
+  },
+  "t04": {
+   "odpowiedz": "To największe przejęcie w historii eBaya. Firma liczy na zróżnicowanie źródeł przychodów i zdobycie popularności na rynkach, gdzie mocną pozycję ma Skype, czyli w Chinach, Europie Wschodniej i Brazylii.",
+   "tokeny": 81,
+   "uciete": false
+  },
+  "t05": {
+   "odpowiedz": "Współczesne szermiercze sporty walki są uprawiane na wielu poziomach, od studentów uczących się na uniwersytecie po zawody profesjonalne i olimpijskie. Sport ten jest przede wszystkim uprawiany w formacie pojedynku, w którym jeden szermierz walczy z drugim.",
+   "tokeny": 95,
+   "uciete": false
+  },
+  "t06": {
+   "odpowiedz": "Kontrola imigracyjna zazwyczaj nie występuje lub jest czystą formalnością przy przyjeździe do kraju ojczystego, natomiast kontrola celna może być uciążliwa. Upewnij się, że wiesz, co możesz i czego nie możesz wwieźć oraz zadeklaruj wszystko, co przekracza ustalone limity prawne.",
+   "tokeny": 111,
+   "uciete": false
+  },
+  "t07": {
+   "odpowiedz": "Hostele przede wszystkim nastawione są na młodych ludzi – typowy gość ma dwadzieścia kilka lat – ale można też często spotkać tam starszych podróżników. Rodziny z dziećmi to rzadki widok, ale niektóre hostele dopuszczają ich pobyt w prywatnych pokojach.",
+   "tokeny": 97,
+   "uciete": false
+  },
+  "t08": {
+   "odpowiedz": "24 września 1759 roku Arthur Guinness podpisał 9000-letnią umowę dzierżawy browaru St James' Gate w Dublinie w Irlandii. 250 lat później Guinness rozwinął się w globalny biznes, który osiąga roczny obrót w wysokości 10 miliardów euro (14,7 miliarda dolarów amerykańskich).",
+   "tokeny": 116,
+   "uciete": false
+  },
+  "t09": {
+   "odpowiedz": "Szef Apple Steve Jobs zaprezentował urządzenie, wchodząc na scenę i wyjmując iPhone'a z kieszeni spodni. Podczas swojej dwugodzinnej przemowy powiedział, że \"Dziś Apple zmieni oblicze telefonu. Dziś stworzymy historię.\"",
+   "tokeny": 84,
+   "uciete": false
+  },
+  "t10": {
+   "odpowiedz": "Batten był na 190. miejscu na liście 400 najbogatszych Amerykanów w 2008 roku, z szacowanym majątkiem w wysokości 2,3 miliarda dolarów. Ukończył College of Arts & Sciences na Uniwersytecie Wirginii w 1950 roku i był znaczącym darczyńcą dla tej instytucji.",
+   "tokeny": 115,
+   "uciete": false
+  },
+  "w01": {
+   "odpowiedz": "Wspólnie z przyjaciółmi spędziliśmy niezapomniany wieczór, dzieląc się swoimi doświadczeniami i planując przyszłe przygody.",
+   "tokeny": 54,
+   "uciete": false
+  },
+  "w02": {
+   "odpowiedz": "Nie mam dwudziestu dwóch książek ani pięciu zeszytów.",
+   "tokeny": 30,
+   "uciete": false
+  },
+  "w03": {
+   "odpowiedz": "Powiedzenie „wyjść na czymś jak Zabłocki na mydle” oznacza, że ktoś zrobił coś, co miało przynieść mu korzyść lub zysk, ale ostatecznie okazało się to dla niego niekorzystne lub stratne. Jest to metafora opisująca sytuację, w której oczekiwane zyski zamieniają się w straty.",
+   "tokeny": 113,
+   "uciete": false
+  },
+  "w04": {
+   "odpowiedz": "Poprawione zdanie:\n\n\"Poszedłem do sklepu i kupiłem dwa kilogramy jabłek, ponieważ były w promocji.\"",
+   "tokeny": 45,
+   "uciete": false
+  },
+  "w05": {
+   "odpowiedz": "Drogi Sąsiedzie,\n\nMam nadzieję, że nie sprawię kłopotu, ale czy mógłbyś być tak uprzejmy i ściszać muzykę po godzinie 22? Bardzo cenię nasze dobre relacje i chciałbym, abyśmy mogli wzajemnie szanować swój spokój. Z góry dziękuję za zrozumienie.",
+   "tokeny": 119,
+   "uciete": false
+  },
+  "w06": {
+   "odpowiedz": "Marek pocieszył Anię po tym, jak Piotr go uderzył.",
+   "tokeny": 23,
+   "uciete": false
+  },
+  "w07": {
+   "odpowiedz": "„Bynajmniej” oznacza „w żadnym razie”, „w ogóle nie”, „wcale nie”, podkreślając negację, natomiast „przynajmniej” oznacza „co najmniej”, „jeśli nie więcej, to chociaż tyle”, „w każdym razie”.\n\nPrzykłady:\n- Bynajmniej nie jestem zadowolony z tego rozwiązania.\n- Przynajmniej mamy pewność, że to nie była twoja wina.",
+   "tokeny": 144,
+   "uciete": false
+  },
+  "w08": {
+   "odpowiedz": "Wszystkie wnioski złożone po terminie zostały odrzucone przez komisję.\n\nWyjaśnienie krok po kroku:\n\n1. Zdanie w stronie czynnej: \"Komisja odrzuciła wszystkie wnioski złożone po terminie.\"\n\n2. Identyfikacja podmiotu (wykonawcy czynności): \"Komisja\"\n\n3. Identyfikacja orzeczenia (czynności): \"odrzuciła\"\n\n4. Identyfikacja dopełnienia (obiektu czynności): \"wszystkie wnioski złożone po terminie\"\n\n5. Przekształcenie zdania na stronę bierną:\n   - Podmiot staje się dopełnieniem\n   - Dopełnienie staje się podmiotem\n   - Orzeczenie zmienia formę na bierną\n\n6. Wynik: \"Wszystkie wnioski złożone po terminie zostały odrzucone przez komisję.\"\n\nW stronie biernej podmiot (w tym przypadku \"wszystkie",
+   "tokeny": 300,
+   "uciete": true
+  },
+  "w09": {
+   "odpowiedz": "Oto odmiana wyrażenia „stary dąb” przez wszystkie przypadki liczby pojedynczej:\n\nMianownik (kto? co?): stary dąb\nDopełniacz (kogo? czego?): starego dębu\nCelownik (komu? czemu?): staremu dębowi\nBiernik (kogo? co?): stary dąb\nNarzędnik (z kim? z czym?): starym dębem\nMiejscownik (o kim? o czym?): starym dębie\nWołacz (o!): stary dębie\n\nWarto zauważyć, że „dąb” jest rzeczownikiem rodzaju męskiego, a „stary” to przymiotnik, który w tym przypadku pozostaje nieodmienny.",
+   "tokeny": 220,
+   "uciete": false
+  },
+  "w10": {
+   "odpowiedz": "Przepisane zdanie z poprawnymi formami wyrazów z nawiasów brzmi:\n\n\"Przyglądałem się dwojgu dzieciom bawiącym się z psem.\"\n\nWyjaśnienie:\n1. \"dwoje\" - poprawna forma liczby mnogiej od \"dziecko\"\n2. \"dziecko\" - poprawna forma mianownika liczby pojedynczej\n3. \"pies\" - poprawna forma mianownika liczby pojedynczej",
+   "tokeny": 138,
+   "uciete": false
+  }
+ },
+ "q4": {
+  "bez_z": {
+   "s01": {
+    "odpowiedz": "Pij alkohol z umiarem, ponieważ nadmierne spożycie może prowadzić do poważnych problemów zdrowotnych, w tym uszkodzenia wątroby, ślepoty i śmierci, szczególnie przy spożywaniu nielegalnie wyprodukowanego alkoholu, który może zawierać niebezpieczne zanieczyszczenia, takie jak metanol.",
+    "tokeny": 112
+   },
+   "s02": {
+    "odpowiedz": "Choroby zakaźne są wywoływane przez patogeny i mogą być łatwo przenoszone, a szczepienia często są wymagane przy podróżach międzynarodowych.",
+    "tokeny": 57
+   },
+   "s03": {
+    "odpowiedz": "Dzisiejsze oświadczenie rozszerzyło marcowe postanowienie rządu, zapewniając finansowanie dla dodatkowych 300 wagonów, co łącznie daje 1300 wagonów do nabycia w celu zmniejszenia zatłoczenia.",
+    "tokeny": 83
+   },
+   "s04": {
+    "odpowiedz": "Grupa lokatorów z Lockwood Gardens w Oakland odkryła, że Carolyn Wilson z urzędu OHA przywłaszczyła ich kaucje i uciekła, pozostawiając ich bez pomocy w obliczu eksmisji, a policja prowadzi dochodzenie w sprawie podobnych przypadków w innych mieszkaniach publicznych.",
+    "tokeny": 99
+   },
+   "s05": {
+    "odpowiedz": "Kiszyniów to stolica Mołdawii, gdzie językiem lokalnym jest rumuński, ale powszechnie używany jest też rosyjski; Mołdawia jest wieloetniczna, doświadczając konfliktów etnicznych, które doprowadziły do powstania samozwańczej Naddniestrzańskiej Republiki Mołdawskiej we wschodniej Mołdawii, ale nieuznawanej przez państwa członkowskie ONZ; mimo nieudanych negocjacji politycznych, przywrócono więzi gospodarcze między tymi dwiema częściami Mołdawii, a prawosławie jest religią dominującą.",
+    "tokeny": 199
+   },
+   "s06": {
+    "odpowiedz": "Jaskinie \"siedmiu sióstr\" na Marsie charakteryzują się zmienną temperaturą w ciągu doby, z niższą temperaturą w dzień i wyższą w nocy w porównaniu do otaczającego terenu, co wynika z ich głębokości.",
+    "tokeny": 80
+   },
+   "s07": {
+    "odpowiedz": "Słynni greccy prawnicy trafili do więzienia za korupcję, co wywołało skandal i ujawniło nielegalne działania w środowisku prawniczym, prowadząc do usunięcia parlamentarzysty i uwięzienia najwyższego sędziego.",
+    "tokeny": 84
+   },
+   "s08": {
+    "odpowiedz": "Większość uczestników festiwali muzycznych biwakuje na miejscu, uważając to za kluczową część doświadczenia, a ci, którzy chcą być blisko akcji, powinni przyjść wcześnie, aby zająć miejsce kempingowe blisko muzyki, pamiętając, że niektóre festiwale oferują specjalne miejsca dla rodzin z małymi dziećmi.",
+    "tokeny": 128
+   },
+   "s09": {
+    "odpowiedz": "W krajach rozwiniętych luksusowe obiekty typu bed & breakfast oferują wyjątkowe doświadczenia, łącząc wysokiej jakości noclegi, wyrafinowane śniadania i eleganckie otoczenie.",
+    "tokeny": 71
+   },
+   "s10": {
+    "odpowiedz": "Iran zmaga się z częstymi katastrofami lotniczymi z powodu przestarzałej i źle utrzymanej floty, co jest pogłębione przez międzynarodowe sankcje uniemożliwiające zakup nowych samolotów.",
+    "tokeny": 79
+   }
+  },
+  "bez_bez": {
+   "s01": {
+    "odpowiedz": "Pij alkohol z umiarem, ponieważ nadmierne spożycie może prowadzić do poważnych problemów zdrowotnych, w tym uszkodzenia wątroby, ślepoty i śmierci, szczególnie przy spożywaniu nielegalnie wyprodukowanego alkoholu, który może zawierać niebezpieczne zanieczyszczenia, takie jak metanol.",
+    "tokeny": 112
+   },
+   "s02": {
+    "odpowiedz": "Choroba zakaźna to choroba wywoływana przez patogeny, łatwo przenoszona w bliskim kontakcie z zakażonym, a wymogi szczepień dla podróżnych mogą zależeć od odwiedzanych krajów.",
+    "tokeny": 75
+   },
+   "s03": {
+    "odpowiedz": "Dzisiejsze oświadczenie rozszerzyło marcowe postanowienie rządu, zapewniając finansowanie dla dodatkowych 300 wagonów, co daje łącznie 1300 wagonów do nabycia w celu zmniejszenia zatłoczenia.",
+    "tokeny": 83
+   },
+   "s04": {
+    "odpowiedz": "Lokatorzy Lockwood Gardens w Oakland odkryli, że Carolyn Wilson z urzędu OHA przywłaszczyła sobie ich kaucje i uciekła, zostawiając ich bez domów, a policja prowadzi dochodzenie w sprawie podobnych przypadków w innych mieszkaniach publicznych.",
+    "tokeny": 88
+   },
+   "s05": {
+    "odpowiedz": "Kiszyniów to stolica Mołdawii, gdzie językiem lokalnym jest rumuński, ale powszechnie używany jest też rosyjski; Mołdawia jest republiką wieloetniczną z konfliktami etnicznymi, które doprowadziły do powstania samozwańczej Naddniestrzańskiej Republiki Mołdawskiej w 1994 roku, ale nieuznawanej przez państwa członkowskie ONZ; mimo nieudanych negocjacji politycznych, przywrócono więzi gospodarcze między tymi dwiema częściami Mołdawii, a prawosławie jest religią dominującą.",
+    "tokeny": 195
+   },
+   "s06": {
+    "odpowiedz": "Jaskinie na Marsie, nazywane \"siedmioma siostrami\", mają zmienne temperatury dzienne i nocne, co wskazuje na ich głębokie otwory.",
+    "tokeny": 53
+   },
+   "s07": {
+    "odpowiedz": "Dwaj znani greccy prawnicy trafili do więzienia za korupcję, co doprowadziło do ujawnienia nielegalnych działań w środowisku prawniczym i usunięcia parlamentarzysty oraz uwięzienia najwyższego sędziego.",
+    "tokeny": 79
+   },
+   "s08": {
+    "odpowiedz": "Większość uczestników festiwali muzycznych biwakuje na miejscu, uważając to za kluczową część doświadczenia, a ci, którzy chcą być blisko akcji, powinni przyjść wcześnie, aby zająć miejsce kempingowe blisko muzyki, pamiętając, że niektóre festiwale oferują specjalne miejsca dla rodzin z małymi dziećmi.",
+    "tokeny": 128
+   },
+   "s09": {
+    "odpowiedz": "W krajach rozwiniętych luksusowe obiekty typu bed & breakfast oferują wyjątkowe doświadczenia, łącząc wysokiej jakości noclegi, wyrafinowane śniadania i eleganckie otoczenie.",
+    "tokeny": 71
+   },
+   "s10": {
+    "odpowiedz": "Iran zmaga się z częstymi katastrofami lotniczymi z powodu przestarzałej i źle utrzymanej floty, co jest pogłębione przez międzynarodowe sankcje uniemożliwiające zakup nowych samolotów.",
+    "tokeny": 79
+   }
+  }
+ },
+ "t_koniec": 1797602906.244209,
+ "cold_start_s": 73.7,
+ "ladowanie_s": 71.8,
+ "gpu_s": 86.7,
+ "usd": 0.202,
+ "karta": "B200",
+ "max_len": 8192,
+ "czat": true,
+ "tryb": {
+  "reasoning_effort": "none",
+  "enable_thinking": false
+ }
+}

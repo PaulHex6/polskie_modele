@@ -34,6 +34,69 @@
    "gpu_s": 87.6,
    "usd": 0.204,
    "blad": null
+  },
+  {
+   "repo": "speakleash/Bielik-11B-v3.1-Instruct",
+   "data": "2026-12-18 13:57",
+   "gpu_s": 111.1,
+   "usd": 0.259,
+   "blad": null
+  },
+  {
+   "repo": "speakleash/Bielik-11B-v3.0-Instruct",
+   "data": "2026-12-18 13:59",
+   "gpu_s": 93.9,
+   "usd": 0.219,
+   "blad": null
+  },
+  {
+   "repo": "speakleash/Bielik-11B-v2.6-Instruct",
+   "data": "2026-12-18 14:02",
+   "gpu_s": 111.5,
+   "usd": 0.26,
+   "blad": null
+  },
+  {
+   "repo": "speakleash/Bielik-11B-v2.5-Instruct",
+   "data": "2026-12-18 14:05",
+   "gpu_s": 98.2,
+   "usd": 0.229,
+   "blad": null
+  },
+  {
+   "repo": "speakleash/Bielik-11B-v2.3-Instruct",
+   "data": "2026-12-18 14:08",
+   "gpu_s": 86.7,
+   "usd": 0.202,
+   "blad": null
+  },
+  {
+   "repo": "ipipan/Bielik-11B-IPIS-Translator",
+   "data": "2026-12-18 14:11",
+   "gpu_s": 100.8,
+   "usd": 0.235,
+   "blad": null
+  },
+  {
+   "repo": "ipipan/Bielik-11B-IPIS-Proofreader",
+   "data": "2026-12-18 14:15",
+   "gpu_s": 121.0,
+   "usd": 0.282,
+   "blad": null
+  },
+  {
+   "repo": "CYFRAGOVPL/PLLuM-12B-instruct-2512",
+   "data": "2026-12-18 14:18",
+   "gpu_s": 98.6,
+   "usd": 0.23,
+   "blad": null
+  },
+  {
+   "repo": "OPI-PG/Qra-13b",
+   "data": "2026-12-18 14:21",
+   "gpu_s": 107.6,
+   "usd": 0.25,
+   "blad": null
   }
  ]
 }
